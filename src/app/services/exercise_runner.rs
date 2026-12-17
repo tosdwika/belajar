@@ -8,7 +8,8 @@ use tokio::process::Command;
 use tokio::sync::Mutex;
 use tokio::time::timeout;
 
-use crate::app::models::exercise::{EXERCISES_DIR, Exercise};
+use super::sql_runner::{self, SqlComparison};
+use crate::app::models::exercise::{EXERCISES_DIR, Exercise, Kind};
 use crate::app::support::markdown;
 use crate::app::support::test_failures::{self, TestFailure};
 
@@ -45,6 +46,8 @@ pub struct RunResult {
     pub hints: Vec<Hint>,
     /// Test yang gagal, sudah dibaca dari output untuk ditampilkan dengan bahasa sederhana.
     pub failures: Vec<TestFailure>,
+    /// Latihan SQL: tabel hasil kodemu dan tabel yang diharapkan.
+    pub sql: Option<SqlComparison>,
 }
 
 impl RunResult {
@@ -63,6 +66,9 @@ impl RunResult {
 /// Compile dan run dipisah: test dijalankan langsung (bukan lewat cargo) supaya saat waktu
 /// habis, proses test yang macet benar-benar dihentikan, termasuk di Windows.
 pub async fn run(exercise: &Exercise, code: &str) -> anyhow::Result<RunResult> {
+    if exercise.kind == Kind::Sql {
+        return sql_runner::run(exercise, code).await;
+    }
     let _lock = RUN_LOCK.lock().await;
     exercise.save(code).await?;
     let id = exercise.id.as_str();
@@ -110,6 +116,10 @@ pub async fn run(exercise: &Exercise, code: &str) -> anyhow::Result<RunResult> {
 
 /// Kembalikan kode awal. Ikut mengantre supaya tidak menghapus jawaban yang sedang di-compile.
 pub async fn reset(exercise: &Exercise) -> anyhow::Result<()> {
+    // Jawaban SQL dicek dari teks di memori, jadi tidak perlu menunggu compile Rust.
+    if exercise.kind == Kind::Sql {
+        return exercise.reset().await;
+    }
     let _lock = RUN_LOCK.lock().await;
     exercise.reset().await
 }
@@ -140,13 +150,14 @@ fn read_build_messages(compiled: &Output, id: &str) -> (String, Option<PathBuf>)
 }
 
 async fn finish(id: &str, outcome: Outcome, output: String) -> anyhow::Result<RunResult> {
-    let hints = find_hints(&output).await?;
+    let hints = find_hints(HINTS_FILE, &output).await?;
     let failures = find_failures(id, &output).await;
     Ok(RunResult {
         outcome,
         output: truncate(output),
         hints,
         failures,
+        sql: None,
     })
 }
 
@@ -176,13 +187,13 @@ async fn find_failures(id: &str, output: &str) -> Vec<TestFailure> {
     failures
 }
 
-/// Petunjuk bahasa bayi untuk setiap pola di lang/id/errors.json yang muncul di output.
-async fn find_hints(output: &str) -> anyhow::Result<Vec<Hint>> {
-    let json = tokio::fs::read_to_string(HINTS_FILE)
+/// Petunjuk bahasa bayi untuk setiap pola di file petunjuk (lang/id/*.json) yang muncul di output.
+pub async fn find_hints(file: &str, output: &str) -> anyhow::Result<Vec<Hint>> {
+    let json = tokio::fs::read_to_string(file)
         .await
-        .context(format!("membaca {HINTS_FILE}"))?;
+        .context(format!("membaca {file}"))?;
     let hints: BTreeMap<String, String> =
-        serde_json::from_str(&json).context(format!("format {HINTS_FILE} salah"))?;
+        serde_json::from_str(&json).context(format!("format {file} salah"))?;
 
     Ok(hints
         .into_iter()

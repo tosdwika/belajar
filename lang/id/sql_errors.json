@@ -1,0 +1,18 @@
+{
+  "FOREIGN KEY constraint failed": "Masih ada baris di tabel lain yang menunjuk ke baris ini, atau nomor yang kamu tulis tidak ada di tabel tujuan. Untuk menghapus, hapus dulu baris \"anak\"-nya (misalnya detail pesanan sebelum pesanan).",
+  "NOT NULL constraint failed": "Ada kolom wajib yang belum diisi. Nama kolomnya ada di akhir pesan.",
+  "UNIQUE constraint failed": "Isi kolom itu sudah dipakai baris lain, padahal tidak boleh dobel. Pakai nilai lain, atau jangan tulis `id` supaya diisi otomatis.",
+  "CHECK constraint failed": "Isinya melanggar aturan `CHECK` di tabel, misalnya angka di luar batas yang diizinkan.",
+  "ambiguous column name": "Nama kolom ini ada di lebih dari satu tabel. Tulis nama tabelnya di depan, misalnya `pesanan.id` atau `p.id`.",
+  "cannot start a transaction within a transaction": "Ada `BEGIN` yang belum ditutup. Akhiri transaksinya dengan `COMMIT;` (simpan) atau `ROLLBACK;` (batalkan).",
+  "database or disk is full": "Query-mu membuat data terlalu banyak untuk database latihan. Cek apakah ada perulangan yang tidak berhenti atau JOIN tanpa `ON`.",
+  "incomplete input": "Query-nya belum selesai. Cek tanda kurung, tanda kutip, atau kata `END` yang belum ditutup.",
+  "misuse of aggregate": "Fungsi ringkasan seperti `COUNT` atau `SUM` tidak boleh dipakai di `WHERE`. Pindahkan syaratnya ke `HAVING`, setelah `GROUP BY`.",
+  "misuse of window function": "Fungsi jendela seperti `ROW_NUMBER()` tidak boleh dipakai langsung di `WHERE`. Bungkus dulu dengan `WITH`, lalu saring di query berikutnya.",
+  "no such column": "Nama kolom ini tidak ditemukan. Cek ejaannya. Kalau maksudnya teks, beri tanda kutip satu: `'Jakarta'`.",
+  "no such function": "Nama fungsi ini tidak dikenal SQLite. Cek ejaannya, atau lihat pelajaran fungsi teks dan tanggal.",
+  "no such table": "Nama tabel ini tidak ditemukan. Cek ejaannya. Daftar tabel ada di pelajaran Data Toko Sinau.",
+  "syntax error": "Ada penulisan yang tidak dikenali di dekat kata yang disebut. Cek koma yang kurang atau berlebih, tanda kutip, dan urutan `SELECT`, `FROM`, `WHERE`, `GROUP BY`, `ORDER BY`.",
+  "table ulasan already exists": "Tabel itu sudah ada. Di latihan ini, cukup buat sekali.",
+  "values were supplied": "Jumlah nilai di `VALUES` tidak sama dengan jumlah kolom yang kamu sebut. Cocokkan satu per satu."
+}

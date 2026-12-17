@@ -6,41 +6,79 @@ use anyhow::Context;
 use crate::app::support::files::{file_stem, has_extension, sorted_entries};
 use crate::app::support::markdown;
 
-/// Satu latihan = tiga file dengan nama sama:
+/// Latihan Rust = tiga file dengan nama sama:
 /// exercises/starters/<id>.rs   kode awal; komentar `//` di paling atas = judul + petunjuk (Markdown)
 /// exercises/tests/<id>.rs      test yang meng-include jawaban
 /// exercises/solutions/<id>.rs  kunci jawaban
-/// Kode pengguna disimpan di exercises/work/<id>.rs (tidak masuk git).
+///
+/// Latihan SQL = dua file:
+/// exercises/sql/starters/<id>.sql  kode awal; komentar `--` di paling atas = judul + petunjuk
+/// exercises/sql/tests/<id>.sql     kunci jawaban; hasilnya dibandingkan dengan hasil kode siswa
+///
+/// Kode pengguna disimpan di exercises/work/<id>.rs atau .sql (tidak masuk git).
 pub const EXERCISES_DIR: &str = "exercises";
+
+#[derive(Clone, Copy, PartialEq, Debug)]
+pub enum Kind {
+    Rust,
+    Sql,
+}
+
+impl Kind {
+    fn starters_dir(self) -> PathBuf {
+        match self {
+            Kind::Rust => Path::new(EXERCISES_DIR).join("starters"),
+            Kind::Sql => Path::new(EXERCISES_DIR).join("sql").join("starters"),
+        }
+    }
+
+    pub fn extension(self) -> &'static str {
+        match self {
+            Kind::Rust => "rs",
+            Kind::Sql => "sql",
+        }
+    }
+
+    fn comment(self) -> &'static str {
+        match self {
+            Kind::Rust => "//",
+            Kind::Sql => "--",
+        }
+    }
+}
 
 pub struct Exercise {
     pub id: String,
+    pub kind: Kind,
     pub title: String,
     instructions: String,
-    starter: String,
+    pub starter: String,
 }
 
 impl Exercise {
     pub async fn all() -> anyhow::Result<Vec<Exercise>> {
         let mut exercises = Vec::new();
 
-        for file in sorted_entries(&Path::new(EXERCISES_DIR).join("starters")).await? {
-            if !has_extension(&file, "rs") {
-                continue;
-            }
-            let starter = tokio::fs::read_to_string(&file)
-                .await
-                .with_context(|| format!("membaca {}", file.display()))?;
-            let id = file_stem(&file);
-            let (header, code) = split_header(&starter);
-            let (title, instructions) = markdown::split_title(&header);
+        for kind in [Kind::Rust, Kind::Sql] {
+            for file in sorted_entries(&kind.starters_dir()).await? {
+                if !has_extension(&file, kind.extension()) {
+                    continue;
+                }
+                let starter = tokio::fs::read_to_string(&file)
+                    .await
+                    .with_context(|| format!("membaca {}", file.display()))?;
+                let id = file_stem(&file);
+                let (header, code) = split_header(&starter, kind.comment());
+                let (title, instructions) = markdown::split_title(&header);
 
-            exercises.push(Exercise {
-                title: title.unwrap_or(&id).to_string(),
-                instructions: instructions.to_string(),
-                starter: code.to_string(),
-                id,
-            });
+                exercises.push(Exercise {
+                    title: title.unwrap_or(&id).to_string(),
+                    instructions: instructions.to_string(),
+                    starter: code.to_string(),
+                    kind,
+                    id,
+                });
+            }
         }
 
         Ok(exercises)
@@ -60,6 +98,10 @@ impl Exercise {
 
     pub fn instructions_html(&self) -> String {
         markdown::to_html(&self.instructions)
+    }
+
+    pub fn is_sql(&self) -> bool {
+        self.kind == Kind::Sql
     }
 
     /// Kode terakhir yang disimpan pengguna, atau kode awal kalau belum pernah dicek.
@@ -93,17 +135,17 @@ impl Exercise {
     fn work_path(&self) -> PathBuf {
         Path::new(EXERCISES_DIR)
             .join("work")
-            .join(format!("{}.rs", self.id))
+            .join(format!("{}.{}", self.id, self.kind.extension()))
     }
 }
 
-/// Memisahkan komentar `//` di paling atas file (jadi Markdown petunjuk, tanpa tanda komentar)
-/// dari kode di bawahnya. Kode itulah yang ditampilkan di kotak kode.
-fn split_header(source: &str) -> (String, &str) {
+/// Memisahkan komentar (`//` atau `--`) di paling atas file (jadi Markdown petunjuk, tanpa tanda
+/// komentar) dari kode di bawahnya. Kode itulah yang ditampilkan di kotak kode.
+fn split_header<'a>(source: &'a str, comment_mark: &str) -> (String, &'a str) {
     let mut header = Vec::new();
     let mut rest = source;
 
-    while let Some(comment) = rest.strip_prefix("//") {
+    while let Some(comment) = rest.strip_prefix(comment_mark) {
         let (line, after) = comment.split_once('\n').unwrap_or((comment, ""));
         let line = line.trim_end_matches('\r');
         header.push(line.strip_prefix(' ').unwrap_or(line));
@@ -121,7 +163,7 @@ mod tests {
     fn header_stops_at_first_non_comment_line() {
         let source = "// # Judul\n//\n// Petunjuk `kode`.\n\nfn main() {}\n// bukan header\n";
         assert_eq!(
-            split_header(source),
+            split_header(source, "//"),
             (
                 "# Judul\n\nPetunjuk `kode`.".to_string(),
                 "fn main() {}\n// bukan header\n"
@@ -132,16 +174,20 @@ mod tests {
     #[test]
     fn handles_crlf_and_missing_header() {
         assert_eq!(
-            split_header("// # Judul\r\n\r\nfn a() {}\r\n"),
+            split_header("// # Judul\r\n\r\nfn a() {}\r\n", "//"),
             ("# Judul".to_string(), "fn a() {}\r\n")
         );
         assert_eq!(
-            split_header("fn main() {}"),
+            split_header("fn main() {}", "//"),
             (String::new(), "fn main() {}")
         );
         assert_eq!(
-            split_header("// hanya komentar"),
+            split_header("// hanya komentar", "//"),
             ("hanya komentar".to_string(), "")
+        );
+        assert_eq!(
+            split_header("-- # Judul SQL\n\nSELECT 1;\n", "--"),
+            ("# Judul SQL".to_string(), "SELECT 1;\n")
         );
     }
 }

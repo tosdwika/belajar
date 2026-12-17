@@ -6,10 +6,6 @@ use anyhow::Context;
 /// Seperti database/database.sqlite di Laravel. `mode=rwc`: file dibuat otomatis kalau belum ada.
 const DEFAULT_DATABASE_URL: &str = "sqlite://database/database.sqlite?mode=rwc";
 
-/// Materi yang sedang dipelajari, tampil di header dan judul tab.
-/// Satu materi dulu; kalau nanti ada materi lain, pindahkan nama ini ke data per materi.
-pub const COURSE_NAME: &str = "Rust";
-
 /// Diisi sekali saat start dari `APP_LOGIN`, supaya layout bisa menampilkan tombol Keluar.
 pub static LOGIN_ENABLED: OnceLock<bool> = OnceLock::new();
 

@@ -8,11 +8,20 @@ use crate::app::support::files::{file_stem, has_extension, sorted_entries};
 use crate::app::support::markdown;
 
 /// Struktur folder:
-/// resources/lessons/<nn-modul>/README.md   judul (# ...) + deskripsi modul
-/// resources/lessons/<nn-modul>/<nn-pelajaran>.md
+/// resources/lessons/<materi>/README.md                    judul (# ...) + deskripsi materi
+/// resources/lessons/<materi>/<nn-modul>/README.md         judul (# ...) + deskripsi modul
+/// resources/lessons/<materi>/<nn-modul>/<nn-pelajaran>.md
 /// Urutan mengikuti nama file, jadi pakai awalan angka dua digit (00, 01, ...).
 const LESSONS_DIR: &str = "resources/lessons";
-const MODULE_README: &str = "README.md";
+const README: &str = "README.md";
+
+/// Satu materi, misalnya Rust atau SQL. Slug-nya nama folder dan dipakai di URL (`/rust`).
+pub struct Course {
+    pub slug: String,
+    pub title: String,
+    description: String,
+    pub modules: Vec<Module>,
+}
 
 pub struct Module {
     pub slug: String,
@@ -22,6 +31,7 @@ pub struct Module {
 }
 
 pub struct Lesson {
+    pub course_slug: String,
     pub module_slug: String,
     pub slug: String,
     pub title: String,
@@ -29,28 +39,93 @@ pub struct Lesson {
     exercise_ids: Vec<String>,
 }
 
-impl Module {
+impl Course {
     /// Dibaca ulang dari disk setiap request, jadi edit file pelajaran langsung terlihat tanpa restart.
-    pub async fn all() -> anyhow::Result<Vec<Module>> {
+    pub async fn all() -> anyhow::Result<Vec<Course>> {
+        let mut courses = Vec::new();
+        for dir in subdirs(Path::new(LESSONS_DIR)).await? {
+            let slug = file_stem(&dir);
+            let readme = read_readme(&dir).await?;
+            let (title, description) = markdown::split_title(&readme);
+            courses.push(Course {
+                title: title.unwrap_or(&slug).to_string(),
+                description: description.to_string(),
+                modules: Module::all_in(&dir, &slug).await?,
+                slug,
+            });
+        }
+        Ok(courses)
+    }
+
+    /// Slug dicocokkan ke daftar yang ada, tidak pernah dipakai sebagai path file.
+    pub async fn find(slug: &str) -> anyhow::Result<Option<Course>> {
+        Ok(Self::all()
+            .await?
+            .into_iter()
+            .find(|course| course.slug == slug))
+    }
+
+    pub fn url(&self) -> String {
+        format!("/{}", self.slug)
+    }
+
+    pub fn description_html(&self) -> String {
+        markdown::to_html(&self.description)
+    }
+
+    pub fn exercise_count(&self) -> usize {
+        self.modules.iter().map(Module::exercise_count).sum()
+    }
+
+    pub fn passed_count(&self, passed: &HashSet<String>) -> usize {
+        self.modules
+            .iter()
+            .map(|module| module.passed_count(passed))
+            .sum()
+    }
+}
+
+/// Materi dan pelajaran yang menautkan latihan ini: untuk label materi dan link "kembali ke pelajaran".
+pub fn find_exercise<'a>(
+    courses: &'a [Course],
+    exercise_id: &str,
+) -> Option<(&'a Course, &'a Lesson)> {
+    courses.iter().find_map(|course| {
+        lesson_for_exercise(&course.modules, exercise_id).map(|lesson| (course, lesson))
+    })
+}
+
+async fn subdirs(dir: &Path) -> anyhow::Result<Vec<std::path::PathBuf>> {
+    let mut dirs = Vec::new();
+    for path in sorted_entries(dir).await? {
+        if tokio::fs::metadata(&path).await?.is_dir() {
+            dirs.push(path);
+        }
+    }
+    Ok(dirs)
+}
+
+async fn read_readme(dir: &Path) -> anyhow::Result<String> {
+    match tokio::fs::read_to_string(dir.join(README)).await {
+        Ok(text) => Ok(text),
+        Err(error) if error.kind() == ErrorKind::NotFound => Ok(String::new()),
+        Err(error) => Err(error).context(format!("membaca README di {}", dir.display())),
+    }
+}
+
+impl Module {
+    async fn all_in(course_dir: &Path, course_slug: &str) -> anyhow::Result<Vec<Module>> {
         let mut modules = Vec::new();
 
-        for dir in sorted_entries(Path::new(LESSONS_DIR)).await? {
-            if !tokio::fs::metadata(&dir).await?.is_dir() {
-                continue;
-            }
+        for dir in subdirs(course_dir).await? {
             let slug = file_stem(&dir);
-
-            let readme = match tokio::fs::read_to_string(dir.join(MODULE_README)).await {
-                Ok(text) => text,
-                Err(error) if error.kind() == ErrorKind::NotFound => String::new(),
-                Err(error) => return Err(error).context(format!("membaca README {slug}")),
-            };
+            let readme = read_readme(&dir).await?;
             let (title, description) = markdown::split_title(&readme);
 
             let mut lessons = Vec::new();
             for file in sorted_entries(&dir).await? {
                 if !has_extension(&file, "md")
-                    || file.file_name().is_some_and(|name| name == MODULE_README)
+                    || file.file_name().is_some_and(|name| name == README)
                 {
                     continue;
                 }
@@ -61,6 +136,7 @@ impl Module {
                 let (lesson_title, body) = markdown::split_title(&text);
 
                 lessons.push(Lesson {
+                    course_slug: course_slug.to_string(),
                     module_slug: slug.clone(),
                     title: lesson_title.unwrap_or(&lesson_slug).to_string(),
                     slug: lesson_slug,
@@ -106,7 +182,7 @@ impl Module {
 
 impl Lesson {
     pub fn url(&self) -> String {
-        format!("/lessons/{}/{}", self.module_slug, self.slug)
+        format!("/{}/{}/{}", self.course_slug, self.module_slug, self.slug)
     }
 
     pub fn body_html(&self) -> String {
@@ -162,6 +238,7 @@ mod tests {
 
     fn lesson(slug: &str, body: &str) -> Lesson {
         Lesson {
+            course_slug: String::from("rust"),
             module_slug: String::from("01-dasar"),
             slug: slug.to_string(),
             title: slug.to_string(),

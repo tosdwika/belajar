@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% block title %}{% endblock %} | Sinau {{ crate::config::app::COURSE_NAME }}</title>
+  <title>{% block title %}{% endblock %} | Sinau</title>
   <link rel="stylesheet" href="/css/app.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-bar">
       <a class="brand" href="/">Sinau</a>
-      <span class="course-label">{{ crate::config::app::COURSE_NAME }}</span>
+      {% block course_label %}{% endblock %}
       {% block account %}
       {% if crate::config::app::login_enabled() %}
       <form class="logout-form" method="post" action="/logout">
@@ -28,12 +28,12 @@
   <footer class="site-footer">
     <div class="container footer-main">
       <div class="footer-about">
-        <p class="footer-brand">Sinau <span class="course-label">{{ crate::config::app::COURSE_NAME }}</span></p>
+        <p class="footer-brand">Sinau</p>
         <p>Belajar sambil praktek: satu konsep kecil di setiap pelajaran, langsung dicoba lewat latihan.</p>
       </div>
       <nav aria-label="Tautan bawah">
         <ul class="footer-links">
-          <li><a href="/">Daftar pelajaran</a></li>
+          <li><a href="/">Semua materi</a></li>
           <li><a href="https://github.com/tosdwika/belajar#readme">Cara memasang di laptop</a></li>
           <li><a href="https://github.com/tosdwika/belajar">Kode sumber di GitHub</a></li>
         </ul>

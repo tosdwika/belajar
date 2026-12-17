@@ -8,7 +8,7 @@ use sqlx::SqlitePool;
 use crate::app::error::{self, AppError};
 use crate::app::models::exercise::Exercise;
 use crate::app::models::exercise_progress::ExerciseProgress;
-use crate::app::models::lesson::{self, Module};
+use crate::app::models::lesson::{self, Course};
 use crate::app::requests::check_exercise_request::CheckExerciseRequest;
 use crate::app::services::exercise_runner::{self, RunResult};
 use crate::app::state::AppState;
@@ -22,8 +22,8 @@ struct ShowView {
     error: Option<String>,
     /// Sudah pernah lulus sebelumnya (tersimpan di database).
     passed_before: bool,
-    /// Judul dan URL pelajaran asal latihan ini, kalau ada.
-    lesson: Option<(String, String)>,
+    /// Materi dan pelajaran asal latihan ini, kalau latihannya ditautkan dari sebuah pelajaran.
+    location: Option<Location>,
     /// Mode public: kode awal ditampilkan tanpa form cek jawaban.
     public: bool,
 }
@@ -46,7 +46,7 @@ pub async fn show(
             result: None,
             error: None,
             passed_before,
-            lesson: lesson_link(&id).await?,
+            location: location(&id).await?,
             public: state.public,
         },
     )
@@ -72,7 +72,7 @@ pub async fn check(
                 result: None,
                 error: Some(message),
                 passed_before,
-                lesson: lesson_link(&id).await?,
+                location: location(&id).await?,
                 public: false,
             },
         );
@@ -91,7 +91,7 @@ pub async fn check(
             result: Some(result),
             error: None,
             passed_before,
-            lesson: lesson_link(&id).await?,
+            location: location(&id).await?,
             public: false,
         },
     )
@@ -112,9 +112,23 @@ pub async fn back_to_show(Path(id): Path<String>) -> Result<Response, AppError> 
     Ok(Redirect::to(&exercise.url()).into_response())
 }
 
-async fn lesson_link(exercise_id: &str) -> anyhow::Result<Option<(String, String)>> {
-    let modules = Module::all().await?;
-    Ok(lesson::lesson_for_exercise(&modules, exercise_id).map(|l| (l.title.clone(), l.url())))
+struct Location {
+    course_title: String,
+    course_url: String,
+    lesson_title: String,
+    lesson_url: String,
+}
+
+async fn location(exercise_id: &str) -> anyhow::Result<Option<Location>> {
+    let courses = Course::all().await?;
+    Ok(
+        lesson::find_exercise(&courses, exercise_id).map(|(course, lesson)| Location {
+            course_title: course.title.clone(),
+            course_url: course.url(),
+            lesson_title: lesson.title.clone(),
+            lesson_url: lesson.url(),
+        }),
+    )
 }
 
 fn render(status: StatusCode, view: ShowView) -> Result<Response, AppError> {

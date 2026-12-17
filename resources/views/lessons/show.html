@@ -1,10 +1,12 @@
 {% extends "layouts/app.html" %}
 
-{% block title %}{{ lesson.title }}{% endblock %}
+{% block title %}{{ lesson.title }} | {{ course.title }}{% endblock %}
+
+{% block course_label %}<span class="course-label">{{ course.title }}</span>{% endblock %}
 
 {% block content %}
 <nav class="breadcrumb" aria-label="Lokasi">
-  <a class="action-link" href="/">Daftar pelajaran</a>
+  <a class="action-link" href="{{ course.url() }}">Daftar pelajaran {{ course.title }}</a>
   <span aria-hidden="true">/</span>
   <span>{{ module.title }}</span>
 </nav>
@@ -23,7 +25,7 @@
   {% if let Some(next) = next %}
   <a class="button" href="{{ next.url() }}">Lanjut: {{ next.title }}</a>
   {% else %}
-  <p class="muted">Ini pelajaran terakhir yang tersedia. <a class="action-link" href="/">Kembali ke daftar pelajaran</a></p>
+  <p class="muted">Ini pelajaran terakhir yang tersedia. <a class="action-link" href="{{ course.url() }}">Kembali ke daftar pelajaran</a></p>
   {% endif %}
 </nav>
 {% endblock %}

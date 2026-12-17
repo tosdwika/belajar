@@ -1,0 +1,14 @@
+<div class="table-scroll" tabindex="0">
+  <table>
+    <thead>
+      <tr>{% for column in table.columns %}<th scope="col">{{ column }}</th>{% endfor %}</tr>
+    </thead>
+    <tbody>
+      {% for row in table.rows %}
+      <tr>{% for value in row %}<td{% if value == "NULL" %} class="sql-null"{% endif %}>{{ value }}</td>{% endfor %}</tr>
+      {% else %}
+      <tr><td>(tidak ada baris)</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>

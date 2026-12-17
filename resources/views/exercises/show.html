@@ -1,15 +1,19 @@
 {% extends "layouts/app.html" %}
 
-{% block title %}Latihan: {{ exercise.title }}{% endblock %}
+{% block title %}Latihan: {{ exercise.title }}{% if let Some(location) = location %} | {{ location.course_title }}{% endif %}{% endblock %}
+
+{% block course_label %}{% if let Some(location) = location %}<span class="course-label">{{ location.course_title }}</span>{% endif %}{% endblock %}
 
 {% block content %}
 <nav class="breadcrumb" aria-label="Lokasi">
-  <a class="action-link" href="/">Daftar pelajaran</a>
+  {% if let Some(location) = location %}
+  <a class="action-link" href="{{ location.course_url }}">Daftar pelajaran {{ location.course_title }}</a>
   <span aria-hidden="true">/</span>
-  {% if let Some((title, url)) = lesson %}
-  <a class="action-link" href="{{ url }}">{{ title }}</a>
-  <span aria-hidden="true">/</span>
+  <a class="action-link" href="{{ location.lesson_url }}">{{ location.lesson_title }}</a>
+  {% else %}
+  <a class="action-link" href="/">Semua materi</a>
   {% endif %}
+  <span aria-hidden="true">/</span>
   <span>Latihan</span>
 </nav>
 
@@ -26,16 +30,52 @@
 <section class="result {% if result.passed() %}result-passed{% endif %}" aria-labelledby="result-title">
   {% if result.passed() %}
   <h2 id="result-title">Lulus</h2>
+  {% if exercise.is_sql() %}
+  <p>Hasil query-mu sama dengan yang diharapkan, dan latihan ini ditandai selesai di daftar pelajaran.</p>
+  {% else %}
   <p>Semua test berhasil. Kodemu sudah benar, dan latihan ini ditandai selesai di daftar pelajaran.</p>
+  {% endif %}
   {% else if result.timed_out() %}
   <h2 id="result-title">Waktu habis</h2>
   <p>Kodemu berjalan terlalu lama, jadi dihentikan. Mungkin ada perulangan yang tidak pernah berhenti.</p>
+  {% else if let Some(sql) = result.sql %}
+  <h2 id="result-title">Belum lulus</h2>
+  {% if sql.actual.is_some() %}
+  <p>Query-mu sudah bisa jalan, tapi hasilnya belum sama dengan yang diharapkan.</p>
+  {% else %}
+  <p>Query-mu belum bisa dijalankan. Baca pesannya di bawah, ubah kodenya, lalu cek lagi.</p>
+  {% endif %}
   {% else if !result.failures.is_empty() %}
   <h2 id="result-title">Belum lulus</h2>
   <p>Kodemu sudah bisa jalan, tapi ada test yang belum lulus. Lihat penjelasan tiap test di bawah, ubah kodenya, lalu cek lagi.</p>
   {% else %}
   <h2 id="result-title">Belum lulus</h2>
   <p>Ada yang perlu diperbaiki. Baca petunjuk dan output di bawah, ubah kodenya, lalu cek lagi.</p>
+  {% endif %}
+
+  {% if let Some(sql) = result.sql %}
+  {% if let Some(reason) = sql.reason %}
+  <p class="sql-reason">{% if sql.actual.is_some() %}{{ reason }}{% else %}Pesan error: <code>{{ reason }}</code>{% endif %}</p>
+  {% endif %}
+  {% if !result.passed() %}
+  <div class="sql-compare">
+    {% if let Some(actual) = sql.actual %}
+    <figure class="sql-result">
+      <figcaption>Hasil kodemu ({{ actual.rows.len() }} baris)</figcaption>
+      {% let table = actual %}{% include "exercises/sql_table.html" %}
+    </figure>
+    {% endif %}
+    <figure class="sql-result sql-result-expected">
+      <figcaption>Yang diharapkan ({{ sql.expected.rows.len() }} baris)</figcaption>
+      {% let table = sql.expected %}{% include "exercises/sql_table.html" %}
+    </figure>
+  </div>
+  {% else if let Some(actual) = sql.actual %}
+  <figure class="sql-result">
+    <figcaption>Hasil kodemu ({{ actual.rows.len() }} baris)</figcaption>
+    {% let table = actual %}{% include "exercises/sql_table.html" %}
+  </figure>
+  {% endif %}
   {% endif %}
 
   {% for failure in result.failures %}
@@ -76,7 +116,7 @@
   {% endif %}
 
   {% if !result.output.is_empty() %}
-  <details {% if !result.passed() && result.failures.is_empty() %}open{% endif %}>
+  <details {% if !result.passed() && result.failures.is_empty() && result.sql.is_none() %}open{% endif %}>
     <summary>Output asli dari compiler dan test</summary>
     <pre><code>{{ result.output }}</code></pre>
   </details>
@@ -120,8 +160,8 @@
   document.getElementById('check-form').addEventListener('submit', () => {
     checkButton.disabled = true;
     checkButton.textContent = 'Sedang dicek...';
-    checkStatus.textContent =
-      'Kodemu sedang di-compile dan dites. Cek pertama bisa sampai sekitar 1 menit, cek berikutnya jauh lebih cepat.';
+    checkStatus.textContent = {% if exercise.is_sql() %}'Query-mu sedang dijalankan di data contoh.'{% else %}
+      'Kodemu sedang di-compile dan dites. Cek pertama bisa sampai sekitar 1 menit, cek berikutnya jauh lebih cepat.'{% endif %};
   });
   // Kembali lewat tombol Back bisa memulihkan halaman dari cache dalam keadaan "Sedang dicek...".
   window.addEventListener('pageshow', (event) => {

@@ -1,0 +1,54 @@
+{% extends "layouts/app.html" %}
+
+{% block title %}Daftar pelajaran {{ course.title }}{% endblock %}
+
+{% block course_label %}<span class="course-label">{{ course.title }}</span>{% endblock %}
+
+{% block content %}
+<nav class="breadcrumb" aria-label="Lokasi">
+  <a class="action-link" href="/">Semua materi</a>
+  <span aria-hidden="true">/</span>
+  <span>{{ course.title }}</span>
+</nav>
+
+<h1>Belajar {{ course.title }} sambil praktek</h1>
+<div class="lead">{{ course.description_html()|safe }}</div>
+
+{% if let Some(lesson) = next_lesson %}
+<p class="continue">
+  <a class="button" href="{{ lesson.url() }}">Lanjutkan: {{ lesson.title }}</a>
+</p>
+{% endif %}
+
+{% if course.modules.is_empty() %}
+<section class="panel" aria-labelledby="empty-title">
+  <h2 id="empty-title">Belum ada pelajaran</h2>
+  <p>Pelajaran dibaca dari folder <code>resources/lessons/{{ course.slug }}</code>. Folder itu masih kosong, jadi daftar modul muncul di sini setelah file pelajaran pertama ditambahkan.</p>
+</section>
+{% else %}
+{% for module in course.modules %}
+<section class="panel" aria-labelledby="module-{{ module.slug }}">
+  <h2 id="module-{{ module.slug }}">{% if let Some(number) = module.number() %}Modul {{ number }}: {% endif %}{{ module.title }}</h2>
+  <div class="module-description">{{ module.description_html()|safe }}</div>
+  {% let total = module.exercise_count() %}
+  {% if total > 0 && !public %}
+  <p class="progress">{{ module.passed_count(passed) }} dari {{ total }} latihan sudah lulus</p>
+  {% endif %}
+
+  {% if module.lessons.is_empty() %}
+  <p class="muted">Modul ini belum punya pelajaran.</p>
+  {% else %}
+  <ol class="lesson-list">
+    {% for lesson in module.lessons %}
+    {% let lesson_total = lesson.exercise_ids().len() %}
+    <li>
+      <a href="{{ lesson.url() }}">{{ lesson.title }}</a>
+      {% if !public && lesson_total > 0 && lesson.passed_count(passed) == lesson_total %}<span class="done">Latihan selesai</span>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+</section>
+{% endfor %}
+{% endif %}
+{% endblock %}

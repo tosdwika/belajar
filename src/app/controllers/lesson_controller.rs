@@ -1,13 +1,14 @@
 use askama::Template;
 use axum::extract::Path;
-use axum::response::{Html, IntoResponse, Response};
+use axum::response::{Html, IntoResponse, Redirect, Response};
 
 use crate::app::error::{self, AppError};
-use crate::app::models::lesson::{self, Lesson, Module};
+use crate::app::models::lesson::{self, Course, Lesson, Module};
 
 #[derive(Template)]
 #[template(path = "lessons/show.html")]
 struct ShowView<'a> {
+    course: &'a Course,
     module: &'a Module,
     lesson: &'a Lesson,
     previous: Option<&'a Lesson>,
@@ -15,12 +16,13 @@ struct ShowView<'a> {
 }
 
 pub async fn show(
-    Path((module_slug, lesson_slug)): Path<(String, String)>,
+    Path((course_slug, module_slug, lesson_slug)): Path<(String, String, String)>,
 ) -> Result<Response, AppError> {
-    let modules = Module::all().await?;
-    let lessons = lesson::in_order(&modules);
-
     // Slug dicocokkan ke daftar yang ada, tidak pernah dipakai sebagai path file.
+    let Some(course) = Course::find(&course_slug).await? else {
+        return Ok(error::not_found().await);
+    };
+    let lessons = lesson::in_order(&course.modules);
     let Some(index) = lessons
         .iter()
         .position(|(module, lesson)| module.slug == module_slug && lesson.slug == lesson_slug)
@@ -30,6 +32,7 @@ pub async fn show(
 
     let (module, lesson) = lessons[index];
     let view = ShowView {
+        course: &course,
         module,
         lesson,
         previous: index.checked_sub(1).map(|i| lessons[i].1),
@@ -37,4 +40,11 @@ pub async fn show(
     };
 
     Ok(Html(view.render()?).into_response())
+}
+
+/// Alamat lama sebelum ada materi SQL (/lessons/...) selalu milik materi Rust.
+pub async fn redirect_old_url(
+    Path((module_slug, lesson_slug)): Path<(String, String)>,
+) -> Redirect {
+    Redirect::permanent(&format!("/rust/{module_slug}/{lesson_slug}"))
 }

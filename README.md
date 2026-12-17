@@ -1,8 +1,9 @@
-# Sinau: belajar Rust sambil praktek
+# Sinau: belajar Rust dan SQL sambil praktek
 
-Sinau adalah aplikasi untuk belajar bahasa pemrograman **Rust** dari nol sampai siap kerja.
-Setiap pelajaran membahas satu hal kecil dengan bahasa sederhana, lalu kamu langsung mencoba
-lewat latihan. Kodemu dicek otomatis, dan kalau salah, kamu dapat petunjuk dalam Bahasa Indonesia.
+Sinau adalah aplikasi untuk belajar bahasa pemrograman **Rust** dan bahasa database **SQL** dari nol
+sampai siap kerja. Setiap pelajaran membahas satu hal kecil dengan bahasa sederhana, lalu kamu
+langsung mencoba lewat latihan. Jawabanmu dicek otomatis, dan kalau salah, kamu dapat petunjuk
+dalam Bahasa Indonesia.
 
 Versi online: https://belajar.dwika.tech (harus login, hanya untuk pengguna yang diberi akun).
 
@@ -14,7 +15,9 @@ dipakai di dunia kerja, misalnya program command line, web API, dan aplikasi yan
 Bayangkan seperti kursus memasak. Setiap pelajaran adalah satu resep kecil. Setelah membaca
 resepnya, kamu langsung memasak sendiri (latihan), lalu ada juri yang mencicipi (test otomatis).
 
-Isinya 16 modul, 43 pelajaran, dan 39 latihan:
+Ada dua materi.
+
+**Rust**: 16 modul, 43 pelajaran, dan 39 latihan.
 
 | Modul | Materi |
 |---|---|
@@ -35,6 +38,28 @@ Isinya 16 modul, 43 pelajaran, dan 39 latihan:
 | 14 | Database dengan SQLx |
 | 15 | Praktik kerja nyata: konfigurasi, log, keamanan, Docker, CI |
 
+**SQL**: 13 modul, 33 pelajaran, dan 32 latihan, untuk orang awam yang belum pernah memakai database.
+Semua latihan memakai data contoh Toko Sinau (pelanggan, produk, pesanan, karyawan).
+
+| Modul | Materi |
+|---|---|
+| 0 | Kenalan: database, tabel, baris, kolom, dan data Toko Sinau |
+| 1 | Mengambil data: `SELECT`, `AS`, hitungan |
+| 2 | Menyaring: `WHERE`, `AND`/`OR`, `IN`, `BETWEEN`, `LIKE`, `NULL` |
+| 3 | Mengurutkan dan membatasi: `ORDER BY`, `LIMIT`, `DISTINCT` |
+| 4 | Merangkum: `COUNT`, `SUM`, `AVG`, `GROUP BY`, `HAVING` |
+| 5 | Menggabungkan tabel: primary key, foreign key, `JOIN`, `LEFT JOIN`, self join |
+| 6 | Subquery dan `WITH` (CTE) |
+| 7 | `CASE`, fungsi teks, dan fungsi tanggal |
+| 8 | Fungsi jendela: `ROW_NUMBER`, `RANK`, total berjalan, `LAG` |
+| 9 | Mengubah data: `INSERT`, `UPDATE`, `DELETE` |
+| 10 | Membuat tabel: `CREATE TABLE`, constraint, index |
+| 11 | Transaksi: `BEGIN`, `COMMIT`, `ROLLBACK` |
+| 12 | Praktik kerja: laporan penjualan, rekap pelanggan, kebiasaan aman |
+
+Latihan SQL memakai SQLite. Setiap kali dicek, Sinau membuat salinan baru data contoh di memori,
+menjalankan query-mu (paling lama 3 detik), lalu membandingkan hasilnya dengan hasil kunci jawaban.
+
 Kalau kamu pernah memakai Laravel, struktur folder aplikasi ini sengaja dibuat mirip Laravel
 (routes, controllers, models, views), jadi lebih mudah dipahami.
 
@@ -46,8 +71,9 @@ Kalau kamu pernah memakai Laravel, struktur folder aplikasi ini sengaja dibuat m
 | Web server | Axum 0.8 dan Tokio |
 | Tampilan (view) | Askama, file di `resources/views` |
 | Database | SQLite lewat SQLx, menyimpan latihan yang sudah lulus |
-| Isi pelajaran | File Markdown di `resources/lessons` |
-| Latihan | Crate Rust di folder `exercises`, dicek dengan `cargo test` |
+| Isi pelajaran | File Markdown di `resources/lessons/<materi>` |
+| Latihan Rust | Crate Rust di folder `exercises`, dicek dengan `cargo test` |
+| Latihan SQL | File `.sql` di `exercises/sql`, dicek di database SQLite sementara |
 | Server online | Docker (berisi compiler Rust) di belakang nginx, dengan halaman login, dikirim otomatis oleh GitHub Actions |
 
 Peta folder, dibandingkan dengan Laravel:
@@ -159,12 +185,18 @@ cargo clippy --all-targets -- -D warnings
 cargo test
 ```
 
-Menambah pelajaran: buat file Markdown baru di `resources/lessons/<nn-modul>/`.
-Urutan mengikuti nama file, jadi beri awalan angka (`01-`, `02-`, ...).
+Menambah pelajaran: buat file Markdown baru di `resources/lessons/<materi>/<nn-modul>/`.
+Urutan mengikuti nama file, jadi beri awalan angka (`01-`, `02-`, ...). Materi baru cukup berupa
+folder baru di `resources/lessons` dengan `README.md` berisi judul dan deskripsinya.
 
 Menambah latihan: buat tiga file dengan nama yang sama, yaitu `exercises/starters/<id>.rs`
 (kode awal dan petunjuk), `exercises/tests/<id>.rs` (test), dan `exercises/solutions/<id>.rs`
 (kunci jawaban). Setelah itu tulis link `[judul](/exercises/<id>)` di pelajarannya.
+
+Menambah latihan SQL: buat `exercises/sql/starters/<id>.sql` (petunjuk di komentar `--` paling atas,
+lalu kode awal) dan `exercises/sql/tests/<id>.sql` (kunci jawaban). Untuk latihan yang mengubah data,
+tulis baris `-- @cek` di kunci jawaban, lalu query yang hasilnya dibandingkan setelah jawaban dijalankan.
+Test `every_exercise_has_working_answer_and_unsolved_starter` memeriksa semua latihan SQL.
 
 ## Versi online dan deploy otomatis
 

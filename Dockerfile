@@ -41,6 +41,8 @@ ENV CARGO_NET_OFFLINE=true
 # Kunci jawaban (exercises/solutions) sengaja tidak ikut.
 COPY --chown=app:app exercises/starters exercises/starters
 COPY --chown=app:app exercises/tests exercises/tests
+# Latihan SQL dicek dengan membandingkan hasil kunci jawaban, jadi kuncinya harus ikut.
+COPY --chown=app:app exercises/sql exercises/sql
 COPY --chown=app:app public public
 COPY --chown=app:app resources resources
 COPY --chown=app:app lang lang
