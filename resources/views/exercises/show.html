@@ -30,10 +30,42 @@
   {% else if result.timed_out() %}
   <h2 id="result-title">Waktu habis</h2>
   <p>Kodemu berjalan terlalu lama, jadi dihentikan. Mungkin ada perulangan yang tidak pernah berhenti.</p>
+  {% else if !result.failures.is_empty() %}
+  <h2 id="result-title">Belum lulus</h2>
+  <p>Kodemu sudah bisa jalan, tapi ada test yang belum lulus. Lihat penjelasan tiap test di bawah, ubah kodenya, lalu cek lagi.</p>
   {% else %}
   <h2 id="result-title">Belum lulus</h2>
   <p>Ada yang perlu diperbaiki. Baca petunjuk dan output di bawah, ubah kodenya, lalu cek lagi.</p>
   {% endif %}
+
+  {% for failure in result.failures %}
+  <article class="failure">
+    <h3>Test <code>{{ failure.test }}</code> belum lulus</h3>
+    {% if let Some(code) = failure.checked_code %}
+    <p class="failure-label">Yang dicek oleh test:</p>
+    <pre><code>{{ code }}</code></pre>
+    {% endif %}
+    {% if let Some(code) = failure.answer_line %}
+    <p class="failure-label">Kodemu berhenti di baris {{ failure.line }}:</p>
+    <pre><code>{{ code }}</code></pre>
+    {% endif %}
+    {% if let Some((actual, expected)) = failure.comparison() %}
+    <dl class="compare">
+      <div class="compare-row">
+        <dt>Hasil kodemu</dt>
+        <dd><code>{{ actual }}</code></dd>
+      </div>
+      <div class="compare-row compare-expected">
+        <dt>Yang diharapkan</dt>
+        <dd><code>{{ expected }}</code></dd>
+      </div>
+    </dl>
+    {% endif %}
+    {% if let Some(note) = failure.note() %}
+    <p>Pesan dari test: <code>{{ note }}</code></p>
+    {% endif %}
+  </article>
+  {% endfor %}
 
   {% if !result.hints.is_empty() %}
   <ul class="hints">
@@ -44,7 +76,7 @@
   {% endif %}
 
   {% if !result.output.is_empty() %}
-  <details {% if !result.passed() %}open{% endif %}>
+  <details {% if !result.passed() && result.failures.is_empty() %}open{% endif %}>
     <summary>Output asli dari compiler dan test</summary>
     <pre><code>{{ result.output }}</code></pre>
   </details>

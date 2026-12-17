@@ -4,7 +4,7 @@ Sinau adalah aplikasi untuk belajar bahasa pemrograman **Rust** dari nol sampai 
 Setiap pelajaran membahas satu hal kecil dengan bahasa sederhana, lalu kamu langsung mencoba
 lewat latihan. Kodemu dicek otomatis, dan kalau salah, kamu dapat petunjuk dalam Bahasa Indonesia.
 
-Versi online: https://belajar.dwika.tech (dikunci password, hanya untuk pengguna yang diberi akses).
+Versi online: https://belajar.dwika.tech (harus login, hanya untuk pengguna yang diberi akun).
 
 ## Isi dan tujuan
 
@@ -48,7 +48,7 @@ Kalau kamu pernah memakai Laravel, struktur folder aplikasi ini sengaja dibuat m
 | Database | SQLite lewat SQLx, menyimpan latihan yang sudah lulus |
 | Isi pelajaran | File Markdown di `resources/lessons` |
 | Latihan | Crate Rust di folder `exercises`, dicek dengan `cargo test` |
-| Server online | Docker (berisi compiler Rust) di belakang nginx dengan password, dikirim otomatis oleh GitHub Actions |
+| Server online | Docker (berisi compiler Rust) di belakang nginx, dengan halaman login, dikirim otomatis oleh GitHub Actions |
 
 Peta folder, dibandingkan dengan Laravel:
 
@@ -144,6 +144,7 @@ Salin `.env.example` menjadi `.env`, lalu ubah isinya. Contohnya `APP_PORT=8080`
 | `APP_PORT` | nomor port | `8000` |
 | `APP_HOST` | alamat yang didengar server; biarkan `127.0.0.1` kecuali di dalam Docker | `127.0.0.1` |
 | `APP_MODE` | `local` (lengkap) atau `public` (hanya baca, cek jawaban dimatikan) | `local` |
+| `APP_LOGIN` | `true` = semua halaman harus login dulu; wajib kalau `APP_HOST` bukan `127.0.0.1` | `false` |
 | `APP_URL` | alamat publik kalau dipasang di belakang nginx, misalnya `https://belajar.dwika.tech` | kosong |
 | `DATABASE_URL` | lokasi file database progres | `sqlite://database/database.sqlite?mode=rwc` |
 | `RUST_LOG` | seberapa banyak log yang ditampilkan | `info` |
@@ -169,9 +170,9 @@ Menambah latihan: buat tiga file dengan nama yang sama, yaitu `exercises/starter
 
 Versi online di https://belajar.dwika.tech adalah aplikasi lengkap: pelajaran bisa dibaca dan
 jawaban latihan bisa dicek. Karena mengecek jawaban berarti menjalankan kode yang diketik,
-pintunya dikunci: nginx meminta username dan password sebelum halaman apa pun terbuka.
-Progres dan jawaban disimpan satu untuk semua orang yang login, jadi bagikan password
-hanya ke orang yang memang memakainya bersama.
+pintunya dikunci: setiap halaman meminta login dulu. Akun dibuat oleh pengelola server,
+tidak ada pendaftaran sendiri. Progres dan jawaban disimpan satu untuk semua akun, jadi
+berikan akun hanya ke orang yang memang memakainya bersama.
 
 Container di server juga dibatasi: tidak berjalan sebagai root, tidak bisa mengunduh crate,
 dan memori, CPU, serta jumlah prosesnya dibatasi.
@@ -190,12 +191,20 @@ Setiap kali ada push ke branch `main`, GitHub Actions bekerja seperti ban berjal
 Secret yang dibutuhkan di GitHub (Settings, Secrets and variables, Actions):
 `SSH_HOST`, `SSH_PORT`, `SSH_USERNAME`, `SSH_PASSWORD`.
 
-Di server, nginx meneruskan `belajar.dwika.tech` ke container yang hanya dibuka di `127.0.0.1:8096`.
-Untuk menambah atau mengganti password pengguna, jalankan di server:
+Di server, nginx meneruskan `belajar.dwika.tech` ke container yang hanya dibuka di `127.0.0.1:8096`,
+dan membatasi percobaan login supaya password tidak bisa ditebak beramai-ramai.
+
+Untuk membuat akun, atau mengganti password akun yang sudah ada, jalankan di server:
 
 ```sh
-htpasswd /etc/nginx/sinau.htpasswd namapengguna
+docker exec -it sinau rust-learn user:create namapengguna
 ```
+
+Password diketik dua kali dan tidak tampil di layar. Mengganti password otomatis
+mengeluarkan semua login lama akun itu.
+
+Di laptop, login biasanya tidak perlu. Kalau ingin mencobanya, isi `APP_LOGIN=true` di `.env`,
+lalu buat akun dengan `cargo run -- user:create namapengguna`.
 
 ## Lisensi
 

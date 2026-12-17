@@ -1,6 +1,6 @@
 {
   "JoinHandle<": "Itu masih struk pengambilan (`JoinHandle`) dari `tokio::spawn`, bukan hasilnya. Ambil hasilnya dengan `.await`, lalu `.unwrap()`.",
-  "assertion `left == right` failed": "Kodenya sudah bisa jalan, tapi hasilnya belum sesuai. `left` adalah hasil dari kodemu, `right` adalah hasil yang diharapkan.",
+  "assertion `left == right` failed": "Kodenya sudah bisa jalan, tapi hasilnya belum sesuai. Di output asli, `left` artinya hasil kodemu dan `right` artinya hasil yang diharapkan.",
   "attempt to divide by zero": "Ada pembagian dengan nol. Cek dulu pembaginya sebelum membagi.",
   "called `Option::unwrap()` on a `None` value": "Ada `.unwrap()` yang bertemu `None`, jadi program panik. Tangani kemungkinan kosong dengan `match`, `if let`, atau ubah jadi error dengan `.ok_or(...)`.",
   "called `Result::unwrap()` on an `Err` value": "Ada `.unwrap()` yang bertemu `Err`, jadi program panik. Ganti dengan `?`, atau tangani error-nya dengan `match`.",

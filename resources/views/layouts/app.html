@@ -11,6 +11,13 @@
     <div class="container header-bar">
       <a class="brand" href="/">Sinau</a>
       <span class="course-label">{{ crate::config::app::COURSE_NAME }}</span>
+      {% block account %}
+      {% if crate::config::app::login_enabled() %}
+      <form class="logout-form" method="post" action="/logout">
+        <button type="submit" class="button-secondary">Keluar</button>
+      </form>
+      {% endif %}
+      {% endblock %}
     </div>
   </header>
 

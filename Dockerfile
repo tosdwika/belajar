@@ -49,7 +49,10 @@ COPY --from=build /app/target/release/rust-learn /usr/local/bin/rust-learn
 RUN mkdir -p database exercises/work
 
 # APP_HOST 0.0.0.0 hanya di dalam container; port container dibuka ke 127.0.0.1 server saja.
+# Login wajib: siapa pun yang bisa membuka app ini bisa menjalankan kode di dalam container.
+# Buat akun: docker exec -it <container> rust-learn user:create <nama>
 ENV APP_MODE=local \
+    APP_LOGIN=true \
     APP_HOST=0.0.0.0 \
     APP_PORT=8000 \
     DATABASE_URL=sqlite://database/database.sqlite?mode=rwc \

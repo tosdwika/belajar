@@ -1,4 +1,5 @@
 use std::net::{IpAddr, Ipv4Addr, SocketAddr};
+use std::sync::OnceLock;
 
 use anyhow::Context;
 
@@ -8,6 +9,13 @@ const DEFAULT_DATABASE_URL: &str = "sqlite://database/database.sqlite?mode=rwc";
 /// Materi yang sedang dipelajari, tampil di header dan judul tab.
 /// Satu materi dulu; kalau nanti ada materi lain, pindahkan nama ini ke data per materi.
 pub const COURSE_NAME: &str = "Rust";
+
+/// Diisi sekali saat start dari `APP_LOGIN`, supaya layout bisa menampilkan tombol Keluar.
+pub static LOGIN_ENABLED: OnceLock<bool> = OnceLock::new();
+
+pub fn login_enabled() -> bool {
+    LOGIN_ENABLED.get().copied().unwrap_or(false)
+}
 
 pub struct AppConfig {
     pub port: u16,
@@ -22,6 +30,9 @@ pub struct AppConfig {
     /// `APP_MODE=public`: versi online, hanya baca. Cek jawaban dimatikan karena
     /// app ini menjalankan kode apa pun yang dikirim, dan progres hanya untuk satu orang.
     pub public: bool,
+    /// `APP_LOGIN=true`: semua halaman harus login dulu. Wajib kalau APP_HOST bukan 127.0.0.1,
+    /// karena siapa pun yang bisa membuka app ini bisa menjalankan kode di server.
+    pub login: bool,
 }
 
 impl AppConfig {
@@ -61,13 +72,38 @@ impl AppConfig {
             }
         };
 
+        let login = match std::env::var("APP_LOGIN").as_deref() {
+            Ok("true") => true,
+            Ok("false") | Ok("") | Err(_) => false,
+            Ok(other) => {
+                anyhow::bail!("APP_LOGIN harus true atau false, isinya sekarang: {other}")
+            }
+        };
+        if public && login {
+            anyhow::bail!("APP_LOGIN=true tidak dipakai di APP_MODE=public. Pilih salah satu.");
+        }
+        if !public && !login && !host.is_loopback() {
+            anyhow::bail!(
+                "APP_HOST={host} membuka app ke jaringan, padahal app ini menjalankan kode. \
+                 Pasang APP_LOGIN=true, atau pakai APP_HOST=127.0.0.1."
+            );
+        }
+
         Ok(Self {
             port,
             host,
             url,
             database_url,
             public,
+            login,
         })
+    }
+
+    /// Cookie login hanya dikirim lewat HTTPS kalau alamat publiknya HTTPS.
+    pub fn secure_cookie(&self) -> bool {
+        self.url
+            .as_deref()
+            .is_some_and(|url| url.starts_with("https://"))
     }
 
     pub fn addr(&self) -> SocketAddr {

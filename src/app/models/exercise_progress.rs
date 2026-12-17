@@ -36,16 +36,7 @@ mod tests {
 
     #[tokio::test]
     async fn marks_each_exercise_once() {
-        // Satu koneksi saja: setiap koneksi :memory: punya database sendiri.
-        let db = sqlx::sqlite::SqlitePoolOptions::new()
-            .max_connections(1)
-            .connect("sqlite::memory:")
-            .await
-            .unwrap();
-        sqlx::migrate!("./database/migrations")
-            .run(&db)
-            .await
-            .unwrap();
+        let db = crate::app::models::test_database().await;
 
         assert!(!ExerciseProgress::has_passed(&db, "m00_01").await.unwrap());
 

@@ -10,6 +10,7 @@ use tokio::time::timeout;
 
 use crate::app::models::exercise::{EXERCISES_DIR, Exercise};
 use crate::app::support::markdown;
+use crate::app::support::test_failures::{self, TestFailure};
 
 const HINTS_FILE: &str = "lang/id/errors.json";
 // Compile pertama ikut meng-compile semua library latihan (tokio, axum, sqlx): ±1 menit di laptop biasa.
@@ -42,6 +43,8 @@ pub struct RunResult {
     pub outcome: Outcome,
     pub output: String,
     pub hints: Vec<Hint>,
+    /// Test yang gagal, sudah dibaca dari output untuk ditampilkan dengan bahasa sederhana.
+    pub failures: Vec<TestFailure>,
 }
 
 impl RunResult {
@@ -74,14 +77,14 @@ pub async fn run(exercise: &Exercise, code: &str) -> anyhow::Result<RunResult> {
         .kill_on_drop(true);
 
     let Ok(compiled) = timeout(COMPILE_TIMEOUT, compile.output()).await else {
-        return finish(Outcome::TimedOut, String::new()).await;
+        return finish(id, Outcome::TimedOut, String::new()).await;
     };
     let compiled = compiled.context("menjalankan cargo (apakah Rust sudah terpasang?)")?;
     let (mut output, executable) = read_build_messages(&compiled, id);
 
     let Some(executable) = executable.filter(|_| compiled.status.success()) else {
         output.push_str(&String::from_utf8_lossy(&compiled.stderr));
-        return finish(Outcome::Failed, output).await;
+        return finish(id, Outcome::Failed, output).await;
     };
 
     let mut test = Command::new(executable);
@@ -91,7 +94,7 @@ pub async fn run(exercise: &Exercise, code: &str) -> anyhow::Result<RunResult> {
         .kill_on_drop(true);
 
     let Ok(tested) = timeout(RUN_TIMEOUT, test.output()).await else {
-        return finish(Outcome::TimedOut, output).await;
+        return finish(id, Outcome::TimedOut, output).await;
     };
     let tested = tested.context("menjalankan test latihan")?;
     output.push_str(&String::from_utf8_lossy(&tested.stdout));
@@ -102,7 +105,7 @@ pub async fn run(exercise: &Exercise, code: &str) -> anyhow::Result<RunResult> {
     } else {
         Outcome::Failed
     };
-    finish(outcome, output).await
+    finish(id, outcome, output).await
 }
 
 /// Kembalikan kode awal. Ikut mengantre supaya tidak menghapus jawaban yang sedang di-compile.
@@ -136,13 +139,41 @@ fn read_build_messages(compiled: &Output, id: &str) -> (String, Option<PathBuf>)
     (messages, executable)
 }
 
-async fn finish(outcome: Outcome, output: String) -> anyhow::Result<RunResult> {
+async fn finish(id: &str, outcome: Outcome, output: String) -> anyhow::Result<RunResult> {
     let hints = find_hints(&output).await?;
+    let failures = find_failures(id, &output).await;
     Ok(RunResult {
         outcome,
         output: truncate(output),
         hints,
+        failures,
     })
+}
+
+/// Test yang gagal, lengkap dengan kode test yang mengecek dan baris jawaban tempat program berhenti.
+async fn find_failures(id: &str, output: &str) -> Vec<TestFailure> {
+    let mut failures = test_failures::parse(output);
+    let test_file = format!("tests/{id}.rs");
+    let answer_file = format!("work/{id}.rs");
+    // File yang gagal dibaca cukup dilewati: output asli tetap tampil di bawahnya.
+    let test_source = tokio::fs::read_to_string(format!("{EXERCISES_DIR}/{test_file}")).await;
+    let answer_source = tokio::fs::read_to_string(format!("{EXERCISES_DIR}/{answer_file}")).await;
+
+    for failure in &mut failures {
+        if failure.file_ends_with(&test_file)
+            && let Ok(source) = &test_source
+        {
+            failure.checked_code = test_failures::statement_at(source, failure.line);
+        } else if failure.file_ends_with(&answer_file)
+            && let Ok(source) = &answer_source
+        {
+            failure.answer_line = source
+                .lines()
+                .nth(failure.line.saturating_sub(1))
+                .map(|text| text.trim().to_string());
+        }
+    }
+    failures
 }
 
 /// Petunjuk bahasa bayi untuk setiap pola di lang/id/errors.json yang muncul di output.

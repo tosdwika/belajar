@@ -7,6 +7,8 @@ pub struct AppState {
     pub db: SqlitePool,
     /// Mode public: hanya baca, tanpa cek jawaban dan tanpa progres.
     pub public: bool,
+    /// Tambah tanda `Secure` di cookie login (alamat publiknya HTTPS).
+    pub secure_cookie: bool,
 }
 
 /// Controller yang hanya butuh database cukup menulis `State<SqlitePool>`.

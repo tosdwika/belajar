@@ -36,11 +36,21 @@ async fn main() -> anyhow::Result<()> {
     // Migration jalan otomatis saat start (di Laravel: `php artisan migrate`).
     sqlx::migrate!("./database/migrations").run(&db).await?;
 
+    // Ada argumen = perintah terminal (seperti `php artisan`), bukan menjalankan server.
+    let args: Vec<String> = std::env::args().skip(1).collect();
+    if !args.is_empty() {
+        return app::console::run(&db, &args).await;
+    }
+
+    config::app::LOGIN_ENABLED
+        .set(config.login)
+        .expect("LOGIN_ENABLED hanya diisi sekali");
     let state = AppState {
-        db,
+        db: db.clone(),
         public: config.public,
+        secure_cookie: config.secure_cookie(),
     };
-    let mut app = routes::web::routes(config.public)
+    let mut app = routes::web::routes(config.public, config.login)
         .with_state(state)
         // URL yang tidak ada di routes dicari sebagai file di public/ (seperti Laravel).
         // Path relatif: jalankan `cargo run` dari folder proyek.
@@ -53,6 +63,13 @@ async fn main() -> anyhow::Result<()> {
             header::CACHE_CONTROL,
             HeaderValue::from_static("no-cache"),
         ));
+    // Dipasang sebelum pemeriksaan Host/Origin, jadi berjalan sesudahnya (layer terakhir = paling luar).
+    if config.login {
+        app = app.layer(axum::middleware::from_fn_with_state(
+            db,
+            app::middleware::authenticate::handle,
+        ));
+    }
     // Mode public dibuka lewat domain (nginx) dan tidak punya route POST, jadi pemeriksaan
     // Host/Origin khusus localhost hanya dipakai di mode local.
     if !config.public {
@@ -65,9 +82,10 @@ async fn main() -> anyhow::Result<()> {
 
     let listener = tokio::net::TcpListener::bind(config.addr()).await?;
     tracing::info!(
-        "listening on http://{} (mode {})",
+        "listening on http://{} (mode {}, login {})",
         config.addr(),
-        if config.public { "public" } else { "local" }
+        if config.public { "public" } else { "local" },
+        if config.login { "wajib" } else { "mati" }
     );
     axum::serve(listener, app).await?;
 

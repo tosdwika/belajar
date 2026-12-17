@@ -1,0 +1,33 @@
+{% extends "layouts/app.html" %}
+
+{% block title %}Masuk{% endblock %}
+
+{% block account %}{% endblock %}
+
+{% block content %}
+<div class="auth">
+  <h1>Masuk ke Sinau</h1>
+  <p class="lead">Masuk dulu untuk membuka pelajaran dan mengecek jawaban latihan.</p>
+
+  <form class="auth-form" method="post" action="/login">
+    {% if let Some(error) = error %}
+    <p class="field-error" id="login-error">{{ error }}</p>
+    {% endif %}
+
+    <label for="username">Nama pengguna</label>
+    <input id="username" name="username" type="text" value="{{ username }}" required maxlength="64"
+      autocomplete="username" autocapitalize="off" spellcheck="false"
+      {% if username.is_empty() %}autofocus{% endif %}
+      {% if error.is_some() %}aria-invalid="true" aria-describedby="login-error"{% endif %}>
+
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" required autocomplete="current-password"
+      {% if !username.is_empty() %}autofocus{% endif %}
+      {% if error.is_some() %}aria-invalid="true" aria-describedby="login-error"{% endif %}>
+
+    <button type="submit" class="button">Masuk</button>
+  </form>
+
+  <p class="muted auth-note">Akun dibuat oleh pengelola Sinau. Mau belajar tanpa akun? Pasang Sinau di laptopmu, caranya ada di <a href="https://github.com/tosdwika/belajar#readme">panduan pemasangan</a>.</p>
+</div>
+{% endblock %}
