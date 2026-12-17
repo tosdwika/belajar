@@ -1,2 +1,204 @@
-# belajar
-Module Belajar Mengkodingan
+# Sinau: belajar Rust sambil praktek
+
+Sinau adalah aplikasi untuk belajar bahasa pemrograman **Rust** dari nol sampai siap kerja.
+Setiap pelajaran membahas satu hal kecil dengan bahasa sederhana, lalu kamu langsung mencoba
+lewat latihan. Kodemu dicek otomatis, dan kalau salah, kamu dapat petunjuk dalam Bahasa Indonesia.
+
+Versi online: https://belajar.dwika.tech (dikunci password, hanya untuk pengguna yang diberi akses).
+
+## Isi dan tujuan
+
+Tujuannya sederhana: orang yang belum pernah memakai Rust bisa menulis program Rust yang
+dipakai di dunia kerja, misalnya program command line, web API, dan aplikasi yang memakai database.
+
+Bayangkan seperti kursus memasak. Setiap pelajaran adalah satu resep kecil. Setelah membaca
+resepnya, kamu langsung memasak sendiri (latihan), lalu ada juri yang mencicipi (test otomatis).
+
+Isinya 16 modul, 43 pelajaran, dan 39 latihan:
+
+| Modul | Materi |
+|---|---|
+| 0 | Persiapan: memasang Rust, Cargo, program pertama |
+| 1 | Konsep dasar: variabel, tipe data, fungsi, perulangan |
+| 2 | Ownership dan borrowing: aturan "siapa pemilik data" |
+| 3 | Struct, enum, dan pattern |
+| 4 | Merapikan kode dengan `mod` dan crate |
+| 5 | Koleksi: `Vec`, `String`, `HashMap` |
+| 6 | Error handling: `Result`, operator `?`, `thiserror`, `anyhow` |
+| 7 | Generic, trait, dan lifetime |
+| 8 | Testing |
+| 9 | Closure dan iterator |
+| 10 | Proyek CLI dengan `clap` dan `serde` |
+| 11 | Smart pointer dan concurrency (thread, `Arc`, `Mutex`) |
+| 12 | Async dan Tokio |
+| 13 | Web dengan Axum |
+| 14 | Database dengan SQLx |
+| 15 | Praktik kerja nyata: konfigurasi, log, keamanan, Docker, CI |
+
+Kalau kamu pernah memakai Laravel, struktur folder aplikasi ini sengaja dibuat mirip Laravel
+(routes, controllers, models, views), jadi lebih mudah dipahami.
+
+## Spesifikasi
+
+| Bagian | Yang dipakai |
+|---|---|
+| Bahasa | Rust 1.100, edition 2024 |
+| Web server | Axum 0.8 dan Tokio |
+| Tampilan (view) | Askama, file di `resources/views` |
+| Database | SQLite lewat SQLx, menyimpan latihan yang sudah lulus |
+| Isi pelajaran | File Markdown di `resources/lessons` |
+| Latihan | Crate Rust di folder `exercises`, dicek dengan `cargo test` |
+| Server online | Docker (berisi compiler Rust) di belakang nginx dengan password, dikirim otomatis oleh GitHub Actions |
+
+Peta folder, dibandingkan dengan Laravel:
+
+| Folder di Sinau | Di Laravel | Isinya |
+|---|---|---|
+| `src/routes/web.rs` | `routes/web.php` | daftar alamat (URL) |
+| `src/app/controllers/` | `app/Http/Controllers/` | yang menangani setiap halaman |
+| `src/app/requests/` | `app/Http/Requests/` | pemeriksaan isian form |
+| `src/app/models/` | `app/Models/` | data: pelajaran, latihan, progres |
+| `src/app/services/` | `app/Services/` | menjalankan dan mengecek kode latihan |
+| `src/app/middleware/` | `app/Http/Middleware/` | penjaga sebelum request masuk |
+| `src/config/` | `config/` | pengaturan dari file `.env` |
+| `resources/views/` | `resources/views/` | template HTML |
+| `database/migrations/` | `database/migrations/` | struktur tabel database |
+| `public/` | `public/` | CSS dan font |
+
+## Cara memasang
+
+Kamu cukup melakukan ini sekali saja.
+
+### 1. Pasang Rust
+
+Rust dipasang lewat program bernama **rustup**. Anggap saja rustup itu "toko aplikasi" khusus Rust.
+
+**Windows**
+
+1. Pasang **Visual Studio Build Tools** dari https://visualstudio.microsoft.com/visual-cpp-build-tools/.
+   Saat memasang, centang **Desktop development with C++**. Rust di Windows butuh alat ini untuk
+   menyatukan program (proses ini namanya *linking*).
+2. Unduh dan jalankan `rustup-init.exe` dari https://rustup.rs, lalu pilih pilihan bawaan (tekan Enter).
+3. Tutup lalu buka lagi terminal (PowerShell).
+
+**macOS dan Linux**
+
+Buka terminal, lalu jalankan:
+
+```sh
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+```
+
+Di Linux, kalau muncul error soal `cc` atau `linker`, pasang dulu alat compile C
+(di Ubuntu: `sudo apt install build-essential`).
+
+Cek apakah Rust sudah terpasang:
+
+```sh
+cargo --version
+```
+
+Kalau muncul nomor versi, berarti berhasil.
+
+### 2. Pasang Git dan ambil kode aplikasinya
+
+Pasang Git dari https://git-scm.com kalau belum ada, lalu jalankan:
+
+```sh
+git clone https://github.com/tosdwika/belajar.git
+cd belajar
+```
+
+Sekarang kamu berada di dalam folder aplikasi.
+
+## Cara menjalankan
+
+Dari dalam folder aplikasi, jalankan:
+
+```sh
+cargo run
+```
+
+Pertama kali, perintah ini butuh beberapa menit karena Rust menyiapkan semua bahan.
+Setelah muncul tulisan `listening on http://127.0.0.1:8000`, buka alamat ini di browser:
+
+http://127.0.0.1:8000
+
+Selesai. Pilih pelajaran pertama, baca, lalu kerjakan latihannya.
+
+Hal yang perlu kamu tahu:
+
+- **Cek jawaban pertama butuh sekitar 1 menit**, karena library latihan di-compile dulu.
+  Cek berikutnya hanya beberapa detik.
+- Progres latihan disimpan di file `database/database.sqlite`. Hapus file itu kalau mau mulai dari awal.
+- Untuk mematikan aplikasi, tekan `Ctrl + C` di terminal.
+- Aplikasi hanya bisa dibuka dari komputermu sendiri, karena aplikasi ini menjalankan kode
+  yang kamu ketik. Ini disengaja supaya aman.
+
+### Mengubah pengaturan
+
+Salin `.env.example` menjadi `.env`, lalu ubah isinya. Contohnya `APP_PORT=8080` untuk memakai port lain.
+
+| Pengaturan | Arti | Bawaan |
+|---|---|---|
+| `APP_PORT` | nomor port | `8000` |
+| `APP_HOST` | alamat yang didengar server; biarkan `127.0.0.1` kecuali di dalam Docker | `127.0.0.1` |
+| `APP_MODE` | `local` (lengkap) atau `public` (hanya baca, cek jawaban dimatikan) | `local` |
+| `APP_URL` | alamat publik kalau dipasang di belakang nginx, misalnya `https://belajar.dwika.tech` | kosong |
+| `DATABASE_URL` | lokasi file database progres | `sqlite://database/database.sqlite?mode=rwc` |
+| `RUST_LOG` | seberapa banyak log yang ditampilkan | `info` |
+
+### Untuk pengembang
+
+Sebelum mengirim perubahan, jalankan pemeriksaan yang sama dengan yang dijalankan GitHub:
+
+```sh
+cargo fmt --check
+cargo clippy --all-targets -- -D warnings
+cargo test
+```
+
+Menambah pelajaran: buat file Markdown baru di `resources/lessons/<nn-modul>/`.
+Urutan mengikuti nama file, jadi beri awalan angka (`01-`, `02-`, ...).
+
+Menambah latihan: buat tiga file dengan nama yang sama, yaitu `exercises/starters/<id>.rs`
+(kode awal dan petunjuk), `exercises/tests/<id>.rs` (test), dan `exercises/solutions/<id>.rs`
+(kunci jawaban). Setelah itu tulis link `[judul](/exercises/<id>)` di pelajarannya.
+
+## Versi online dan deploy otomatis
+
+Versi online di https://belajar.dwika.tech adalah aplikasi lengkap: pelajaran bisa dibaca dan
+jawaban latihan bisa dicek. Karena mengecek jawaban berarti menjalankan kode yang diketik,
+pintunya dikunci: nginx meminta username dan password sebelum halaman apa pun terbuka.
+Progres dan jawaban disimpan satu untuk semua orang yang login, jadi bagikan password
+hanya ke orang yang memang memakainya bersama.
+
+Container di server juga dibatasi: tidak berjalan sebagai root, tidak bisa mengunduh crate,
+dan memori, CPU, serta jumlah prosesnya dibatasi.
+
+Setiap kali ada push ke branch `main`, GitHub Actions bekerja seperti ban berjalan di pabrik:
+
+1. **Periksa**: menjalankan `cargo fmt`, `cargo clippy`, `cargo test`, dan memastikan semua
+   kunci jawaban latihan lulus.
+2. **Bungkus**: membuat image Docker di server GitHub (lihat `Dockerfile`), lalu menyimpannya
+   di GitHub Container Registry (`ghcr.io/tosdwika/belajar`).
+3. **Kirim**: masuk ke server lewat SSH, mengambil image baru, lalu menyalakan container baru.
+   Progres dan jawaban ada di volume Docker (`sinau-database`, `sinau-work`), jadi tidak hilang.
+4. **Cek**: memastikan halaman depan bisa dibuka. Kalau gagal, deploy ditandai merah dan
+   log container ditampilkan.
+
+Secret yang dibutuhkan di GitHub (Settings, Secrets and variables, Actions):
+`SSH_HOST`, `SSH_PORT`, `SSH_USERNAME`, `SSH_PASSWORD`.
+
+Di server, nginx meneruskan `belajar.dwika.tech` ke container yang hanya dibuka di `127.0.0.1:8090`.
+Untuk menambah atau mengganti password pengguna, jalankan di server:
+
+```sh
+htpasswd /etc/nginx/sinau.htpasswd namapengguna
+```
+
+## Lisensi
+
+Font Nunito memakai SIL Open Font License (lihat `public/fonts/Nunito-OFL.txt`).
+
+&copy; dwika.tech

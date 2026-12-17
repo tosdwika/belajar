@@ -1,0 +1,29 @@
+{% extends "layouts/app.html" %}
+
+{% block title %}{{ lesson.title }}{% endblock %}
+
+{% block content %}
+<nav class="breadcrumb" aria-label="Lokasi">
+  <a class="action-link" href="/">Daftar pelajaran</a>
+  <span aria-hidden="true">/</span>
+  <span>{{ module.title }}</span>
+</nav>
+
+<h1>{{ lesson.title }}</h1>
+
+<article class="lesson">
+  {{ lesson.body_html()|safe }}
+</article>
+
+<nav class="lesson-nav" aria-label="Pelajaran lain">
+  {% if let Some(previous) = previous %}
+  <a class="action-link" href="{{ previous.url() }}">Sebelumnya: {{ previous.title }}</a>
+  {% endif %}
+
+  {% if let Some(next) = next %}
+  <a class="button" href="{{ next.url() }}">Lanjut: {{ next.title }}</a>
+  {% else %}
+  <p class="muted">Ini pelajaran terakhir yang tersedia. <a class="action-link" href="/">Kembali ke daftar pelajaran</a></p>
+  {% endif %}
+</nav>
+{% endblock %}

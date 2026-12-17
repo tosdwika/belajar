@@ -1,0 +1,499 @@
+/* Variable font: satu file untuk semua ketebalan 200-1000. Lisensi: fonts/Nunito-OFL.txt. */
+@font-face {
+  font-family: "Nunito";
+  src: url("/fonts/Nunito-wght.ttf") format("truetype");
+  font-weight: 200 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Token dari DESIGN.md, dengan warna teks/link yang sudah disesuaikan agar lolos WCAG AA. */
+:root {
+  --color-primary: #58cc02;
+  --color-text: #3c3c3c;
+  --color-muted: #6b6b6b;
+  --color-link: #0a6fa3;
+  --color-bg: #ffffff;
+  --color-line: #e5e5e5;
+  /* Garis kolom isian dan tombol sekunder: kontras 3.45:1 terhadap putih (minimal 3:1). */
+  --color-control-line: #8a8a8a;
+  --color-code-bg: #eaf7dd;
+
+  --radius: 12px;
+  --radius-fine: 2px;
+
+  --space-1: 10px;
+  --space-2: 20px;
+  --space-3: 30px;
+  --space-5: 50px;
+
+  --font: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-code: ui-monospace, Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Footer tetap di bawah layar walau isi halaman pendek (misalnya halaman 404). */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: 400 1rem/1.6 var(--font);
+}
+
+main {
+  flex: 1;
+}
+
+/* Token display & heading DESIGN.md: hierarki lewat ketebalan dan spasi huruf, bukan ukuran. */
+h1,
+h2 {
+  margin: 0 0 var(--space-1);
+  line-height: 1.5;
+  letter-spacing: 0.8px;
+}
+
+h1 {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+p {
+  margin: 0 0 var(--space-1);
+}
+
+a {
+  color: var(--color-link);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-link);
+  outline-offset: 2px;
+  border-radius: var(--radius-fine);
+}
+
+code {
+  font-family: var(--font-code);
+  font-size: 0.9em;
+  background: var(--color-code-bg);
+  padding: 1px 6px;
+  border-radius: var(--radius-fine);
+  overflow-wrap: anywhere;
+}
+
+.container {
+  width: 100%;
+  max-width: 720px;
+  margin-inline: auto;
+  padding-inline: var(--space-2);
+}
+
+/* Hijau primary sebagai pita identitas di atas setiap halaman. */
+.site-header {
+  background: var(--color-primary);
+}
+
+/* Merek di kiri, label materi di sebelahnya. */
+.header-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 56px;
+  color: var(--color-text);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  text-decoration: none;
+}
+
+/* Label materi: teks gelap di atas putih supaya terbaca jelas di pita hijau. */
+.course-label {
+  padding: 2px var(--space-1);
+  background: var(--color-bg);
+  border-radius: var(--radius-fine);
+  color: var(--color-text);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* Biru link tidak cukup kontras di atas hijau, jadi ring fokus di header memakai warna teks. */
+.site-header :focus-visible {
+  outline-color: var(--color-text);
+}
+
+.page {
+  padding-block: var(--space-3) var(--space-5);
+}
+
+.lead {
+  color: var(--color-muted);
+}
+
+/* Link yang berdiri sendiri dibuat setinggi 44px supaya mudah disentuh jari. */
+.action-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.muted {
+  color: var(--color-muted);
+}
+
+/* Blok modul di beranda (dan empty state): datar, dibatasi border, tanpa bayangan. */
+.panel {
+  margin-top: var(--space-3);
+  padding: var(--space-2);
+  border: 2px solid var(--color-line);
+  border-radius: var(--radius);
+}
+
+.panel p:last-child {
+  margin-bottom: 0;
+}
+
+.lesson-list {
+  margin: var(--space-1) 0 0;
+  padding-left: var(--space-2);
+}
+
+/* inline-block supaya tanda "Latihan selesai" bisa duduk di baris yang sama. */
+.lesson-list a {
+  display: inline-block;
+  padding-block: 10px;
+  margin-right: var(--space-1);
+}
+
+/* Penanda progress: teks tebal di latar hijau muda (kontras 9.90), status tetap tertulis. */
+.done {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 700;
+  background: var(--color-code-bg);
+  padding: 1px 6px;
+  border-radius: var(--radius-fine);
+}
+
+/* Ketebalan normal: info pendukung, tidak boleh lebih menonjol dari judul modul. */
+/* Satu-satunya tombol hijau di beranda: titik fokus untuk melanjutkan belajar. */
+.continue {
+  margin: var(--space-2) 0 0;
+}
+
+.progress {
+  margin: var(--space-1) 0 0;
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--space-1);
+  margin-bottom: var(--space-1);
+  color: var(--color-muted);
+  font-size: 15px;
+}
+
+/* Isi pelajaran dari Markdown. */
+.lesson {
+  margin-top: var(--space-2);
+}
+
+.lesson h2,
+.lesson h3 {
+  margin-top: var(--space-3);
+}
+
+/* Keputusan pemilik: sub-judul di isi pelajaran lebih besar dari teks isi (16px) supaya hierarkinya jelas. */
+.lesson h2 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.lesson ul,
+.lesson ol {
+  margin: 0 0 var(--space-1);
+  padding-left: var(--space-2);
+}
+
+.lesson li + li {
+  margin-top: 4px;
+}
+
+/* Blok kode boleh digulir ke samping di dalam kotaknya sendiri, halaman tetap tidak melebar. */
+pre {
+  margin: 0 0 var(--space-2);
+  padding: var(--space-2);
+  overflow-x: auto;
+  background: var(--color-code-bg);
+  border-radius: var(--radius);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+pre code {
+  padding: 0;
+  background: none;
+  font-size: inherit;
+  overflow-wrap: normal;
+}
+
+/* Tabel lebar bisa digulir di dalam kotaknya sendiri di layar sempit. */
+.lesson table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 0 0 var(--space-2);
+  border-collapse: collapse;
+}
+
+.lesson th,
+.lesson td {
+  padding: 8px var(--space-1);
+  border-bottom: 2px solid var(--color-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+/* Path di tabel jangan dipotong di tengah kata; tabelnya yang digulir. */
+.lesson td code {
+  overflow-wrap: normal;
+}
+
+.lesson-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-2);
+  margin-top: var(--space-5);
+  padding-top: var(--space-2);
+  border-top: 2px solid var(--color-line);
+}
+
+.lesson-nav p {
+  margin: 0;
+}
+
+.lesson-nav .button {
+  margin-left: auto;
+}
+
+/* Tombol utama (hijau): satu per halaman, untuk aksi terpenting. Tombol kedua: bergaris. */
+.button,
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--space-2);
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button {
+  background: var(--color-primary);
+  color: var(--color-text);
+}
+
+.button-secondary {
+  background: var(--color-bg);
+  color: var(--color-text);
+  border-color: var(--color-control-line);
+}
+
+.button:hover,
+.button-secondary:hover {
+  text-decoration: underline;
+}
+
+.button:disabled {
+  cursor: progress;
+  text-decoration: none;
+}
+
+/* Form latihan. */
+.exercise-form {
+  margin-top: var(--space-3);
+}
+
+.exercise-form label {
+  display: block;
+  margin-bottom: var(--space-1);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+/* Kode tidak dibungkus ke baris baru; textarea menggulir ke samping. Tinggi mengikuti isi. */
+textarea {
+  display: block;
+  width: 100%;
+  min-height: 16lh;
+  field-sizing: content;
+  padding: var(--space-2);
+  border: 2px solid var(--color-control-line);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-code);
+  font-size: 15px;
+  line-height: 1.5;
+  white-space: pre;
+  overflow-x: auto;
+  tab-size: 4;
+}
+
+textarea[aria-invalid="true"] {
+  border-color: var(--color-text);
+}
+
+.field-help {
+  margin-top: var(--space-1);
+  font-size: 15px;
+}
+
+.field-error {
+  font-weight: 700;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-top: var(--space-2);
+}
+
+/* Hasil cek: status ditulis sebagai judul (Lulus / Belum lulus), warna hanya pendukung. */
+.result {
+  margin-top: var(--space-3);
+  padding: var(--space-2);
+  border: 2px solid var(--color-line);
+  border-radius: var(--radius);
+}
+
+.result-passed {
+  border-color: var(--color-primary);
+  background: var(--color-code-bg);
+}
+
+.result h2 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.hints {
+  margin: 0 0 var(--space-1);
+  padding-left: var(--space-2);
+}
+
+.hints li + li {
+  margin-top: var(--space-1);
+}
+
+.hints p {
+  margin: 4px 0 0;
+}
+
+details summary {
+  padding-block: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+details pre {
+  margin: var(--space-1) 0 0;
+  background: var(--color-bg);
+  border: 2px solid var(--color-line);
+}
+
+@media (min-width: 550px) {
+  .container {
+    padding-inline: var(--space-3);
+  }
+
+  .page {
+    padding-block: var(--space-5);
+  }
+}
+
+/* Mode public: kode awal ditampilkan di bawah panel petunjuk. */
+.starter-code {
+  margin-top: var(--space-3);
+}
+
+/* Garis hijau di atas mengulang pita header; latar hijau muda memisahkan footer dari isi. */
+.site-footer {
+  border-top: 4px solid var(--color-primary);
+  background: var(--color-code-bg);
+}
+
+.footer-main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-3);
+  padding-block: var(--space-3) var(--space-2);
+}
+
+.footer-about {
+  flex: 1 1 260px;
+}
+
+.footer-about p {
+  margin: 0;
+}
+
+.footer-about .footer-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-bottom: var(--space-1);
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.footer-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Tinggi 44px supaya mudah disentuh jari. */
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+}
+
+.footer-bottom {
+  padding-block: var(--space-1) var(--space-2);
+  border-top: 1px solid var(--color-control-line);
+  color: var(--color-muted);
+  font-size: 14px;
+}

@@ -1,0 +1,187 @@
+use std::collections::BTreeMap;
+use std::path::PathBuf;
+use std::process::{Output, Stdio};
+use std::time::Duration;
+
+use anyhow::Context;
+use tokio::process::Command;
+use tokio::sync::Mutex;
+use tokio::time::timeout;
+
+use crate::app::models::exercise::{EXERCISES_DIR, Exercise};
+use crate::app::support::markdown;
+
+const HINTS_FILE: &str = "lang/id/errors.json";
+// Compile pertama ikut meng-compile semua library latihan (tokio, axum, sqlx): ±1 menit di laptop biasa.
+const COMPILE_TIMEOUT: Duration = Duration::from_secs(300);
+const RUN_TIMEOUT: Duration = Duration::from_secs(10);
+const MAX_OUTPUT_CHARS: usize = 20_000;
+
+/// Semua latihan berbagi folder exercises/target, jadi cargo dijalankan satu per satu.
+static RUN_LOCK: Mutex<()> = Mutex::const_new(());
+
+#[derive(PartialEq)]
+pub enum Outcome {
+    Passed,
+    Failed,
+    TimedOut,
+}
+
+pub struct Hint {
+    pub pattern: String,
+    text: String,
+}
+
+impl Hint {
+    pub fn text_html(&self) -> String {
+        markdown::to_html(&self.text)
+    }
+}
+
+pub struct RunResult {
+    pub outcome: Outcome,
+    pub output: String,
+    pub hints: Vec<Hint>,
+}
+
+impl RunResult {
+    pub fn passed(&self) -> bool {
+        self.outcome == Outcome::Passed
+    }
+
+    pub fn timed_out(&self) -> bool {
+        self.outcome == Outcome::TimedOut
+    }
+}
+
+/// Simpan `code` sebagai jawaban, lalu compile dan jalankan test latihannya.
+/// Simpan ikut di dalam lock supaya dua tab yang mengecek bersamaan tidak saling menimpa jawaban.
+///
+/// Compile dan run dipisah: test dijalankan langsung (bukan lewat cargo) supaya saat waktu
+/// habis, proses test yang macet benar-benar dihentikan, termasuk di Windows.
+pub async fn run(exercise: &Exercise, code: &str) -> anyhow::Result<RunResult> {
+    let _lock = RUN_LOCK.lock().await;
+    exercise.save(code).await?;
+    let id = exercise.id.as_str();
+
+    let mut compile = Command::new("cargo");
+    compile
+        .args(["test", "--test", id, "--no-run", "--message-format=json"])
+        .args(["--color", "never"])
+        .current_dir(EXERCISES_DIR)
+        .env("JAWABAN_DIR", "work")
+        .stdin(Stdio::null())
+        .kill_on_drop(true);
+
+    let Ok(compiled) = timeout(COMPILE_TIMEOUT, compile.output()).await else {
+        return finish(Outcome::TimedOut, String::new()).await;
+    };
+    let compiled = compiled.context("menjalankan cargo (apakah Rust sudah terpasang?)")?;
+    let (mut output, executable) = read_build_messages(&compiled, id);
+
+    let Some(executable) = executable.filter(|_| compiled.status.success()) else {
+        output.push_str(&String::from_utf8_lossy(&compiled.stderr));
+        return finish(Outcome::Failed, output).await;
+    };
+
+    let mut test = Command::new(executable);
+    test.args(["--color", "never"])
+        .current_dir(EXERCISES_DIR)
+        .stdin(Stdio::null())
+        .kill_on_drop(true);
+
+    let Ok(tested) = timeout(RUN_TIMEOUT, test.output()).await else {
+        return finish(Outcome::TimedOut, output).await;
+    };
+    let tested = tested.context("menjalankan test latihan")?;
+    output.push_str(&String::from_utf8_lossy(&tested.stdout));
+    output.push_str(&String::from_utf8_lossy(&tested.stderr));
+
+    let outcome = if tested.status.success() {
+        Outcome::Passed
+    } else {
+        Outcome::Failed
+    };
+    finish(outcome, output).await
+}
+
+/// Kembalikan kode awal. Ikut mengantre supaya tidak menghapus jawaban yang sedang di-compile.
+pub async fn reset(exercise: &Exercise) -> anyhow::Result<()> {
+    let _lock = RUN_LOCK.lock().await;
+    exercise.reset().await
+}
+
+/// Mengambil pesan compiler (warning/error) dan lokasi file test dari output JSON cargo.
+fn read_build_messages(compiled: &Output, id: &str) -> (String, Option<PathBuf>) {
+    let mut messages = String::new();
+    let mut executable = None;
+
+    for line in String::from_utf8_lossy(&compiled.stdout).lines() {
+        let Ok(message) = serde_json::from_str::<serde_json::Value>(line) else {
+            continue;
+        };
+        match message["reason"].as_str() {
+            Some("compiler-message") => {
+                if let Some(rendered) = message["message"]["rendered"].as_str() {
+                    messages.push_str(rendered);
+                }
+            }
+            Some("compiler-artifact") if message["target"]["name"].as_str() == Some(id) => {
+                executable = message["executable"].as_str().map(PathBuf::from);
+            }
+            _ => {}
+        }
+    }
+
+    (messages, executable)
+}
+
+async fn finish(outcome: Outcome, output: String) -> anyhow::Result<RunResult> {
+    let hints = find_hints(&output).await?;
+    Ok(RunResult {
+        outcome,
+        output: truncate(output),
+        hints,
+    })
+}
+
+/// Petunjuk bahasa bayi untuk setiap pola di lang/id/errors.json yang muncul di output.
+async fn find_hints(output: &str) -> anyhow::Result<Vec<Hint>> {
+    let json = tokio::fs::read_to_string(HINTS_FILE)
+        .await
+        .context(format!("membaca {HINTS_FILE}"))?;
+    let hints: BTreeMap<String, String> =
+        serde_json::from_str(&json).context(format!("format {HINTS_FILE} salah"))?;
+
+    Ok(hints
+        .into_iter()
+        .filter(|(pattern, _)| output.contains(pattern.as_str()))
+        .map(|(pattern, text)| Hint { pattern, text })
+        .collect())
+}
+
+fn truncate(mut output: String) -> String {
+    if let Some((cut, _)) = output.char_indices().nth(MAX_OUTPUT_CHARS) {
+        output.truncate(cut);
+        output.push_str("\n\n[output dipotong karena terlalu panjang]");
+    }
+    output
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn truncate_keeps_short_output() {
+        assert_eq!(truncate("pendek".into()), "pendek");
+    }
+
+    #[test]
+    fn truncate_cuts_on_char_boundary() {
+        let long = "é".repeat(MAX_OUTPUT_CHARS + 5);
+        let result = truncate(long);
+        assert!(result.starts_with(&"é".repeat(MAX_OUTPUT_CHARS)));
+        assert!(result.ends_with("[output dipotong karena terlalu panjang]"));
+    }
+}

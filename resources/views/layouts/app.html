@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{% endblock %} | Sinau {{ crate::config::app::COURSE_NAME }}</title>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="/">Sinau</a>
+      <span class="course-label">{{ crate::config::app::COURSE_NAME }}</span>
+    </div>
+  </header>
+
+  <main class="container page">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-about">
+        <p class="footer-brand">Sinau <span class="course-label">{{ crate::config::app::COURSE_NAME }}</span></p>
+        <p>Belajar sambil praktek: satu konsep kecil di setiap pelajaran, langsung dicoba lewat latihan.</p>
+      </div>
+      <nav aria-label="Tautan bawah">
+        <ul class="footer-links">
+          <li><a href="/">Daftar pelajaran</a></li>
+          <li><a href="https://github.com/tosdwika/belajar#readme">Cara memasang di laptop</a></li>
+          <li><a href="https://github.com/tosdwika/belajar">Kode sumber di GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">&copy; dwika.tech</div>
+  </footer>
+</body>
+</html>

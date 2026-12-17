@@ -1,0 +1,4 @@
+# Folder jawaban yang diuji test. Default: kode pengguna di work/.
+# Cek kunci jawaban: JAWABAN_DIR=solutions cargo test
+[env]
+JAWABAN_DIR = "work"

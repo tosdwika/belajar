@@ -1,0 +1,7 @@
+.git
+.github
+.env
+target
+exercises/target
+exercises/work
+database/*.sqlite*

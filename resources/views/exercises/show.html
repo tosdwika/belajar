@@ -1,0 +1,104 @@
+{% extends "layouts/app.html" %}
+
+{% block title %}Latihan: {{ exercise.title }}{% endblock %}
+
+{% block content %}
+<nav class="breadcrumb" aria-label="Lokasi">
+  <a class="action-link" href="/">Daftar pelajaran</a>
+  <span aria-hidden="true">/</span>
+  {% if let Some((title, url)) = lesson %}
+  <a class="action-link" href="{{ url }}">{{ title }}</a>
+  <span aria-hidden="true">/</span>
+  {% endif %}
+  <span>Latihan</span>
+</nav>
+
+<h1>{{ exercise.title }}</h1>
+{% if passed_before %}
+<p class="done">Kamu sudah pernah lulus latihan ini. Boleh dicoba lagi kapan saja.</p>
+{% endif %}
+
+<div class="lesson">
+  {{ exercise.instructions_html()|safe }}
+</div>
+
+{% if let Some(result) = result %}
+<section class="result {% if result.passed() %}result-passed{% endif %}" aria-labelledby="result-title">
+  {% if result.passed() %}
+  <h2 id="result-title">Lulus</h2>
+  <p>Semua test berhasil. Kodemu sudah benar, dan latihan ini ditandai selesai di daftar pelajaran.</p>
+  {% else if result.timed_out() %}
+  <h2 id="result-title">Waktu habis</h2>
+  <p>Kodemu berjalan terlalu lama, jadi dihentikan. Mungkin ada perulangan yang tidak pernah berhenti.</p>
+  {% else %}
+  <h2 id="result-title">Belum lulus</h2>
+  <p>Ada yang perlu diperbaiki. Baca petunjuk dan output di bawah, ubah kodenya, lalu cek lagi.</p>
+  {% endif %}
+
+  {% if !result.hints.is_empty() %}
+  <ul class="hints">
+    {% for hint in result.hints %}
+    <li><code>{{ hint.pattern }}</code>{{ hint.text_html()|safe }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if !result.output.is_empty() %}
+  <details {% if !result.passed() %}open{% endif %}>
+    <summary>Output asli dari compiler dan test</summary>
+    <pre><code>{{ result.output }}</code></pre>
+  </details>
+  {% endif %}
+</section>
+{% endif %}
+
+{% if public %}
+<section class="panel" aria-labelledby="offline-title">
+  <h2 id="offline-title">Kerjakan latihan ini di laptopmu</h2>
+  <p>Di versi online ini tombol cek jawaban dimatikan, karena mengecek jawaban berarti menjalankan kode di server. Pasang aplikasi Sinau di laptopmu, lalu buka latihan ini di sana. Caranya ada di <a class="action-link" href="https://github.com/tosdwika/belajar#readme">panduan pemasangan</a>.</p>
+</section>
+
+<section class="starter-code" aria-labelledby="starter-title">
+  <h2 id="starter-title">Kode awal</h2>
+  <pre><code>{{ code }}</code></pre>
+</section>
+{% else %}
+<form id="check-form" class="exercise-form" method="post" action="{{ exercise.url() }}/check">
+  <label for="code">Kode kamu</label>
+  {% if let Some(error) = error %}
+  <p class="field-error" id="code-error">{{ error }}</p>
+  {% endif %}
+  <textarea id="code" name="code" rows="16" spellcheck="false" autocapitalize="off" autocomplete="off"
+    {% if error.is_some() %}aria-invalid="true" aria-describedby="code-error code-help"{% else %}aria-describedby="code-help"{% endif %}>{{ code }}</textarea>
+  <p class="muted field-help" id="code-help">Tombol Tab pindah ke tombol berikutnya. Untuk indentasi, pakai spasi.</p>
+
+  <div class="form-actions">
+    <button type="submit" class="button">Cek jawaban</button>
+    <button type="submit" class="button-secondary" form="reset-form">Kembalikan kode awal</button>
+  </div>
+  <p class="muted" id="check-status" role="status"></p>
+</form>
+
+<form id="reset-form" method="post" action="{{ exercise.url() }}/reset"
+  onsubmit="return confirm('Kode kamu akan diganti dengan kode awal. Lanjutkan?')"></form>
+
+<script>
+  const checkButton = document.querySelector('#check-form .button');
+  const checkStatus = document.getElementById('check-status');
+  document.getElementById('check-form').addEventListener('submit', () => {
+    checkButton.disabled = true;
+    checkButton.textContent = 'Sedang dicek...';
+    checkStatus.textContent =
+      'Kodemu sedang di-compile dan dites. Cek pertama bisa sampai sekitar 1 menit, cek berikutnya jauh lebih cepat.';
+  });
+  // Kembali lewat tombol Back bisa memulihkan halaman dari cache dalam keadaan "Sedang dicek...".
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) {
+      checkButton.disabled = false;
+      checkButton.textContent = 'Cek jawaban';
+      checkStatus.textContent = '';
+    }
+  });
+</script>
+{% endif %}
+{% endblock %}
