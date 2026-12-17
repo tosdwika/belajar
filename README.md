@@ -190,7 +190,7 @@ Setiap kali ada push ke branch `main`, GitHub Actions bekerja seperti ban berjal
 Secret yang dibutuhkan di GitHub (Settings, Secrets and variables, Actions):
 `SSH_HOST`, `SSH_PORT`, `SSH_USERNAME`, `SSH_PASSWORD`.
 
-Di server, nginx meneruskan `belajar.dwika.tech` ke container yang hanya dibuka di `127.0.0.1:8090`.
+Di server, nginx meneruskan `belajar.dwika.tech` ke container yang hanya dibuka di `127.0.0.1:8096`.
 Untuk menambah atau mengganti password pengguna, jalankan di server:
 
 ```sh

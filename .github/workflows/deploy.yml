@@ -17,7 +17,7 @@ env:
   CONTAINER: sinau
   APP_URL: https://belajar.dwika.tech
   # Port di server, hanya dibuka ke 127.0.0.1 untuk nginx.
-  HOST_PORT: "8090"
+  HOST_PORT: "8096"
   # Sidik jari kunci SSH server. Deploy berhenti kalau server yang menjawab ternyata berbeda.
   SSH_HOST_FINGERPRINT: "SHA256:E7Znv7zKKFHONoqNkXuU7nXXloGxqgQcwiHjE5PdWBs"
 
