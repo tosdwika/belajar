@@ -135,7 +135,8 @@ jobs:
             | grep -vxF "$IMAGE" | xargs -r docker rmi >/dev/null 2>&1 || true
 
           for i in $(seq 1 30); do
-            if curl -fsS -o /dev/null "http://127.0.0.1:$HOST_PORT/"; then
+            # Host diisi domain seperti yang dikirim nginx; Host lain ditolak aplikasi (403).
+            if curl -fsS -o /dev/null -H "Host: ${APP_URL#*://}" "http://127.0.0.1:$HOST_PORT/"; then
               echo "Deploy berhasil: aplikasi menjawab di port $HOST_PORT."
               exit 0
             fi
