@@ -34,7 +34,8 @@ pub async fn handle(
 fn is_open_path(path: &str) -> bool {
     let asset = path.starts_with("/css/") || path.starts_with("/fonts/");
     // Nama file aset tidak pernah memakai `..` atau `%`, jadi path seperti itu tetap harus login.
-    path == "/login" || (asset && !path.contains("..") && !path.contains('%'))
+    let favicon = path == "/favicon.svg" || path == "/favicon.ico";
+    path == "/login" || favicon || (asset && !path.contains("..") && !path.contains('%'))
 }
 
 pub fn session_token(headers: &HeaderMap) -> Option<String> {
@@ -83,6 +84,8 @@ mod tests {
     fn only_login_page_and_assets_are_open() {
         assert!(is_open_path("/login"));
         assert!(is_open_path("/css/app.css"));
+        assert!(is_open_path("/favicon.svg"));
+        assert!(!is_open_path("/favicon.svg/../exercises"));
         assert!(!is_open_path("/"));
         assert!(!is_open_path("/exercises/m00_01_sapaan/check"));
         assert!(!is_open_path("/login/../exercises"));

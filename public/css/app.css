@@ -10,6 +10,8 @@
 /* Token dari DESIGN.md, dengan warna teks/link yang sudah disesuaikan agar lolos WCAG AA. */
 :root {
   --color-primary: #58cc02;
+  /* Sisi bawah logo, seperti bayangan tombol 3D. */
+  --color-primary-dark: #46a302;
   --color-text: #3c3c3c;
   --color-muted: #6b6b6b;
   --color-link: #0a6fa3;
@@ -107,6 +109,34 @@ code {
   background: var(--color-primary);
 }
 
+/* Logo: tile hijau dengan tanda putih (sama dengan favicon). Di header yang hijau, warnanya dibalik
+   supaya tile tidak tenggelam di latar. Sisi bawah lebih gelap meniru tombol 3D di DESIGN.md. */
+.logo {
+  flex: none;
+}
+
+.logo-tile {
+  fill: var(--color-primary);
+}
+
+.logo-lip {
+  fill: var(--color-primary-dark);
+}
+
+.logo-mark {
+  fill: var(--color-bg);
+  stroke: var(--color-bg);
+}
+
+.site-header .logo-tile {
+  fill: var(--color-bg);
+}
+
+.site-header .logo-mark {
+  fill: var(--color-primary);
+  stroke: var(--color-primary);
+}
+
 /* Merek di kiri, label materi di sebelahnya. */
 .header-bar {
   display: flex;
@@ -117,6 +147,7 @@ code {
 .brand {
   display: inline-flex;
   align-items: center;
+  gap: 8px;
   min-height: 56px;
   color: var(--color-text);
   font-size: 15px;

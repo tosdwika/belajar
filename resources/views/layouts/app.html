@@ -4,12 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}{% endblock %} | Sinau</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="stylesheet" href="/css/app.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-bar">
-      <a class="brand" href="/">Sinau</a>
+      <a class="brand" href="/">{% include "partials/logo.html" %}Sinau</a>
       {% block course_label %}{% endblock %}
       {% block account %}
       {% if crate::config::app::login_enabled() %}
@@ -28,7 +30,7 @@
   <footer class="site-footer">
     <div class="container footer-main">
       <div class="footer-about">
-        <p class="footer-brand">Sinau</p>
+        <p class="footer-brand">{% include "partials/logo.html" %}Sinau</p>
         <p>Belajar sambil praktek: satu konsep kecil di setiap pelajaran, langsung dicoba lewat latihan.</p>
       </div>
       <nav aria-label="Tautan bawah">
