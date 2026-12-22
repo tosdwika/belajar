@@ -1,0 +1,46 @@
+{
+  "isian": [
+    {
+      "kunci": "terpakai",
+      "jawaban": [
+        "8100",
+        "8.100",
+        "rp8.100",
+        "rp 8.100",
+        "rp8100",
+        "rp 8100",
+        "8100 token",
+        "8.100 token"
+      ],
+      "saran": "Jumlahkan keempat baris."
+    },
+    {
+      "kunci": "sisa",
+      "jawaban": [
+        "1900",
+        "1.900",
+        "rp1.900",
+        "rp 1.900",
+        "rp1900",
+        "rp 1900",
+        "1900 token",
+        "1.900 token"
+      ],
+      "saran": "10.000 dikurangi yang terpakai."
+    },
+    {
+      "kunci": "muat",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Bandingkan 3.000 dengan sisanya."
+    },
+    {
+      "kunci": "pengingat",
+      "jawaban": [
+        "aplikasi"
+      ],
+      "saran": "Model tidak punya ingatan sendiri."
+    }
+  ]
+}

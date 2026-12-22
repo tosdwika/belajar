@@ -1,0 +1,19 @@
+// # Cocokkan risikonya
+//
+// Isi dengan nomor risikonya, 1 sampai 10, dari tabel di pelajaran.
+//
+// - `A`: Agent diberi akun admin, padahal tugasnya hanya membaca stok.
+// - `B`: Seseorang mengirim jutaan pertanyaan, dan tagihanmu meledak.
+// - `C`: Jawaban model berisi skrip, lalu langsung ditampilkan di halaman web.
+// - `D`: Asisten menyebut nomor HP pelanggan lain.
+// - `E`: Model yang diunduh dari tempat tidak jelas ternyata sudah diubah orang.
+// - `F`: Ulasan produk berisi perintah tersembunyi untuk asisten.
+// - `G`: Pengguna berhasil membuat asisten menampilkan system prompt-nya.
+
+A:
+B:
+C:
+D:
+E:
+F:
+G:

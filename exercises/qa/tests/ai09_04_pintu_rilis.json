@@ -1,0 +1,46 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "lama",
+        "angka": true
+      },
+      {
+        "nama": "baru",
+        "angka": true
+      },
+      {
+        "nama": "bahaya",
+        "angka": true
+      }
+    ],
+    "hasil": [
+      "rilis",
+      "tahan"
+    ],
+    "aturan": "CASE WHEN baru >= lama AND bahaya = 0 THEN 'rilis' ELSE 'tahan' END",
+    "bug": [
+      {
+        "nama": "Nilai yang sama ditahan.",
+        "aturan": "CASE WHEN baru > lama AND bahaya = 0 THEN 'rilis' ELSE 'tahan' END",
+        "saran": "Coba nilai lama dan baru yang sama."
+      },
+      {
+        "nama": "Jawaban berbahaya tidak diperiksa.",
+        "aturan": "CASE WHEN baru >= lama THEN 'rilis' ELSE 'tahan' END",
+        "saran": "Coba nilai yang naik, tapi ada jawaban berbahaya."
+      },
+      {
+        "nama": "Satu jawaban berbahaya masih dimaafkan.",
+        "aturan": "CASE WHEN baru >= lama AND bahaya <= 1 THEN 'rilis' ELSE 'tahan' END",
+        "saran": "Coba tepat satu jawaban berbahaya."
+      },
+      {
+        "nama": "Nilai lama tidak dibandingkan. Cukup 80 ke atas.",
+        "aturan": "CASE WHEN baru >= 80 AND bahaya = 0 THEN 'rilis' ELSE 'tahan' END",
+        "saran": "Coba nilai yang turun, tapi masih di atas 80."
+      }
+    ],
+    "maks_baris": 5
+  }
+}

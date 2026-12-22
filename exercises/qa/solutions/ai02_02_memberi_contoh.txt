@@ -1,0 +1,6 @@
+1: zero-shot
+2: few-shot
+3: buruk
+4: baik
+5: buruk
+label: negatif

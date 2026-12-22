@@ -1,0 +1,57 @@
+{
+  "isian": [
+    {
+      "kunci": "16-bit",
+      "jawaban": [
+        "16",
+        "rp16",
+        "rp 16",
+        "16 gb"
+      ],
+      "saran": "8 dikali 2."
+    },
+    {
+      "kunci": "8-bit",
+      "jawaban": [
+        "8",
+        "rp8",
+        "rp 8",
+        "8 gb"
+      ],
+      "saran": "8 dikali 1."
+    },
+    {
+      "kunci": "4-bit",
+      "jawaban": [
+        "4",
+        "rp4",
+        "rp 4",
+        "4 gb"
+      ],
+      "saran": "8 dikali 0,5."
+    },
+    {
+      "kunci": "pilihan",
+      "jawaban": [
+        "4-bit",
+        "4 bit"
+      ],
+      "saran": "Tambahkan 1 GB, lalu bandingkan dengan 6 GB."
+    },
+    {
+      "kunci": "istilah",
+      "jawaban": [
+        "quantization",
+        "kuantisasi"
+      ],
+      "saran": "Lihat bagian setelah hitungan memori."
+    },
+    {
+      "kunci": "ukur lagi",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Angka yang lebih kasar bisa menurunkan mutu."
+    }
+  ]
+}

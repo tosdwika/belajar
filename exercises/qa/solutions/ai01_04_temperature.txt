@@ -1,0 +1,7 @@
+1: rendah
+2: tinggi
+3: rendah
+4: tinggi
+5: max tokens
+6: top-k
+7: tidak

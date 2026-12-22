@@ -1,0 +1,73 @@
+{
+  "isian": [
+    {
+      "kunci": "masalah",
+      "min_kata": 6,
+      "mengandung": [
+        [
+          "pelanggan",
+          "admin",
+          "pembeli"
+        ]
+      ],
+      "saran": "Sebut orangnya, yaitu pelanggan atau admin, dan apa yang mereka alami."
+    },
+    {
+      "kunci": "boleh",
+      "mengandung": [
+        [
+          "ongkir",
+          "retur",
+          "posisi pesanan",
+          "pesanan",
+          "ongkos kirim",
+          "pengembalian"
+        ]
+      ],
+      "saran": "Lihat tiga hal yang paling sering ditanyakan."
+    },
+    {
+      "kunci": "tidak boleh",
+      "min_kata": 3,
+      "saran": "Pikirkan apa yang berbahaya kalau salah, misalnya soal uang atau janji."
+    },
+    {
+      "kunci": "ukuran berhasil",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ]
+      ],
+      "saran": "Harus ada angkanya, misalnya berapa persen dari berapa pertanyaan."
+    },
+    {
+      "kunci": "data",
+      "min_kata": 2,
+      "saran": "Dari mana asisten tahu jawabannya?"
+    },
+    {
+      "kunci": "kalau gagal",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "admin",
+          "manusia",
+          "petugas",
+          "cs",
+          "orang"
+        ]
+      ],
+      "saran": "Siapa yang mengambil alih?"
+    }
+  ]
+}

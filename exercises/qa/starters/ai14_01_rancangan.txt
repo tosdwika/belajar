@@ -1,0 +1,19 @@
+// # Tulis rancangan asisten
+//
+// Tulis rancangan asisten untuk **Toko Sinau**. Ceritanya ada di pelajaran.
+//
+// - `masalah`: masalah siapa, dan apa akibatnya? Paling sedikit 6 kata.
+// - `boleh`: apa yang boleh dilakukan asisten? Sebut paling sedikit ongkir atau retur.
+// - `tidak boleh`: apa yang tidak boleh dilakukan? Paling sedikit 3 kata.
+// - `ukuran berhasil`: tulis dengan angka.
+// - `data`: dokumen apa yang dibutuhkan?
+// - `kalau gagal`: apa yang terjadi kalau asisten tidak bisa menjawab? Sebut manusianya.
+//
+// Sinau hanya memeriksa apakah bagian pentingnya ada. Minta teman membacanya untuk menilai isinya.
+
+masalah:
+boleh:
+tidak boleh:
+ukuran berhasil:
+data:
+kalau gagal:

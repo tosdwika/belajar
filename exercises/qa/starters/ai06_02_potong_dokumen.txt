@@ -1,0 +1,21 @@
+// # Potong dokumen
+//
+// Dokumen **800 token**. Setiap potongan **200 token**, dengan overlap **50 token**.
+//
+// - `maju`: setiap potongan maju berapa token?
+// - `mulai ke-3`: potongan ke-3 mulai dari token ke berapa? Potongan pertama mulai dari 0.
+// - `jumlah`: berapa potongan sampai seluruh dokumen tercakup?
+//
+// Isi nomor 1 dan 2 dengan `terlalu besar` atau `terlalu kecil`.
+//
+// 1. Potongannya hanya berisi "Batasnya 7 hari." Model tidak tahu batas apa.
+// 2. Satu potongan berisi 20 aturan. Yang ditanyakan hanya satu.
+//
+// - `gunanya`: apa istilah untuk bagian yang diulang supaya kalimat di perbatasan tidak terputus?
+
+maju:
+mulai ke-3:
+jumlah:
+1:
+2:
+gunanya:

@@ -1,0 +1,6 @@
+topik | yakin | marah | hasil
+retur | 80 | tidak | jawab
+ongkir | 80 | tidak | jawab
+ongkir | 79 | tidak | manusia
+retur | 95 | ya | manusia
+pembayaran | 95 | tidak | manusia

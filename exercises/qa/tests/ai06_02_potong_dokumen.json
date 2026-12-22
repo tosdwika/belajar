@@ -1,0 +1,54 @@
+{
+  "isian": [
+    {
+      "kunci": "maju",
+      "jawaban": [
+        "150",
+        "rp150",
+        "rp 150",
+        "150 token"
+      ],
+      "saran": "200 dikurangi 50."
+    },
+    {
+      "kunci": "mulai ke-3",
+      "jawaban": [
+        "300",
+        "rp300",
+        "rp 300"
+      ],
+      "saran": "0, lalu tambah 150, lalu tambah 150 lagi."
+    },
+    {
+      "kunci": "jumlah",
+      "jawaban": [
+        "5",
+        "rp5",
+        "rp 5",
+        "5 potongan"
+      ],
+      "saran": "Tulis awal dan akhir setiap potongan, dan berhenti saat akhirnya mencapai 800."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "terlalu kecil"
+      ],
+      "saran": "Penjelasan di sekitarnya hilang."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "terlalu besar"
+      ],
+      "saran": "Banyak isi yang tidak perlu ikut terbawa."
+    },
+    {
+      "kunci": "gunanya",
+      "jawaban": [
+        "overlap"
+      ],
+      "saran": "Artinya tumpang tindih."
+    }
+  ]
+}

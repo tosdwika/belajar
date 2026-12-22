@@ -1,0 +1,48 @@
+{
+  "isian": [
+    {
+      "kunci": "langkah rusak",
+      "jawaban": [
+        "pencarian"
+      ],
+      "saran": "Model menjawab sesuai bahan yang diterima. Bahannya dari mana?"
+    },
+    {
+      "kunci": "terlama",
+      "jawaban": [
+        "model"
+      ],
+      "saran": "Bandingkan kolom waktu."
+    },
+    {
+      "kunci": "perbaikan",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "hapus",
+          "buang",
+          "ganti",
+          "perbarui",
+          "saring",
+          "update",
+          "singkirkan"
+        ]
+      ],
+      "saran": "Dokumen lama tidak boleh ikut terambil. Sebut tindakannya, misalnya hapus atau ganti."
+    },
+    {
+      "kunci": "bisa turun",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Pertanyaan, dokumen, dan model bisa berubah."
+    },
+    {
+      "kunci": "istilah",
+      "jawaban": [
+        "drift"
+      ],
+      "saran": "Lihat bagian \"Mutu bisa turun tanpa kodemu berubah\"."
+    }
+  ]
+}

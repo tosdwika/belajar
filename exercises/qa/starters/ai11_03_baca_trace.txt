@@ -1,0 +1,25 @@
+// # Baca trace
+//
+// Pelanggan bertanya "Berapa lama batas retur?" dan dijawab "14 hari". Aturan yang benar 7 hari.
+//
+// | Langkah | Waktu | Catatan |
+// |---------|-------|---------|
+// | Pagar masuk | 0,1 detik | lolos |
+// | Pencarian | 0,4 detik | mengambil `retur-lama.pdf`: "Batas retur 14 hari" |
+// | Model | 3,5 detik | menjawab "14 hari" |
+//
+// - `langkah rusak`: langkah mana yang bermasalah? Pilih `pagar`, `pencarian`, atau `model`.
+// - `terlama`: langkah mana yang paling lama?
+// - `perbaikan`: apa yang harus dilakukan pada dokumennya? Paling sedikit 3 kata.
+//
+// Jawab dengan `ya` atau `tidak`.
+//
+// - `bisa turun`: bisakah mutu turun padahal kodemu tidak berubah?
+//
+// - `istilah`: apa istilah untuk perubahan pelan itu?
+
+langkah rusak:
+terlama:
+perbaikan:
+bisa turun:
+istilah:

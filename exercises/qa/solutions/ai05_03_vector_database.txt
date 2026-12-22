@@ -1,0 +1,7 @@
+1: menyimpan
+2: mencari
+3: mencari
+4: menyimpan
+5: tidak
+6: tidak
+keterangan: metadata

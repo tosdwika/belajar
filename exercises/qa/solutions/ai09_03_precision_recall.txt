@@ -1,0 +1,6 @@
+precision: 60%
+recall: 50%
+1: recall
+2: precision
+3: faithfulness
+4: relevance

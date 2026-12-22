@@ -1,0 +1,46 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "benar"
+      ],
+      "saran": "Ingat saran kata di keyboard HP."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "salah"
+      ],
+      "saran": "Dari mana ia tahu kalau kamu tidak memberitahunya?"
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "benar"
+      ],
+      "saran": "\"Pre\" artinya sebelum, \"post\" artinya sesudah."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "benar"
+      ],
+      "saran": "Lihat langkah kedua di cara model belajar."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "salah"
+      ],
+      "saran": "Cocok belum tentu benar."
+    },
+    {
+      "kunci": "batas pengetahuan",
+      "jawaban": [
+        "knowledge cutoff"
+      ],
+      "saran": "Lihat bagian \"Yang perlu diingat\"."
+    }
+  ]
+}

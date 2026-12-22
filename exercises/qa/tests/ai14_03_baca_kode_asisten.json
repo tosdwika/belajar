@@ -1,0 +1,57 @@
+{
+  "isian": [
+    {
+      "kunci": "aturan",
+      "jawaban": [
+        "ATURAN"
+      ],
+      "saran": "Namanya ditulis dengan huruf besar semua."
+    },
+    {
+      "kunci": "ingatan",
+      "jawaban": [
+        "riwayat"
+      ],
+      "saran": "Variabel ini diisi lagi setiap ada pesan dan jawaban."
+    },
+    {
+      "kunci": "berhenti menunggu",
+      "jawaban": [
+        "120",
+        "rp120",
+        "rp 120",
+        "120 detik"
+      ],
+      "saran": "Cari kata timeout."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Riwayatnya hanya ada di memori program."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Seluruh riwayat dikirim ulang setiap kali."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Modelnya berjalan di laptop sendiri."
+    },
+    {
+      "kunci": "cabang",
+      "jawaban": [
+        "tidak tahu",
+        "saya tidak tahu"
+      ],
+      "saran": "Cabang tidak disebut di catatan. Lihat baris ketiga aturannya."
+    }
+  ]
+}

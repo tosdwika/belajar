@@ -1,0 +1,62 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "pendek",
+        "ingatan pendek"
+      ],
+      "saran": "Masih di obrolan yang sama."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "panjang",
+        "ingatan panjang"
+      ],
+      "saran": "Obrolannya sudah lama lewat."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "ringkas"
+      ],
+      "saran": "Isinya dipadatkan."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "potong"
+      ],
+      "saran": "Pesannya dibuang."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "simpan di luar"
+      ],
+      "saran": "Catatannya ada di luar context."
+    },
+    {
+      "kunci": "hemat",
+      "jawaban": [
+        "4600",
+        "4.600",
+        "rp4.600",
+        "rp 4.600",
+        "rp4600",
+        "rp 4600",
+        "4600 token",
+        "4.600 token"
+      ],
+      "saran": "5.000 dikurangi 400."
+    },
+    {
+      "kunci": "campur",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Itu data pribadi orang lain."
+    }
+  ]
+}

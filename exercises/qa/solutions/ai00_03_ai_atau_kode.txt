@@ -1,0 +1,6 @@
+1: kode biasa
+2: ai
+3: kode biasa
+4: ai
+5: kode biasa
+ukuran: minimal 8 dari 10 pertanyaan pelanggan terjawab benar

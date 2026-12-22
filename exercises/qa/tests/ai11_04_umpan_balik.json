@@ -1,0 +1,56 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "explicit"
+      ],
+      "saran": "Pengguna memberi tahu dengan sengaja."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "implicit"
+      ],
+      "saran": "Terlihat dari tingkah lakunya."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "explicit"
+      ],
+      "saran": "Pengguna memberi tahu dengan sengaja."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "implicit"
+      ],
+      "saran": "Ia tidak sedang memberi nilai."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Mungkin asistennya tidak membantu."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "senang"
+      ],
+      "saran": "Jawabannya dipakai."
+    },
+    {
+      "kunci": "setelah dikeluhkan",
+      "jawaban": [
+        "soal evaluasi",
+        "eval dataset",
+        "dataset evaluasi",
+        "data evaluasi"
+      ],
+      "saran": "Supaya kesalahan yang sama diuji lagi nanti."
+    }
+  ]
+}

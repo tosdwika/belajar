@@ -1,0 +1,6 @@
+1: api
+2: sendiri
+3: api
+4: sendiri
+penjelasan model: model card
+gratis bebas: tidak

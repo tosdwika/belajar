@@ -15,7 +15,7 @@ use crate::app::support::markdown;
 /// exercises/sql/starters/<id>.sql  kode awal; komentar `--` di paling atas = judul + petunjuk
 /// exercises/sql/tests/<id>.sql     kunci jawaban; hasilnya dibandingkan dengan hasil kode siswa
 ///
-/// Latihan QA = tiga file:
+/// Latihan QA dan AI = tiga file (id latihan AI diawali `ai`):
 /// exercises/qa/starters/<id>.txt   format jawaban; komentar `//` di paling atas = judul + petunjuk
 /// exercises/qa/tests/<id>.json     aturan pengecekan, lihat services/qa_runner.rs
 /// exercises/qa/solutions/<id>.txt  kunci jawaban

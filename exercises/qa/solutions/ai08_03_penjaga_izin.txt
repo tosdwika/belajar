@@ -1,0 +1,6 @@
+aksi | jumlah | disetujui | hasil
+refund | 100001 | tidak | minta izin
+refund | 100000 | tidak | jalankan
+refund | 500000 | ya | jalankan
+hapus | 0 | ya | tolak
+baca | 0 | tidak | jalankan

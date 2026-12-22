@@ -1,0 +1,29 @@
+// # Zero-shot atau few-shot?
+//
+// Isi nomor 1 dan 2 dengan `zero-shot` atau `few-shot`.
+//
+// 1. "Terjemahkan kalimat ini ke bahasa Inggris: Saya suka kopi."
+// 2. "Kopi enak = POSITIF. Kemasan penyok = NEGATIF. Pengiriman cepat ="
+//
+// Isi nomor 3 sampai 5 dengan `baik` atau `buruk`.
+//
+// 3. Kelima contoh yang diberikan semuanya berlabel PENGIRIMAN.
+// 4. Contohnya beragam, dan formatnya sama persis.
+// 5. Satu contoh diberi label yang salah, tapi dibiarkan karena hanya satu.
+//
+// Lanjutkan pola ini dengan satu kata, huruf besar atau kecil sama saja:
+//
+// > Kopinya pahit sekali, saya kecewa = NEGATIF
+// >
+// > Mantap, besok beli lagi = POSITIF
+// >
+// > Gelasnya pecah waktu sampai =
+//
+// - `label`: apa labelnya?
+
+1:
+2:
+3:
+4:
+5:
+label:

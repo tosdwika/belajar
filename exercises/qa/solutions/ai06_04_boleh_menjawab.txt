@@ -1,0 +1,4 @@
+skor | boleh | hasil
+70 | ya | jawab
+69 | ya | tidak tahu
+95 | tidak | tidak tahu

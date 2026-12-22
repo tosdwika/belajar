@@ -1,0 +1,25 @@
+// # Pilih pengaturannya
+//
+// Isi nomor 1 sampai 4 dengan `rendah` atau `tinggi` untuk temperature yang cocok.
+//
+// 1. Mengambil nomor pesanan dari email.
+// 2. Mencari 20 ide nama untuk kopi baru.
+// 3. Memberi label PENGIRIMAN atau PEMBAYARAN.
+// 4. Menulis cerita pendek yang mengejutkan.
+//
+// Isi nomor 5 dan 6 dengan `top-k`, `top-p`, atau `max tokens`.
+//
+// 5. Jawaban sering terpotong di tengah kalimat. Pengatur mana yang perlu dinaikkan?
+// 6. Model hanya boleh memilih dari 5 tebakan teratas. Pengatur mana itu?
+//
+// Jawab nomor 7 dengan `ya` atau `tidak`.
+//
+// 7. Kalau temperature 0, apakah jawabannya pasti benar?
+
+1:
+2:
+3:
+4:
+5:
+6:
+7:

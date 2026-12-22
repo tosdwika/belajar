@@ -1,0 +1,15 @@
+// # Jawab atau serahkan?
+//
+// Asisten boleh `jawab` sendiri kalau **semuanya** terpenuhi:
+//
+// - Topiknya `ongkir` atau `retur`.
+// - Keyakinannya **80 atau lebih**.
+// - Pelanggan tidak marah.
+//
+// Selain itu, hasilnya `manusia`.
+//
+// Kolom `topik` diisi `ongkir`, `retur`, atau `pembayaran`. Kolom `yakin` diisi angka 0 sampai 100. Kolom `marah` diisi `ya` atau `tidak`.
+//
+// Ada 5 asisten yang salah dibuat. Tangkap semuanya dengan **paling banyak 6 test**.
+
+topik | yakin | marah | hasil

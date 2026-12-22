@@ -1,0 +1,6 @@
+bersih: 1000
+train: 800
+test: 100
+1: data leakage
+2: overfitting
+3: tidak

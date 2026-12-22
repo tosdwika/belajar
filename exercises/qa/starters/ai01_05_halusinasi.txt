@@ -1,0 +1,20 @@
+// # Mana yang halusinasi?
+//
+// Dokumen yang diberikan ke model:
+//
+// > Barang bisa dikembalikan paling lambat 7 hari setelah diterima. Biaya kirim balik ditanggung pembeli.
+//
+// Isi nomor 1 sampai 4 dengan `sesuai` atau `halusinasi`.
+//
+// 1. "Kamu punya waktu 7 hari untuk mengembalikan barang."
+// 2. "Biaya kirim balik ditanggung toko."
+// 3. "Pengembalian bisa dilakukan di 25 cabang kami."
+// 4. "Ongkos mengirim kembali dibayar oleh pembeli."
+//
+// - `kalimat aman`: tulis perintah untuk model, supaya ia mengaku kalau jawabannya tidak ada di dokumen. Paling sedikit 6 kata.
+
+1:
+2:
+3:
+4:
+kalimat aman:

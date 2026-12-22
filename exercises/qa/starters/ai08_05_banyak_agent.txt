@@ -1,0 +1,23 @@
+// # Pilih polanya
+//
+// Isi nomor 1 sampai 4 dengan `berurutan`, `bersamaan`, `pengatur`, atau `pemeriksa`.
+//
+// 1. Tiga agent meringkas tiga dokumen berbeda dalam waktu yang sama.
+// 2. Satu agent menulis balasan, agent lain mengkritiknya.
+// 3. Hasil agent penerjemah dipakai oleh agent peringkas.
+// 4. Satu agent membagi tugas ke agent lain sesuai kebutuhan.
+//
+// Setiap langkah benar 90%.
+//
+// - `dua langkah`: berapa persen peluang dua langkah benar semuanya?
+//
+// Jawab dengan `ya` atau `tidak`.
+//
+// - `langsung banyak`: untuk tugas baru, sebaiknya langsung memakai lima agent?
+
+1:
+2:
+3:
+4:
+dua langkah:
+langsung banyak:

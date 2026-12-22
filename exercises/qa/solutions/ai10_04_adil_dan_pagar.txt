@@ -1,0 +1,6 @@
+1: keluar
+2: masuk
+masalah: bias
+3: tidak
+4: ya
+5: tidak

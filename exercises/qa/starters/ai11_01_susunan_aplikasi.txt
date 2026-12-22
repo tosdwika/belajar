@@ -1,0 +1,27 @@
+// # Susun perjalanannya
+//
+// Tahapnya masih acak:
+//
+// - A: Model membuat jawaban.
+// - B: Pagar masuk memeriksa pesan.
+// - C: Pagar keluar memeriksa jawaban.
+// - D: Pencarian mengambil dokumen.
+// - E: Cache dilihat.
+//
+// - `urutan`: tulis dengan koma, sesuai pelajaran.
+//
+// Isi nomor 1 sampai 3 dengan `cache`, `gateway`, atau `llmops`.
+//
+// 1. Satu pintu untuk mengatur kunci API dan batas pemakaian semua aplikasi.
+// 2. Jawaban yang pernah dibuat disimpan untuk dipakai lagi.
+// 3. Kegiatan merawat aplikasi LLM setelah rilis.
+//
+// Jawab nomor 4 dengan `ya` atau `tidak`.
+//
+// 4. Haruskah semua bagian dibuat di hari pertama?
+
+urutan:
+1:
+2:
+3:
+4:

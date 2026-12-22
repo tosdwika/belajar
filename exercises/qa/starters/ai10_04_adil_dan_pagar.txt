@@ -1,0 +1,23 @@
+// # Pagar dan keadilan
+//
+// Isi nomor 1 dan 2 dengan `masuk` atau `keluar`.
+//
+// 1. Pagar yang memeriksa jawaban sebelum dilihat pengguna.
+// 2. Pagar yang menahan pesan berbahaya sebelum sampai ke model.
+//
+// Dua lamaran kerja isinya sama persis. Hanya nama kotanya yang berbeda, dan nilainya 90 dan 60.
+//
+// - `masalah`: apa istilah untuk keadaan berat sebelah ini?
+//
+// Jawab nomor 3 sampai 5 dengan `ya` atau `tidak`.
+//
+// 3. Saat memeriksa bias, sebaiknya mengubah lima hal sekaligus?
+// 4. Perlukah memberi tahu pengguna bahwa mereka berbicara dengan AI?
+// 5. Chatbot toko memberi janji yang salah. Bisakah toko lepas tangan dengan alasan "itu kata AI"?
+
+1:
+2:
+masalah:
+3:
+4:
+5:

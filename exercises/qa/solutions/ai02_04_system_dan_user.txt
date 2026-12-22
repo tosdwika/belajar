@@ -1,0 +1,6 @@
+1: system
+2: user
+3: assistant
+4: system
+5: tidak
+6: tidak

@@ -1,0 +1,23 @@
+// # Muat atau tidak?
+//
+// Context window model ini **10.000 token**.
+//
+// | Isi | Token |
+// |-----|-------|
+// | Aturan asisten | 600 |
+// | Riwayat obrolan | 3.400 |
+// | Dokumen | 4.000 |
+// | Pertanyaan baru | 100 |
+//
+// - `terpakai`: berapa token yang terpakai?
+// - `sisa`: berapa token yang tersisa untuk jawaban?
+// - `muat`: kamu ingin menambah dokumen 3.000 token. Muat atau tidak? Isi `ya` atau `tidak`.
+//
+// Jawab dengan `model` atau `aplikasi`.
+//
+// - `pengingat`: siapa yang menyimpan dan mengirim ulang riwayat obrolan?
+
+terpakai:
+sisa:
+muat:
+pengingat:

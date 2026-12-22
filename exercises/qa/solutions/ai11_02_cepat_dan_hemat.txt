@@ -1,0 +1,6 @@
+total: 9
+bersamaan: 8
+perbaiki dulu: model
+1: tidak
+2: ya
+3: ya

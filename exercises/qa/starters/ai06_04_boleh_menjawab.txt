@@ -1,0 +1,14 @@
+// # Boleh menjawab atau tidak?
+//
+// Sebelum memanggil model, asisten Toko Sinau memeriksa:
+//
+// - Skor pencarian tertinggi **70 atau lebih**.
+// - Pelanggan **boleh melihat** dokumen itu.
+//
+// Kalau keduanya terpenuhi, hasilnya `jawab`. Kalau tidak, hasilnya `tidak tahu`.
+//
+// Kolom `skor` diisi angka 0 sampai 100. Kolom `boleh` diisi `ya` atau `tidak`.
+//
+// Ada 4 penjaga yang salah dibuat. Tangkap semuanya dengan **paling banyak 4 test**.
+
+skor | boleh | hasil

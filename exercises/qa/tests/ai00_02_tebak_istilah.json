@@ -1,0 +1,47 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "ai"
+      ],
+      "saran": "Istilah yang mencakup semua istilah lain."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "machine learning",
+        "ml"
+      ],
+      "saran": "Kata kuncinya: belajar dari contoh."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "llm"
+      ],
+      "saran": "Singkatan dari large language model."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "parameter"
+      ],
+      "saran": "Lihat bagian \"Apa itu model\"."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "training"
+      ],
+      "saran": "Artinya latihan."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "inference"
+      ],
+      "saran": "Ini terjadi setiap kali kamu bertanya ke chatbot."
+    }
+  ]
+}

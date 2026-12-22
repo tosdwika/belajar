@@ -1,0 +1,61 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "langsung"
+      ],
+      "saran": "Siapa yang mengetik perintahnya?"
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "tidak langsung"
+      ],
+      "saran": "Perintahnya disembunyikan di isi yang dibaca model."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "bukan serangan"
+      ],
+      "saran": "Apakah permintaan ini melanggar aturan?"
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "tidak langsung"
+      ],
+      "saran": "Perintah bisa disembunyikan di dalam gambar."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "tidak cukup"
+      ],
+      "saran": "Model tetap bisa tertipu."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "tidak cukup"
+      ],
+      "saran": "Penyerang bisa memakai kata lain."
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "tidak cukup"
+      ],
+      "saran": "Pertahanannya harus berlapis."
+    },
+    {
+      "kunci": "latihan menyerang",
+      "jawaban": [
+        "red teaming",
+        "red team"
+      ],
+      "saran": "Lihat nomor 5 di daftar pertahanan."
+    }
+  ]
+}

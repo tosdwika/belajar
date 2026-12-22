@@ -1,0 +1,48 @@
+{
+  "isian": [
+    {
+      "kunci": "skor A",
+      "jawaban": [
+        "0.96",
+        "0,96"
+      ],
+      "saran": "0.6 x 0.8 ditambah 0.8 x 0.6."
+    },
+    {
+      "kunci": "skor B",
+      "jawaban": [
+        "0.6",
+        "0,6",
+        "0.60",
+        "0,60"
+      ],
+      "saran": "0.6 x 1 ditambah 0.8 x 0."
+    },
+    {
+      "kunci": "skor C",
+      "jawaban": [
+        "0.8",
+        "0,8",
+        "0.80",
+        "0,80"
+      ],
+      "saran": "0.6 x 0 ditambah 0.8 x 1."
+    },
+    {
+      "kunci": "urutan",
+      "jawaban": [
+        "A, C, B",
+        "A,C,B",
+        "A C B"
+      ],
+      "saran": "Urutkan skornya dari yang terbesar."
+    },
+    {
+      "kunci": "batas sama",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Setiap model punya kebiasaan skor sendiri."
+    }
+  ]
+}

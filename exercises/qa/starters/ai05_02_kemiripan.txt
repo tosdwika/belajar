@@ -1,0 +1,26 @@
+// # Hitung kemiripan
+//
+// Panjang semua vector sudah 1, jadi cukup pakai dot product.
+//
+// Pertanyaan = [0.6, 0.8]
+//
+// | Dokumen | Vector |
+// |---------|--------|
+// | A | [0.8, 0.6] |
+// | B | [1, 0] |
+// | C | [0, 1] |
+//
+// - `skor A`: berapa?
+// - `skor B`: berapa?
+// - `skor C`: berapa?
+// - `urutan`: tulis dari yang paling mirip, pisahkan dengan koma.
+//
+// Jawab dengan `ya` atau `tidak`.
+//
+// - `batas sama`: bolehkah batas skor 0,7 dipakai untuk semua model embedding tanpa dicoba dulu?
+
+skor A:
+skor B:
+skor C:
+urutan:
+batas sama:

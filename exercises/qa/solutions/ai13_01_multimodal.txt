@@ -1,0 +1,7 @@
+1: speech-to-text
+2: memahami gambar
+3: text-to-speech
+4: membuat gambar
+5: tidak
+6: ya
+7: ya

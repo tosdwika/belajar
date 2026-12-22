@@ -1,0 +1,20 @@
+// # Siapa yang bicara?
+//
+// Isi nomor 1 sampai 4 dengan `system`, `user`, atau `assistant`.
+//
+// 1. "Kamu asisten Toko Sinau. Jangan membahas politik."
+// 2. "Paketku kok belum sampai?"
+// 3. "Mohon maaf, boleh minta nomor pesanannya?" (ditulis oleh model)
+// 4. "Selalu jawab dalam bahasa Indonesia." (ditulis pembuat aplikasi)
+//
+// Jawab nomor 5 dan 6 dengan `ya` atau `tidak`.
+//
+// 5. Bolehkah kunci API ditaruh di system prompt, asalkan ditulis "jangan dibocorkan"?
+// 6. Apakah tanda batas seperti `<ulasan>` sudah cukup untuk menahan orang jahat?
+
+1:
+2:
+3:
+4:
+5:
+6:

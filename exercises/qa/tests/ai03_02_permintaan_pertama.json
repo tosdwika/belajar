@@ -1,0 +1,69 @@
+{
+  "isian": [
+    {
+      "kunci": "A",
+      "jawaban": [
+        "post"
+      ],
+      "saran": "Kata ini berarti mengirim."
+    },
+    {
+      "kunci": "B",
+      "jawaban": [
+        "messages"
+      ],
+      "saran": "Artinya pesan-pesan, dalam bahasa Inggris."
+    },
+    {
+      "kunci": "C",
+      "jawaban": [
+        "system"
+      ],
+      "saran": "Siapa yang menulis aturan?"
+    },
+    {
+      "kunci": "D",
+      "jawaban": [
+        "user"
+      ],
+      "saran": "Siapa yang bertanya?"
+    },
+    {
+      "kunci": "E",
+      "jawaban": [
+        "timeout"
+      ],
+      "saran": "Batas waktu menunggu."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "bahaya"
+      ],
+      "saran": "Siapa saja yang bisa membuka kode halaman web?"
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "aman"
+      ],
+      "saran": "Pengguna tidak bisa melihat isi server."
+    },
+    {
+      "kunci": "bocor",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "matikan",
+          "cabut",
+          "nonaktifkan",
+          "hapus",
+          "ganti",
+          "revoke",
+          "buat"
+        ]
+      ],
+      "saran": "Menghapus file dari GitHub belum cukup, karena orang mungkin sudah menyalinnya. Kuncinya sendiri harus dibuat tidak berlaku."
+    }
+  ]
+}

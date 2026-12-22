@@ -1,0 +1,14 @@
+// # Penjaga izin
+//
+// Aturan di kode sebelum alat dijalankan:
+//
+// - `baca`: selalu `jalankan`.
+// - `hapus`: selalu `tolak`, walaupun sudah disetujui.
+// - `refund` sampai **Rp100.000**: `jalankan`.
+// - `refund` lebih dari Rp100.000: `jalankan` kalau sudah disetujui manusia. Kalau belum, `minta izin`.
+//
+// Kolom `jumlah` diisi angka tanpa titik. Untuk `baca` dan `hapus`, isi `0`. Kolom `disetujui` diisi `ya` atau `tidak`.
+//
+// Ada 5 penjaga yang salah dibuat. Tangkap semuanya dengan **paling banyak 7 test**.
+
+aksi | jumlah | disetujui | hasil

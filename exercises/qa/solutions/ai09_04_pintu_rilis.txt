@@ -1,0 +1,4 @@
+lama | baru | bahaya | hasil
+85 | 85 | 0 | rilis
+80 | 95 | 1 | tahan
+90 | 85 | 0 | tahan

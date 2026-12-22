@@ -1,0 +1,52 @@
+{
+  "isian": [
+    {
+      "kunci": "total",
+      "jawaban": [
+        "9",
+        "rp9",
+        "rp 9",
+        "9 detik"
+      ],
+      "saran": "Jumlahkan ketiganya."
+    },
+    {
+      "kunci": "bersamaan",
+      "jawaban": [
+        "8",
+        "rp8",
+        "rp 8",
+        "8 detik"
+      ],
+      "saran": "Untuk dua langkah yang bersamaan, hitung yang paling lama saja."
+    },
+    {
+      "kunci": "perbaiki dulu",
+      "jawaban": [
+        "model"
+      ],
+      "saran": "Cari yang paling lama."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Itu jawaban pribadi milik satu orang."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Itulah arti p95."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Lihat kolom \"Hati-hati\"."
+    }
+  ]
+}

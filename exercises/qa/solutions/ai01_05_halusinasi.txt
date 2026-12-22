@@ -1,0 +1,5 @@
+1: sesuai
+2: halusinasi
+3: halusinasi
+4: sesuai
+kalimat aman: Jawab hanya dari dokumen. Kalau jawabannya tidak ada, katakan tidak tahu.

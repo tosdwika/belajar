@@ -1,0 +1,7 @@
+kode | percobaan | hasil
+200 | 1 | pakai
+401 | 1 | perbaiki
+429 | 1 | ulangi
+500 | 1 | ulangi
+429 | 2 | ulangi
+500 | 3 | menyerah

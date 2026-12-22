@@ -1,0 +1,4 @@
+urutan: D, C, A, E, B
+pelaku: aplikasi
+penjelasan: b
+milik orang: tolak

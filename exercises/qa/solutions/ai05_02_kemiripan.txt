@@ -1,0 +1,5 @@
+skor A: 0.96
+skor B: 0.6
+skor C: 0.8
+urutan: A, C, B
+batas sama: tidak

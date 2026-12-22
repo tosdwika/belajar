@@ -1,0 +1,53 @@
+{
+  "isian": [
+    {
+      "kunci": "A",
+      "jawaban": [
+        "3"
+      ],
+      "saran": "Kuasanya terlalu besar."
+    },
+    {
+      "kunci": "B",
+      "jawaban": [
+        "6"
+      ],
+      "saran": "Pemakaiannya tidak dibatasi."
+    },
+    {
+      "kunci": "C",
+      "jawaban": [
+        "10"
+      ],
+      "saran": "Keluarannya tidak diperiksa."
+    },
+    {
+      "kunci": "D",
+      "jawaban": [
+        "2"
+      ],
+      "saran": "Data rahasia keluar lewat jawaban."
+    },
+    {
+      "kunci": "E",
+      "jawaban": [
+        "4"
+      ],
+      "saran": "Barangnya berasal dari luar."
+    },
+    {
+      "kunci": "F",
+      "jawaban": [
+        "1"
+      ],
+      "saran": "Model ditipu lewat tulisan."
+    },
+    {
+      "kunci": "G",
+      "jawaban": [
+        "8"
+      ],
+      "saran": "Isi yang seharusnya tersembunyi ikut terlihat."
+    }
+  ]
+}

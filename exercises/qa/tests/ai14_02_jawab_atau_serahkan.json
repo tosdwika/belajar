@@ -1,0 +1,58 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "topik",
+        "pilihan": [
+          "ongkir",
+          "retur",
+          "pembayaran"
+        ]
+      },
+      {
+        "nama": "yakin",
+        "angka": true
+      },
+      {
+        "nama": "marah",
+        "pilihan": [
+          "ya",
+          "tidak"
+        ]
+      }
+    ],
+    "hasil": [
+      "jawab",
+      "manusia"
+    ],
+    "aturan": "CASE WHEN topik IN ('ongkir','retur') AND yakin >= 80 AND marah = 'tidak' THEN 'jawab' ELSE 'manusia' END",
+    "bug": [
+      {
+        "nama": "Keyakinan tepat 80 diserahkan ke manusia.",
+        "aturan": "CASE WHEN topik IN ('ongkir','retur') AND yakin > 80 AND marah = 'tidak' THEN 'jawab' ELSE 'manusia' END",
+        "saran": "Coba tepat di batas keyakinan."
+      },
+      {
+        "nama": "Keyakinan 79 sudah dijawab.",
+        "aturan": "CASE WHEN topik IN ('ongkir','retur') AND yakin >= 70 AND marah = 'tidak' THEN 'jawab' ELSE 'manusia' END",
+        "saran": "Coba satu angka di bawah batas."
+      },
+      {
+        "nama": "Pelanggan yang marah tetap dilayani AI.",
+        "aturan": "CASE WHEN topik IN ('ongkir','retur') AND yakin >= 80 AND 1 THEN 'jawab' ELSE 'manusia' END",
+        "saran": "Coba pelanggan marah dengan topik ongkir atau retur."
+      },
+      {
+        "nama": "Soal pembayaran dijawab AI.",
+        "aturan": "CASE WHEN 1 AND yakin >= 80 AND marah = 'tidak' THEN 'jawab' ELSE 'manusia' END",
+        "saran": "Coba topik pembayaran dengan keyakinan tinggi."
+      },
+      {
+        "nama": "Soal retur selalu diserahkan ke manusia.",
+        "aturan": "CASE WHEN topik = 'ongkir' AND yakin >= 80 AND marah = 'tidak' THEN 'jawab' ELSE 'manusia' END",
+        "saran": "Coba topik retur yang seharusnya dijawab."
+      }
+    ],
+    "maks_baris": 6
+  }
+}

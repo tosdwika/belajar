@@ -1,0 +1,21 @@
+// # Hitung token
+//
+// Anggap tanda `|` adalah pemisah token.
+//
+// - `kalimat 1`: berapa token di `Kopi | nya | sudah | habis`?
+// - `kalimat 2`: berapa token di `Peng | iriman | ke | Med | an | ber | apa | hari | ?`
+//
+// Sebuah pertanyaan pelanggan rata-rata 40 token, dan jawabannya 160 token.
+//
+// - `satu obrolan`: berapa token untuk satu pertanyaan dan jawabannya?
+// - `seribu obrolan`: berapa token untuk 1.000 pertanyaan dan jawabannya?
+//
+// Jawab dengan `ya` atau `tidak`.
+//
+// - `sama`: apakah semua model memotong teks dengan cara yang sama persis?
+
+kalimat 1:
+kalimat 2:
+satu obrolan:
+seribu obrolan:
+sama:

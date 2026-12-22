@@ -1,0 +1,13 @@
+// # Uji mesin sensor
+//
+// Sebelum pesan dikirim ke model, mesin sensor memeriksa:
+//
+// - Ada tanda `@` dianggap berisi email: `sensor`.
+// - Ada nomor yang dimulai `08` dan panjangnya paling sedikit 10 angka: `sensor`.
+// - Selain itu: `kirim`.
+//
+// Kolom `pesan` diisi kalimat bebas. Pakai data karangan, misalnya `budi@example.com` dan `081234567890`. Jangan memakai data orang sungguhan.
+//
+// Ada 4 mesin sensor yang salah dibuat. Tangkap semuanya dengan **paling banyak 6 test**.
+
+pesan | hasil

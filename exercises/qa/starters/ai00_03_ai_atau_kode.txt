@@ -1,0 +1,18 @@
+// # AI atau kode biasa?
+//
+// Isi dengan `ai` atau `kode biasa`.
+//
+// 1. Menghitung total belanja dan ongkir.
+// 2. Meringkas 200 ulasan pelanggan yang ditulis bebas.
+// 3. Mengecek apakah password benar.
+// 4. Menebak topik dari keluhan pelanggan yang ditulis dengan gaya masing-masing.
+// 5. Memberi gratis ongkir kalau belanja di atas Rp200.000.
+//
+// - `ukuran`: tulis satu ukuran keberhasilan untuk asisten Toko Sinau. Harus ada angkanya dan paling sedikit 5 kata.
+
+1:
+2:
+3:
+4:
+5:
+ukuran:

@@ -1,0 +1,23 @@
+// # Hitung precision dan recall
+//
+// Ada **12** potongan yang sebenarnya cocok. Pencarianmu mengambil **10**, dan **6** di antaranya cocok.
+//
+// - `precision`: berapa persen?
+// - `recall`: berapa persen?
+//
+// Isi nomor 1 dan 2 dengan `precision` atau `recall`.
+//
+// 1. Menandai laporan barang berbahaya, misalnya kompor yang bocor. Tidak boleh ada yang terlewat.
+// 2. Memblokir akun secara otomatis. Tidak boleh salah orang.
+//
+// Isi nomor 3 dan 4 dengan `faithfulness` atau `relevance`.
+//
+// 3. Sumber bilang 7 hari, tapi jawabannya 14 hari. Mana yang buruk?
+// 4. Ditanya soal retur, jawabannya soal ongkir yang benar menurut sumber. Mana yang buruk?
+
+precision:
+recall:
+1:
+2:
+3:
+4:

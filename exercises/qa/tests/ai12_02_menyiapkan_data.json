@@ -1,0 +1,59 @@
+{
+  "isian": [
+    {
+      "kunci": "bersih",
+      "jawaban": [
+        "1000",
+        "1.000",
+        "rp1.000",
+        "rp 1.000",
+        "rp1000",
+        "rp 1000",
+        "1000 contoh",
+        "1.000 contoh"
+      ],
+      "saran": "1.200 dikurangi 150, dikurangi 50."
+    },
+    {
+      "kunci": "train",
+      "jawaban": [
+        "800",
+        "rp800",
+        "rp 800",
+        "800 contoh"
+      ],
+      "saran": "80% dari yang tersisa."
+    },
+    {
+      "kunci": "test",
+      "jawaban": [
+        "100",
+        "rp100",
+        "rp 100",
+        "100 contoh"
+      ],
+      "saran": "10% dari yang tersisa."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "data leakage"
+      ],
+      "saran": "Leakage artinya kebocoran."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "overfitting"
+      ],
+      "saran": "Model terlalu hafal contohnya."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Itu data pribadi. Model bisa mengeluarkannya lagi."
+    }
+  ]
+}

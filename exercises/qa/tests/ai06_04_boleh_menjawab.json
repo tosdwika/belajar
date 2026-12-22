@@ -1,0 +1,45 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "skor",
+        "angka": true
+      },
+      {
+        "nama": "boleh",
+        "pilihan": [
+          "ya",
+          "tidak"
+        ]
+      }
+    ],
+    "hasil": [
+      "jawab",
+      "tidak tahu"
+    ],
+    "aturan": "CASE WHEN skor >= 70 AND boleh = 'ya' THEN 'jawab' ELSE 'tidak tahu' END",
+    "bug": [
+      {
+        "nama": "Skor tepat 70 dianggap tidak tahu.",
+        "aturan": "CASE WHEN skor > 70 AND boleh = 'ya' THEN 'jawab' ELSE 'tidak tahu' END",
+        "saran": "Coba tepat di batas."
+      },
+      {
+        "nama": "Skor 69 sudah dijawab.",
+        "aturan": "CASE WHEN skor >= 60 AND boleh = 'ya' THEN 'jawab' ELSE 'tidak tahu' END",
+        "saran": "Coba satu angka di bawah batas."
+      },
+      {
+        "nama": "Dokumen rahasia ikut dijawab.",
+        "aturan": "CASE WHEN skor >= 70 THEN 'jawab' ELSE 'tidak tahu' END",
+        "saran": "Coba skor tinggi untuk dokumen yang tidak boleh dilihat."
+      },
+      {
+        "nama": "Asisten selalu mengaku tidak tahu.",
+        "aturan": "'tidak tahu'",
+        "saran": "Coba keadaan yang seharusnya dijawab."
+      }
+    ],
+    "maks_baris": 4
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "isian": [
+    {
+      "kunci": "kalimat 1",
+      "jawaban": [
+        "4",
+        "rp4",
+        "rp 4",
+        "4 token"
+      ],
+      "saran": "Hitung potongan di antara tanda pemisah."
+    },
+    {
+      "kunci": "kalimat 2",
+      "jawaban": [
+        "9",
+        "rp9",
+        "rp 9",
+        "9 token"
+      ],
+      "saran": "Tanda tanya juga dihitung satu token di sini."
+    },
+    {
+      "kunci": "satu obrolan",
+      "jawaban": [
+        "200",
+        "rp200",
+        "rp 200",
+        "200 token"
+      ],
+      "saran": "Jumlahkan pertanyaan dan jawabannya."
+    },
+    {
+      "kunci": "seribu obrolan",
+      "jawaban": [
+        "200000",
+        "200.000",
+        "rp200.000",
+        "rp 200.000",
+        "rp200000",
+        "rp 200000",
+        "200000 token",
+        "200.000 token"
+      ],
+      "saran": "Kalikan jawaban sebelumnya dengan 1.000."
+    },
+    {
+      "kunci": "sama",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Baca kalimat di atas contoh pemotongan."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "kata",
+        "keyword"
+      ],
+      "saran": "Kodenya harus sama persis."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "makna",
+        "semantic"
+      ],
+      "saran": "Tidak ada kata \"kopi\" di kalimatnya."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "hybrid",
+        "hybrid search"
+      ],
+      "saran": "Ini gabungan dari dua cara."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "menulis ulang"
+      ],
+      "saran": "Pertanyaannya yang diperbaiki."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "reranking",
+        "rerank"
+      ],
+      "saran": "Kata kuncinya: dinilai ulang."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "menyaring"
+      ],
+      "saran": "Memakai metadata."
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "sebelum"
+      ],
+      "saran": "Yang sudah dilihat model bisa ikut keluar di jawaban."
+    }
+  ]
+}

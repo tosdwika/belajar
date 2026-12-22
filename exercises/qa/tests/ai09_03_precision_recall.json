@@ -1,0 +1,52 @@
+{
+  "isian": [
+    {
+      "kunci": "precision",
+      "jawaban": [
+        "60%",
+        "60",
+        "60 %",
+        "60 persen"
+      ],
+      "saran": "Yang cocok dibagi yang diambil."
+    },
+    {
+      "kunci": "recall",
+      "jawaban": [
+        "50%",
+        "50",
+        "50 %",
+        "50 persen"
+      ],
+      "saran": "Yang cocok dan terambil dibagi semua yang cocok."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "recall"
+      ],
+      "saran": "Kata kuncinya: tidak boleh terlewat."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "precision"
+      ],
+      "saran": "Kata kuncinya: tidak boleh salah."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "faithfulness"
+      ],
+      "saran": "Jawabannya tidak sesuai sumber."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "relevance"
+      ],
+      "saran": "Jawabannya tidak menjawab pertanyaan."
+    }
+  ]
+}

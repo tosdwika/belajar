@@ -1,0 +1,6 @@
+1: bersamaan
+2: pemeriksa
+3: berurutan
+4: pengatur
+dua langkah: 81%
+langsung banyak: tidak

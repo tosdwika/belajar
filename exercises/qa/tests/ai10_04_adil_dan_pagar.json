@@ -1,0 +1,48 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "keluar",
+        "pagar keluar"
+      ],
+      "saran": "Yang diperiksa adalah jawabannya."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "masuk",
+        "pagar masuk"
+      ],
+      "saran": "Yang diperiksa adalah pesan pengguna."
+    },
+    {
+      "kunci": "masalah",
+      "jawaban": [
+        "bias"
+      ],
+      "saran": "Empat huruf. Lihat judul bagian pertama setelah analogi."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Kamu jadi tidak tahu mana yang berpengaruh."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Lihat bagian \"Jujur ke pengguna\"."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Siapa yang memasang chatbot itu?"
+    }
+  ]
+}

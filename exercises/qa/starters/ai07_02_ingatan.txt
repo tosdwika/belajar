@@ -1,0 +1,26 @@
+// # Atur ingatan
+//
+// Isi nomor 1 dan 2 dengan `pendek` atau `panjang`.
+//
+// 1. "Tadi kamu bertanya soal ongkir ke Medan."
+// 2. "Bulan lalu pelanggan ini bilang alergi susu."
+//
+// Isi nomor 3 sampai 5 dengan `potong`, `ringkas`, atau `simpan di luar`.
+//
+// 3. Mengganti 30 pesan lama dengan satu paragraf.
+// 4. Menghapus 10 pesan paling lama.
+// 5. Menulis "suka kopi tanpa gula" ke database, lalu mencarinya saat perlu.
+//
+// - `hemat`: riwayat 5.000 token diringkas menjadi 400 token. Berapa token yang dihemat di pesan berikutnya?
+//
+// Jawab dengan `ya` atau `tidak`.
+//
+// - `campur`: bolehkah catatan Budi dipakai saat Siti bertanya?
+
+1:
+2:
+3:
+4:
+5:
+hemat:
+campur:

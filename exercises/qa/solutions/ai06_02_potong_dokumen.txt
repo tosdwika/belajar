@@ -1,0 +1,6 @@
+maju: 150
+mulai ke-3: 300
+jumlah: 5
+1: terlalu kecil
+2: terlalu besar
+gunanya: overlap

@@ -1,0 +1,7 @@
+1: kata
+2: makna
+3: hybrid
+4: menulis ulang
+5: reranking
+6: menyaring
+7: sebelum

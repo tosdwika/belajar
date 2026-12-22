@@ -1,0 +1,14 @@
+// # Ulangi atau menyerah?
+//
+// Aturan saat memanggil model:
+//
+// - Kode `200`: `pakai`.
+// - Kode `400` dan `401`: `perbaiki`. Mengulang tidak ada gunanya.
+// - Kode `429` dan `500`: `ulangi`, selama percobaannya **kurang dari 3**.
+// - Kode `429` dan `500` pada percobaan **ke-3 atau lebih**: `menyerah`, lalu pakai rencana cadangan.
+//
+// Kolom `percobaan` berarti ini percobaan ke berapa, mulai dari 1.
+//
+// Tulis **paling banyak 7 test** yang menangkap kelima kode yang salah.
+
+kode | percobaan | hasil

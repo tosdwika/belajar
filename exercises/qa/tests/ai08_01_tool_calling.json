@@ -1,0 +1,34 @@
+{
+  "isian": [
+    {
+      "kunci": "urutan",
+      "jawaban": [
+        "D, C, A, E, B",
+        "D,C,A,E,B",
+        "D C A E B"
+      ],
+      "saran": "Mulai dari pelanggan. Hasil alat harus ada sebelum model menjawab."
+    },
+    {
+      "kunci": "pelaku",
+      "jawaban": [
+        "aplikasi"
+      ],
+      "saran": "Ingat asisten yang berjalan ke rak."
+    },
+    {
+      "kunci": "penjelasan",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "Mana yang menyebut kapan alat itu dipakai?"
+    },
+    {
+      "kunci": "milik orang",
+      "jawaban": [
+        "tolak"
+      ],
+      "saran": "Isian dari model harus diperiksa, termasuk pemiliknya."
+    }
+  ]
+}

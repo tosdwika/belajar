@@ -1,0 +1,55 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "rendah"
+      ],
+      "saran": "Hasilnya harus stabil."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "tinggi"
+      ],
+      "saran": "Kamu ingin hasil yang beragam."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "rendah"
+      ],
+      "saran": "Pesan yang sama harus mendapat label yang sama."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "tinggi"
+      ],
+      "saran": "Kamu ingin kejutan."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "max tokens",
+        "max token"
+      ],
+      "saran": "Pengatur ini membatasi panjang jawaban."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "top-k",
+        "top k"
+      ],
+      "saran": "Yang dibatasi jumlah tebakannya, bukan peluangnya."
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Stabil tidak sama dengan benar."
+    }
+  ]
+}

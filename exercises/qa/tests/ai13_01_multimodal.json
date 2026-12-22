@@ -1,0 +1,55 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "speech-to-text",
+        "speech to text"
+      ],
+      "saran": "Dari suara ke teks."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "memahami gambar"
+      ],
+      "saran": "Masukannya foto."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "text-to-speech",
+        "text to speech"
+      ],
+      "saran": "Dari teks ke suara."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "membuat gambar"
+      ],
+      "saran": "Keluarannya gambar."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Pembeli bisa tertipu."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Lihat bagian \"Hati-hati\"."
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Salah dengar satu angka berarti pesanan orang lain."
+    }
+  ]
+}

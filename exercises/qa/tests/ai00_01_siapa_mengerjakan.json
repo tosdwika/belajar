@@ -1,0 +1,39 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "ml engineer"
+      ],
+      "saran": "Kata kuncinya: melatih model."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "ai engineer"
+      ],
+      "saran": "Kata kuncinya: memakai model yang sudah jadi."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "backend engineer"
+      ],
+      "saran": "Tidak ada AI sama sekali di tugas ini."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "ai engineer"
+      ],
+      "saran": "Siapa yang meracik aplikasi di atas model?"
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Ingat pemilik warung kopi yang membeli bijinya."
+    }
+  ]
+}

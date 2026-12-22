@@ -1,0 +1,7 @@
+1: pendek
+2: panjang
+3: ringkas
+4: potong
+5: simpan di luar
+hemat: 4600
+campur: tidak

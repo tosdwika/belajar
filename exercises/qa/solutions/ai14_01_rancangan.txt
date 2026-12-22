@@ -1,0 +1,6 @@
+masalah: Pelanggan menunggu lama karena admin menerima 200 pesan sehari.
+boleh: Menjawab ongkir, retur, dan posisi pesanan.
+tidak boleh: Mengembalikan uang atau menjanjikan potongan harga.
+ukuran berhasil: 90% dari 50 pertanyaan contoh terjawab benar.
+data: Aturan ongkir, aturan retur, dan data pesanan.
+kalau gagal: Diteruskan ke admin beserta riwayat obrolannya.

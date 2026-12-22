@@ -1,0 +1,6 @@
+1: benar
+2: salah
+3: benar
+4: benar
+5: salah
+batas pengetahuan: knowledge cutoff

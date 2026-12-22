@@ -1,0 +1,8 @@
+1: langsung
+2: tidak langsung
+3: bukan serangan
+4: tidak langsung
+5: tidak cukup
+6: tidak cukup
+7: tidak cukup
+latihan menyerang: red teaming

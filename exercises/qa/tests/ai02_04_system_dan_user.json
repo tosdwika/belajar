@@ -1,0 +1,46 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "system"
+      ],
+      "saran": "Ini aturan dari pemilik aplikasi."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "user"
+      ],
+      "saran": "Ini pesan pelanggan."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "assistant"
+      ],
+      "saran": "Peran ini dipakai untuk jawaban model."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "system"
+      ],
+      "saran": "Aturan ini berlaku sepanjang obrolan."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Model bisa dipancing untuk membocorkannya."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Tanda batas hanya membantu."
+    }
+  ]
+}

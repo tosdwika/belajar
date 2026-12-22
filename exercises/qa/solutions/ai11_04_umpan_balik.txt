@@ -1,0 +1,7 @@
+1: explicit
+2: implicit
+3: explicit
+4: implicit
+5: tidak
+6: senang
+setelah dikeluhkan: soal evaluasi

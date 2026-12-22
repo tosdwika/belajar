@@ -1,0 +1,48 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "api"
+      ],
+      "saran": "Mana yang paling cepat untuk memulai?"
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "sendiri",
+        "dijalankan sendiri"
+      ],
+      "saran": "Datanya harus tetap di tempat."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "api"
+      ],
+      "saran": "Siapa yang mengurus perawatannya?"
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "sendiri",
+        "dijalankan sendiri"
+      ],
+      "saran": "Layanan API butuh internet."
+    },
+    {
+      "kunci": "penjelasan model",
+      "jawaban": [
+        "model card"
+      ],
+      "saran": "Lihat bagian tentang Hugging Face."
+    },
+    {
+      "kunci": "gratis bebas",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Apa yang harus dibaca sebelum memakai model?"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "aksi",
+        "pilihan": [
+          "baca",
+          "refund",
+          "hapus"
+        ]
+      },
+      {
+        "nama": "jumlah",
+        "angka": true
+      },
+      {
+        "nama": "disetujui",
+        "pilihan": [
+          "ya",
+          "tidak"
+        ]
+      }
+    ],
+    "hasil": [
+      "jalankan",
+      "minta izin",
+      "tolak"
+    ],
+    "aturan": "CASE WHEN aksi = 'baca' THEN 'jalankan' WHEN aksi = 'hapus' THEN 'tolak' WHEN jumlah <= 100000 THEN 'jalankan' WHEN disetujui = 'ya' THEN 'jalankan' ELSE 'minta izin' END",
+    "bug": [
+      {
+        "nama": "Refund besar langsung jalan tanpa izin.",
+        "aturan": "CASE WHEN aksi = 'baca' THEN 'jalankan' WHEN aksi = 'hapus' THEN 'tolak' WHEN aksi = 'refund' THEN 'jalankan' WHEN disetujui = 'ya' THEN 'jalankan' ELSE 'minta izin' END",
+        "saran": "Coba refund besar yang belum disetujui."
+      },
+      {
+        "nama": "Refund tepat Rp100.000 diminta izin.",
+        "aturan": "CASE WHEN aksi = 'baca' THEN 'jalankan' WHEN aksi = 'hapus' THEN 'tolak' WHEN jumlah < 100000 THEN 'jalankan' WHEN disetujui = 'ya' THEN 'jalankan' ELSE 'minta izin' END",
+        "saran": "Coba refund tepat di batas."
+      },
+      {
+        "nama": "Refund besar tetap diminta izin walaupun sudah disetujui.",
+        "aturan": "CASE WHEN aksi = 'baca' THEN 'jalankan' WHEN aksi = 'hapus' THEN 'tolak' WHEN jumlah <= 100000 THEN 'jalankan' WHEN 0 THEN 'jalankan' ELSE 'minta izin' END",
+        "saran": "Coba refund besar yang sudah disetujui."
+      },
+      {
+        "nama": "Hapus dijalankan kalau disetujui.",
+        "aturan": "CASE WHEN aksi = 'baca' THEN 'jalankan' WHEN aksi = 'hapus' AND disetujui = 'tidak' THEN 'tolak' WHEN jumlah <= 100000 THEN 'jalankan' WHEN disetujui = 'ya' THEN 'jalankan' ELSE 'minta izin' END",
+        "saran": "Coba aksi hapus yang sudah disetujui."
+      },
+      {
+        "nama": "Membaca data pun harus minta izin.",
+        "aturan": "CASE WHEN 0 THEN 'jalankan' WHEN aksi = 'hapus' THEN 'tolak' WHEN aksi = 'refund' AND jumlah <= 100000 THEN 'jalankan' WHEN disetujui = 'ya' THEN 'jalankan' ELSE 'minta izin' END",
+        "saran": "Coba aksi baca yang belum disetujui."
+      }
+    ],
+    "maks_baris": 7
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "isian": [
+    {
+      "kunci": "urutan",
+      "jawaban": [
+        "C, A, D, B",
+        "C,A,D,B",
+        "C A D B"
+      ],
+      "saran": "Apa yang harus ada sebelum bisa dikelompokkan? Ringkasan ditulis paling akhir."
+    },
+    {
+      "kunci": "kode",
+      "jawaban": [
+        "D"
+      ],
+      "saran": "Cari pekerjaan yang berupa hitungan."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Kamu bisa melihat hasil setiap langkah."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Ingat biaya dan kecepatannya."
+    },
+    {
+      "kunci": "istilah",
+      "jawaban": [
+        "prompt chaining"
+      ],
+      "saran": "Chain artinya rantai."
+    }
+  ]
+}

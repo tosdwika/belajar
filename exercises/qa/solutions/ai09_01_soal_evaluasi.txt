@@ -1,0 +1,7 @@
+1: buruk
+2: baik
+3: baik
+4: buruk
+nilai: 85%
+pertanyaan: Barangku sudah 5 hari, masih bisa dikembalikan?
+jawaban wajib: 7 hari

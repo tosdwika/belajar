@@ -1,7 +1,7 @@
-# Sinau: belajar Rust, SQL, dan QA sambil praktek
+# Sinau: belajar Rust, SQL, QA, dan AI sambil praktek
 
-Sinau adalah aplikasi untuk belajar bahasa pemrograman **Rust**, bahasa database **SQL**, dan
-pekerjaan **QA** (memeriksa mutu aplikasi) dari nol sampai siap kerja. Setiap pelajaran membahas satu hal kecil dengan bahasa sederhana, lalu kamu
+Sinau adalah aplikasi untuk belajar bahasa pemrograman **Rust**, bahasa database **SQL**,
+pekerjaan **QA** (memeriksa mutu aplikasi), dan pekerjaan **AI engineer** dari nol sampai siap kerja. Setiap pelajaran membahas satu hal kecil dengan bahasa sederhana, lalu kamu
 langsung mencoba lewat latihan. Jawabanmu dicek otomatis, dan kalau salah, kamu dapat petunjuk
 dalam Bahasa Indonesia.
 
@@ -15,7 +15,7 @@ dipakai di dunia kerja, misalnya program command line, web API, dan aplikasi yan
 Bayangkan seperti kursus memasak. Setiap pelajaran adalah satu resep kecil. Setelah membaca
 resepnya, kamu langsung memasak sendiri (latihan), lalu ada juri yang mencicipi (test otomatis).
 
-Ada tiga materi.
+Ada empat materi.
 
 **Rust**: 16 modul, 43 pelajaran, dan 39 latihan.
 
@@ -85,6 +85,31 @@ Latihan QA ada dua jenis. Jenis pertama berupa isian. Jenis kedua "berburu bug":
 test, lalu Sinau menjalankannya ke beberapa versi aturan yang sengaja diberi bug. Kamu lulus kalau
 semua bug tertangkap.
 
+**AI Engineer**: 15 modul, 55 pelajaran, dan 55 latihan, untuk orang awam yang ingin membuat aplikasi
+memakai model AI. Susunannya mengacu pada AI Engineer Roadmap (roadmap.sh), Generative AI for Beginners
+(Microsoft), buku AI Engineering (Chip Huyen), dan OWASP Top 10 untuk aplikasi LLM edisi 2026.
+
+| Modul | Materi |
+|---|---|
+| 0 | Kenalan: apa itu AI engineer, AI, ML, LLM, dan kapan AI dibutuhkan |
+| 1 | Cara kerja LLM: token, context window, temperature, halusinasi |
+| 2 | Menulis prompt: bagian prompt, contoh, memecah tugas, versi prompt |
+| 3 | Memanggil model dari kode: Python dasar, JSON, kegagalan, streaming |
+| 4 | Memilih model dan menghitung biaya |
+| 5 | Embedding, kemiripan, vector database |
+| 6 | RAG: memotong dokumen, mencari, menjawab dengan sumber |
+| 7 | Mengatur context dan ingatan |
+| 8 | Tool calling, agent, izin, MCP |
+| 9 | Evaluasi: soal, juri, precision, recall, pintu rilis |
+| 10 | Keamanan: prompt injection, risiko OWASP, data pribadi, bias |
+| 11 | Produksi: susunan aplikasi, cache, pemantauan, umpan balik |
+| 12 | Fine-tuning, data, dan menjalankan model sendiri |
+| 13 | Gambar dan suara |
+| 14 | Praktik kerja: rancangan asisten, uji aturan, AI di laptop, portofolio |
+
+Latihan AI memakai dua jenis latihan yang sama dengan QA. Latihannya tidak memanggil AI sungguhan,
+jadi tidak butuh kunci API dan tidak ada biaya. Modul 14 menjelaskan cara menjalankan model di laptop.
+
 Kalau kamu pernah memakai Laravel, struktur folder aplikasi ini sengaja dibuat mirip Laravel
 (routes, controllers, models, views), jadi lebih mudah dipahami.
 
@@ -99,7 +124,7 @@ Kalau kamu pernah memakai Laravel, struktur folder aplikasi ini sengaja dibuat m
 | Isi pelajaran | File Markdown di `resources/lessons/<materi>` |
 | Latihan Rust | Crate Rust di folder `exercises`, dicek dengan `cargo test` |
 | Latihan SQL | File `.sql` di `exercises/sql`, dicek di database SQLite sementara |
-| Latihan QA | File `.txt` dan aturan `.json` di `exercises/qa` |
+| Latihan QA dan AI | File `.txt` dan aturan `.json` di `exercises/qa` |
 | Server online | Docker (berisi compiler Rust) di belakang nginx, dengan halaman login, dikirim otomatis oleh GitHub Actions |
 
 Peta folder, dibandingkan dengan Laravel:
@@ -224,10 +249,10 @@ lalu kode awal) dan `exercises/sql/tests/<id>.sql` (kunci jawaban). Untuk latiha
 tulis baris `-- @cek` di kunci jawaban, lalu query yang hasilnya dibandingkan setelah jawaban dijalankan.
 Test `every_exercise_has_working_answer_and_unsolved_starter` memeriksa semua latihan SQL.
 
-Menambah latihan QA: buat `exercises/qa/starters/<id>.txt` (petunjuk di komentar `//` paling atas, lalu
+Menambah latihan QA atau AI: buat `exercises/qa/starters/<id>.txt` (petunjuk di komentar `//` paling atas, lalu
 format jawaban), `exercises/qa/tests/<id>.json` (aturan pengecekan: `isian` atau `tabel`), dan
 `exercises/qa/solutions/<id>.txt` (kunci jawaban). Test dengan nama yang sama di
-`src/app/services/qa_runner.rs` memeriksa semua latihan QA.
+`src/app/services/qa_runner.rs` memeriksa semuanya. Id latihan AI diawali `ai`.
 
 ## Versi online dan deploy otomatis
 

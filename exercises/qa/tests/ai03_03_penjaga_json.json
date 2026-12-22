@@ -1,0 +1,50 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "json",
+        "pilihan": [
+          "valid",
+          "rusak"
+        ]
+      },
+      {
+        "nama": "rating",
+        "angka": true
+      }
+    ],
+    "hasil": [
+      "terima",
+      "ulangi"
+    ],
+    "aturan": "CASE WHEN json = 'valid' AND rating BETWEEN 1 AND 5 THEN 'terima' ELSE 'ulangi' END",
+    "bug": [
+      {
+        "nama": "Rating 1 ditolak.",
+        "aturan": "CASE WHEN json = 'valid' AND rating BETWEEN 2 AND 5 THEN 'terima' ELSE 'ulangi' END",
+        "saran": "Coba rating terkecil yang masih boleh."
+      },
+      {
+        "nama": "Rating 5 ditolak.",
+        "aturan": "CASE WHEN json = 'valid' AND rating BETWEEN 1 AND 4 THEN 'terima' ELSE 'ulangi' END",
+        "saran": "Coba rating terbesar yang masih boleh."
+      },
+      {
+        "nama": "Rating 0 diterima.",
+        "aturan": "CASE WHEN json = 'valid' AND rating BETWEEN 0 AND 5 THEN 'terima' ELSE 'ulangi' END",
+        "saran": "Coba satu angka di bawah batas."
+      },
+      {
+        "nama": "Rating 6 atau lebih diterima.",
+        "aturan": "CASE WHEN json = 'valid' AND rating >= 1 THEN 'terima' ELSE 'ulangi' END",
+        "saran": "Coba angka di atas batas."
+      },
+      {
+        "nama": "JSON rusak tetap diterima.",
+        "aturan": "CASE WHEN rating BETWEEN 1 AND 5 THEN 'terima' ELSE 'ulangi' END",
+        "saran": "Coba JSON rusak dengan rating yang bagus."
+      }
+    ],
+    "maks_baris": 5
+  }
+}

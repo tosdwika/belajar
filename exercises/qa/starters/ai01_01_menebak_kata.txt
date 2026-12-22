@@ -1,0 +1,18 @@
+// # Benar atau salah tentang LLM
+//
+// Isi nomor 1 sampai 5 dengan `benar` atau `salah`.
+//
+// 1. LLM membuat jawaban sedikit demi sedikit.
+// 2. LLM otomatis tahu harga kopi di tokomu hari ini.
+// 3. Pre-training dilakukan sebelum post-training.
+// 4. Post-training membantu model mengikuti perintah.
+// 5. Tebakan yang paling mungkin pasti benar.
+//
+// - `batas pengetahuan`: apa istilah untuk tanggal berhentinya pengetahuan model? Dua kata.
+
+1:
+2:
+3:
+4:
+5:
+batas pengetahuan:

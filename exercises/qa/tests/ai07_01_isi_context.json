@@ -1,0 +1,55 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "simpan"
+      ],
+      "saran": "Ini menjawab pertanyaannya."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "buang"
+      ],
+      "saran": "Apa jadinya kalau model memakai yang ini?"
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "buang"
+      ],
+      "saran": "Apakah ini membantu menjawab soal retur?"
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "simpan"
+      ],
+      "saran": "Aturan ini berlaku untuk semua jawaban."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "bertentangan",
+        "saling bertentangan"
+      ],
+      "saran": "Dua sumber berkata berbeda."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "terlalu penuh"
+      ],
+      "saran": "Mejanya kebanyakan kertas."
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "awal",
+        "di awal"
+      ],
+      "saran": "Yang bisa dipakai ulang adalah bagian depan yang sama persis."
+    }
+  ]
+}

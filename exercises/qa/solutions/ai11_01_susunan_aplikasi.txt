@@ -1,0 +1,5 @@
+urutan: B, E, D, A, C
+1: gateway
+2: cache
+3: llmops
+4: tidak

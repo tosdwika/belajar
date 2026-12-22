@@ -1,0 +1,5 @@
+biaya masuk: 100
+biaya keluar: 100
+per obrolan: 200
+per hari: 600000
+setelah cache: 360000

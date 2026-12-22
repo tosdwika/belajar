@@ -1,0 +1,6 @@
+giliran 1: 50
+giliran 2: 250
+giliran 3: 450
+1: tidak
+2: ya
+3: ya

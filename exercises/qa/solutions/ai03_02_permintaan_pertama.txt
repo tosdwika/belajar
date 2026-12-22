@@ -1,0 +1,8 @@
+A: post
+B: messages
+C: system
+D: user
+E: timeout
+1: bahaya
+2: aman
+bocor: Matikan kunci lama, lalu buat kunci baru.

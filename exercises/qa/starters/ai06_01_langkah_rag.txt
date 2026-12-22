@@ -1,0 +1,28 @@
+// # Langkah RAG
+//
+// Langkahnya masih acak:
+//
+// - A: Model menulis jawaban.
+// - B: Aplikasi mencari potongan dokumen yang cocok.
+// - C: Pelanggan bertanya.
+// - D: Potongan dimasukkan ke prompt.
+//
+// - `urutan`: tulis dengan koma.
+//
+// Isi nomor 1 sampai 3 dengan `retrieval`, `augmented`, atau `generation`.
+//
+// 1. Langkah B.
+// 2. Langkah D.
+// 3. Langkah A.
+//
+// Jawab nomor 4 dan 5 dengan `ya` atau `tidak`.
+//
+// 4. Aturan retur berubah. Dengan RAG, apakah model harus dilatih ulang?
+// 5. Semua aturan tokomu hanya satu halaman. Apakah RAG wajib dipakai?
+
+urutan:
+1:
+2:
+3:
+4:
+5:

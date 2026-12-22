@@ -1,0 +1,23 @@
+// # Pilih versi prompt
+//
+// Setiap versi dicoba ke **25 pertanyaan yang sama**.
+//
+// | Versi | Perubahan | Benar | Rata-rata token |
+// |-------|-----------|-------|-----------------|
+// | v1 | awal | 15 | 400 |
+// | v2 | tambah 3 contoh | 21 | 650 |
+// | v3 | tambah 10 contoh lagi | 21 | 1.500 |
+// | v4 | ubah peran, format, dan contoh sekaligus | 18 | 700 |
+//
+// - `persen v2`: berapa persen jawaban v2 yang benar?
+// - `pilihan`: versi mana yang paling masuk akal dipakai?
+// - `sulit dipelajari`: versi mana yang membuatmu tidak tahu perubahan apa yang berpengaruh?
+//
+// Jawab dengan `ya` atau `tidak`.
+//
+// - `adil`: kalau v2 dicoba ke pertanyaan yang berbeda dari v1, apakah perbandingannya adil?
+
+persen v2:
+pilihan:
+sulit dipelajari:
+adil:

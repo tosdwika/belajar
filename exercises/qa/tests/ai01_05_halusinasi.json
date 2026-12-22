@@ -1,0 +1,52 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "sesuai"
+      ],
+      "saran": "Cocokkan angkanya dengan dokumen."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "halusinasi"
+      ],
+      "saran": "Siapa yang menanggung menurut dokumen?"
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "halusinasi"
+      ],
+      "saran": "Apakah dokumen menyebut cabang?"
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "sesuai"
+      ],
+      "saran": "Kata-katanya berbeda, tapi apakah artinya sama?"
+    },
+    {
+      "kunci": "kalimat aman",
+      "min_kata": 6,
+      "mengandung": [
+        [
+          "tidak tahu",
+          "tidak ada",
+          "tidak ditemukan",
+          "tidak menemukan",
+          "belum tahu"
+        ],
+        [
+          "dokumen",
+          "konteks",
+          "sumber",
+          "teks"
+        ]
+      ],
+      "saran": "Sebut dokumennya, dan sebut apa yang harus dikatakan kalau jawabannya tidak ada, misalnya \"tidak tahu\"."
+    }
+  ]
+}

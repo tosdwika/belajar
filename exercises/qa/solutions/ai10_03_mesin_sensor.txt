@@ -1,0 +1,5 @@
+pesan | hasil
+alamat saya budi@example.com | sensor
+hubungi 081234567890 | sensor
+saya beli 2 kopi | kirim
+apa email toko ini | kirim

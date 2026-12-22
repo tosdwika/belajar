@@ -1,0 +1,7 @@
+aturan: ATURAN
+ingatan: riwayat
+berhenti menunggu: 120
+1: tidak
+2: ya
+3: tidak
+cabang: tidak tahu

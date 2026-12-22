@@ -1,0 +1,22 @@
+// # Pilih jenis modelnya
+//
+// Isi nomor 1 sampai 4 dengan `memahami gambar`, `speech-to-text`, `text-to-speech`, atau `membuat gambar`.
+//
+// 1. Pesan suara pelanggan diubah menjadi tulisan.
+// 2. Foto gelas pecah diperiksa untuk klaim rusak.
+// 3. Jawaban asisten dibacakan untuk pelanggan tunanetra.
+// 4. Membuat gambar latar untuk poster promosi.
+//
+// Jawab nomor 5 sampai 7 dengan `ya` atau `tidak`.
+//
+// 5. Bolehkah gambar buatan AI ditampilkan sebagai foto produk asli?
+// 6. Bisakah perintah jahat disembunyikan di dalam gambar?
+// 7. Asisten suara mendengar nomor pesanan. Perlukah nomornya diulang ke pelanggan?
+
+1:
+2:
+3:
+4:
+5:
+6:
+7:

@@ -1,0 +1,62 @@
+{
+  "isian": [
+    {
+      "kunci": "biaya masuk",
+      "jawaban": [
+        "100",
+        "rp100",
+        "rp 100",
+        "100 rupiah"
+      ],
+      "saran": "2.000 dibagi 1.000.000, dikali 50.000."
+    },
+    {
+      "kunci": "biaya keluar",
+      "jawaban": [
+        "100",
+        "rp100",
+        "rp 100",
+        "100 rupiah"
+      ],
+      "saran": "400 dibagi 1.000.000, dikali 250.000."
+    },
+    {
+      "kunci": "per obrolan",
+      "jawaban": [
+        "200",
+        "rp200",
+        "rp 200",
+        "200 rupiah"
+      ],
+      "saran": "Jumlahkan keduanya."
+    },
+    {
+      "kunci": "per hari",
+      "jawaban": [
+        "600000",
+        "600.000",
+        "rp600.000",
+        "rp 600.000",
+        "rp600000",
+        "rp 600000",
+        "600000 rupiah",
+        "600.000 rupiah"
+      ],
+      "saran": "Kalikan biaya per obrolan dengan 3.000."
+    },
+    {
+      "kunci": "setelah cache",
+      "jawaban": [
+        "360000",
+        "360.000",
+        "rp360.000",
+        "rp 360.000",
+        "rp360000",
+        "rp 360000",
+        "360000 rupiah",
+        "360.000 rupiah"
+      ],
+      "saran": "Yang tetap dibayar hanya 60%."
+    }
+  ]
+}

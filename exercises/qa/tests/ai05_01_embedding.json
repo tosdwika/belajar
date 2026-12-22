@@ -1,0 +1,42 @@
+{
+  "isian": [
+    {
+      "kunci": "paling mirip A",
+      "jawaban": [
+        "c",
+        "c: teh hijau",
+        "teh hijau"
+      ],
+      "saran": "Bandingkan angka pertama dan kedua setiap teks."
+    },
+    {
+      "kunci": "istilah",
+      "jawaban": [
+        "vector",
+        "vektor"
+      ],
+      "saran": "Lihat kalimat di bawah tabel pelajaran."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "makna"
+      ],
+      "saran": "Kata-katanya berbeda, tapi maksudnya sama."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "kata"
+      ],
+      "saran": "Yang dicari harus sama persis."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Koordinat dari dua peta berbeda tidak bisa dibandingkan."
+    }
+  ]
+}

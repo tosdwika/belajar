@@ -1,0 +1,21 @@
+// # API atau jalankan sendiri?
+//
+// Isi nomor 1 sampai 4 dengan `api` atau `sendiri`.
+//
+// 1. Kamu ingin mencoba ide hari ini juga, tanpa menyiapkan mesin.
+// 2. Data rumah sakit tidak boleh keluar dari gedung.
+// 3. Pemakaian masih sedikit, dan tidak ada orang yang merawat server.
+// 4. Aplikasinya harus jalan di kapal tanpa internet.
+//
+// - `penjelasan model`: apa nama halaman yang menjelaskan kegunaan, batasan, dan lisensi sebuah model? Dua kata.
+//
+// Jawab dengan `ya` atau `tidak`.
+//
+// - `gratis bebas`: model yang bisa diunduh gratis pasti boleh dipakai untuk bisnis apa pun?
+
+1:
+2:
+3:
+4:
+penjelasan model:
+gratis bebas:

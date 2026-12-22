@@ -1,0 +1,47 @@
+{
+  "isian": [
+    {
+      "kunci": "cetak 1",
+      "jawaban": [
+        "100000",
+        "100.000",
+        "rp100.000",
+        "rp 100.000",
+        "rp100000",
+        "rp 100000"
+      ],
+      "saran": "Fungsi total mengalikan kedua angkanya."
+    },
+    {
+      "kunci": "cetak 2",
+      "jawaban": [
+        "teh"
+      ],
+      "saran": "Urutan list dimulai dari 0."
+    },
+    {
+      "kunci": "cetak 3",
+      "jawaban": [
+        "user"
+      ],
+      "saran": "Cari isi di sebelah kata role."
+    },
+    {
+      "kunci": "cetak 4",
+      "jawaban": [
+        "3",
+        "rp3",
+        "rp 3"
+      ],
+      "saran": "Perulangan berjalan satu kali untuk setiap produk."
+    },
+    {
+      "kunci": "jenis",
+      "jawaban": [
+        "dictionary",
+        "dict"
+      ],
+      "saran": "Jenis ini memakai kurung kurawal."
+    }
+  ]
+}

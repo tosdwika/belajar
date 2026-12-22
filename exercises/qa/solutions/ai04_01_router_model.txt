@@ -1,0 +1,4 @@
+tugas | panjang | hasil
+mudah | 8000 | kecil
+mudah | 8001 | besar
+rumit | 100 | besar

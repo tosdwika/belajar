@@ -1,0 +1,26 @@
+// # Bersihkan dan bagi data
+//
+// Kamu punya 1.200 contoh. Setelah diperiksa, 150 ganda dan 50 jawabannya salah. Semuanya dibuang.
+//
+// - `bersih`: berapa contoh yang tersisa?
+//
+// Data yang tersisa dibagi 80% train, 10% validation, dan 10% test.
+//
+// - `train`: berapa contoh?
+// - `test`: berapa contoh?
+//
+// Isi nomor 1 dan 2 dengan `overfitting` atau `data leakage`.
+//
+// 1. Soal ujian ternyata ada di bahan latihan.
+// 2. Nilai latihan 99%, nilai soal baru 60%, dan tidak ada soal yang bocor.
+//
+// Jawab nomor 3 dengan `ya` atau `tidak`.
+//
+// 3. Bolehkah nomor HP pelanggan dibiarkan di data latihan?
+
+bersih:
+train:
+test:
+1:
+2:
+3:

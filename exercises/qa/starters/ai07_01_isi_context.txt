@@ -1,0 +1,25 @@
+// # Rapikan context
+//
+// Pelanggan bertanya: "Berapa lama batas retur?" Isi `simpan` atau `buang`.
+//
+// 1. Aturan retur yang berlaku sekarang.
+// 2. Aturan retur tahun lalu yang sudah diganti.
+// 3. Sejarah berdirinya toko, 5 halaman.
+// 4. Aturan asisten: "Jawab maksimal 3 kalimat."
+//
+// Isi nomor 5 dan 6 dengan jenis kerusakannya: `terlalu penuh`, `bertentangan`, atau `mengalihkan`.
+//
+// 5. Aturan lama bilang 14 hari, aturan baru bilang 7 hari. Keduanya ada di context.
+// 6. Hal penting tenggelam di antara 100 halaman.
+//
+// Jawab nomor 7 dengan `awal` atau `akhir`.
+//
+// 7. Supaya prompt caching berguna, bagian yang selalu sama ditaruh di mana?
+
+1:
+2:
+3:
+4:
+5:
+6:
+7:

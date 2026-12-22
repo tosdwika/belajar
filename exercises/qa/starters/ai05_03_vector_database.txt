@@ -1,0 +1,23 @@
+// # Menyimpan atau mencari?
+//
+// Isi nomor 1 sampai 4 dengan `menyimpan` atau `mencari`.
+//
+// 1. Mengubah 500 aturan toko menjadi embedding.
+// 2. Mengubah pertanyaan pelanggan menjadi embedding.
+// 3. Mengambil 5 potongan yang paling dekat.
+// 4. Menyimpan tanggal berlaku setiap aturan.
+//
+// Jawab nomor 5 dan 6 dengan `ya` atau `tidak`.
+//
+// 5. Dokumen memakai model embedding X. Bolehkah pertanyaannya memakai model embedding Y?
+// 6. Datamu hanya 300 potongan. Apakah wajib membeli vector database khusus?
+//
+// - `keterangan`: apa istilah untuk keterangan tambahan seperti tanggal dan jenis dokumen?
+
+1:
+2:
+3:
+4:
+5:
+6:
+keterangan:

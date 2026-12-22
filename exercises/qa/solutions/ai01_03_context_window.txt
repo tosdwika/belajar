@@ -1,0 +1,4 @@
+terpakai: 8100
+sisa: 1900
+muat: tidak
+pengingat: aplikasi

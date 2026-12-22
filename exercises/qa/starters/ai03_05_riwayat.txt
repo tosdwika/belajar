@@ -1,0 +1,20 @@
+// # Hitung riwayat
+//
+// Setiap pesan pengguna 50 token. Setiap jawaban model 150 token. Semua riwayat dikirim ulang.
+//
+// - `giliran 1`: berapa token yang dikirim di pesan pertama?
+// - `giliran 2`: berapa token yang dikirim di pesan kedua?
+// - `giliran 3`: berapa token yang dikirim di pesan ketiga?
+//
+// Jawab dengan `ya` atau `tidak`.
+//
+// 1. Apakah streaming membuat total waktunya lebih cepat?
+// 2. Apakah streaming membuat pengguna lebih cepat melihat kata pertama?
+// 3. Aplikasimu harus memeriksa JSON dulu sebelum dipakai. Apakah perlu menunggu jawabannya lengkap?
+
+giliran 1:
+giliran 2:
+giliran 3:
+1:
+2:
+3:

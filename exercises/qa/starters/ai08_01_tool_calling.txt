@@ -1,0 +1,21 @@
+// # Urutan tool calling
+//
+// Langkahnya masih acak:
+//
+// - A: Aplikasi menjalankan `cek_pesanan`.
+// - B: Model menulis jawaban untuk pelanggan.
+// - C: Model meminta `cek_pesanan` dengan nomor 1024.
+// - D: Pelanggan bertanya posisi pesanan 1024.
+// - E: Hasil dari `cek_pesanan` dikirim ke model.
+//
+// - `urutan`: tulis dengan koma.
+// - `pelaku`: siapa yang menjalankan fungsinya? Pilih `model` atau `aplikasi`.
+// - `penjelasan`: mana penjelasan alat yang lebih baik? Pilih `a` atau `b`.
+//   - a: "Untuk pesanan."
+//   - b: "Melihat posisi pesanan. Pakai kalau pelanggan menyebut nomor pesanan."
+// - `milik orang`: Budi menanyakan pesanan milik Siti, dan model memanggil alatnya. Apa yang harus dilakukan kode? Pilih `tampilkan` atau `tolak`.
+
+urutan:
+pelaku:
+penjelasan:
+milik orang:

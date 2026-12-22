@@ -1,0 +1,8 @@
+1: kode
+2: juri ai
+3: manusia
+4: kode
+5: ya
+6: ya
+7: tidak
+aturan nilai: rubric

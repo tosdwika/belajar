@@ -1,0 +1,20 @@
+// # Prompt, RAG, atau fine-tuning?
+//
+// Isi nomor 1 sampai 4 dengan `prompt`, `rag`, atau `fine-tuning`.
+//
+// 1. Asisten tidak tahu harga produk yang berubah setiap minggu.
+// 2. Jawabannya terlalu panjang, dan kamu belum pernah menulis batas panjangnya.
+// 3. Sudah diberi banyak contoh, tapi gaya bahasanya tetap meleset. Kamu punya 2.000 contoh balasan yang bagus.
+// 4. Asisten harus menjawab dari 500 halaman aturan perusahaan.
+//
+// Isi nomor 5 dan 6 dengan `lora` atau `distillation`.
+//
+// 5. Model kecil belajar dari jawaban model besar.
+// 6. Model asli dibiarkan, dan hanya tambahan kecil yang dilatih.
+
+1:
+2:
+3:
+4:
+5:
+6:

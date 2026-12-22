@@ -1,0 +1,14 @@
+// # Penjaga JSON
+//
+// Model memberi nilai ulasan dalam bentuk JSON. Aplikasimu harus memeriksanya dulu:
+//
+// - JSON-nya **bisa dibaca**.
+// - `rating` antara **1 sampai 5**.
+//
+// Kalau keduanya terpenuhi, hasilnya `terima`. Kalau tidak, hasilnya `ulangi`.
+//
+// Kolom `json` diisi `valid` atau `rusak`. Kolom `rating` diisi angka.
+//
+// Tulis daftar test untuk penjaga ini. Sinau akan mencobanya ke 5 penjaga yang salah dibuat. **Paling banyak 5 test**-mu harus menangkap semuanya.
+
+json | rating | hasil

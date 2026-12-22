@@ -1,0 +1,55 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "kode",
+        "pilihan": [
+          "200",
+          "400",
+          "401",
+          "429",
+          "500"
+        ]
+      },
+      {
+        "nama": "percobaan",
+        "angka": true
+      }
+    ],
+    "hasil": [
+      "pakai",
+      "perbaiki",
+      "ulangi",
+      "menyerah"
+    ],
+    "aturan": "CASE WHEN kode = '200' THEN 'pakai' WHEN kode IN ('400','401') THEN 'perbaiki' WHEN kode IN ('429','500') AND percobaan < 3 THEN 'ulangi' ELSE 'menyerah' END",
+    "bug": [
+      {
+        "nama": "Kunci API yang salah (401) terus diulang.",
+        "aturan": "CASE WHEN kode = '200' THEN 'pakai' WHEN kode IN ('400') THEN 'perbaiki' WHEN kode IN ('401','429','500') AND percobaan < 3 THEN 'ulangi' ELSE 'menyerah' END",
+        "saran": "Coba kode untuk kunci API yang salah."
+      },
+      {
+        "nama": "Kode 429 langsung menyerah.",
+        "aturan": "CASE WHEN kode = '200' THEN 'pakai' WHEN kode IN ('400','401') THEN 'perbaiki' WHEN kode IN ('500') AND percobaan < 3 THEN 'ulangi' ELSE 'menyerah' END",
+        "saran": "Coba kode \"terlalu sering\" di percobaan pertama."
+      },
+      {
+        "nama": "Kode 500 langsung menyerah.",
+        "aturan": "CASE WHEN kode = '200' THEN 'pakai' WHEN kode IN ('400','401') THEN 'perbaiki' WHEN kode IN ('429') AND percobaan < 3 THEN 'ulangi' ELSE 'menyerah' END",
+        "saran": "Coba kode \"server bermasalah\" di percobaan pertama."
+      },
+      {
+        "nama": "Percobaan ke-3 masih mengulang.",
+        "aturan": "CASE WHEN kode = '200' THEN 'pakai' WHEN kode IN ('400','401') THEN 'perbaiki' WHEN kode IN ('429','500') AND percobaan < 4 THEN 'ulangi' ELSE 'menyerah' END",
+        "saran": "Coba tepat di percobaan ketiga."
+      },
+      {
+        "nama": "Sudah menyerah di percobaan ke-2.",
+        "aturan": "CASE WHEN kode = '200' THEN 'pakai' WHEN kode IN ('400','401') THEN 'perbaiki' WHEN kode IN ('429','500') AND percobaan < 2 THEN 'ulangi' ELSE 'menyerah' END",
+        "saran": "Coba percobaan kedua."
+      }
+    ],
+    "maks_baris": 7
+  }
+}

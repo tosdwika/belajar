@@ -1,0 +1,23 @@
+// # Baca umpan balik
+//
+// Isi nomor 1 sampai 4 dengan `explicit` atau `implicit`.
+//
+// 1. Pengguna menekan jempol ke bawah.
+// 2. Pengguna mengulang pertanyaan yang sama dengan kata lain.
+// 3. Pengguna menulis "jawabanmu salah".
+// 4. Pengguna menyalin jawaban ke catatannya.
+//
+// Isi nomor 5 dan 6 dengan `senang` atau `tidak`, sesuai tanda yang paling mungkin.
+//
+// 5. Setelah satu jawaban, pengguna langsung meminta bicara dengan admin.
+// 6. Pengguna menyalin jawaban, lalu berkata terima kasih.
+//
+// - `setelah dikeluhkan`: jawaban yang dikeluhkan sebaiknya ditambahkan ke mana? Dua kata.
+
+1:
+2:
+3:
+4:
+5:
+6:
+setelah dikeluhkan:

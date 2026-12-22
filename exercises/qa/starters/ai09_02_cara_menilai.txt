@@ -1,0 +1,25 @@
+// # Pilih penilainya
+//
+// Isi nomor 1 sampai 4 dengan `kode`, `manusia`, atau `juri ai`.
+//
+// 1. Memeriksa apakah JSON bisa dibaca.
+// 2. Memeriksa makna 5.000 jawaban dalam satu malam.
+// 3. Memutuskan 10 kasus paling sulit yang masih diperdebatkan.
+// 4. Memeriksa apakah jawabannya memuat "Rp15.000".
+//
+// Jawab nomor 5 sampai 7 dengan `ya` atau `tidak`.
+//
+// 5. Apakah juri AI bisa lebih menyukai jawaban yang panjang?
+// 6. Apakah hasil juri AI perlu dibandingkan dengan penilaian manusia?
+// 7. Apakah nilai 1 sampai 10 lebih konsisten daripada benar atau salah?
+//
+// - `aturan nilai`: apa istilah untuk aturan penilaian yang jelas? Satu kata, bahasa Inggris.
+
+1:
+2:
+3:
+4:
+5:
+6:
+7:
+aturan nilai:

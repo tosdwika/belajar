@@ -1,0 +1,24 @@
+// # Susun langkahnya
+//
+// Kamu ingin AI membuat laporan keluhan pelanggan. Langkahnya masih acak:
+//
+// - A: Kelompokkan keluhan yang mirip.
+// - B: Tulis ringkasan untuk pemilik toko.
+// - C: Ambil semua keluhan dari ulasan.
+// - D: Hitung jumlah keluhan di setiap kelompok.
+//
+// - `urutan`: tulis urutannya dengan koma, misalnya `A, B, C, D`.
+// - `kode`: langkah mana yang sebaiknya dikerjakan kode biasa? Tulis hurufnya.
+//
+// Jawab dengan `ya` atau `tidak`.
+//
+// 1. Apakah memecah tugas memudahkan mencari langkah yang rusak?
+// 2. Apakah reasoning model selalu pilihan terbaik untuk memberi label pesan pendek?
+//
+// - `istilah`: apa nama teknik saat hasil satu prompt menjadi bahan prompt berikutnya? Dua kata.
+
+urutan:
+kode:
+1:
+2:
+istilah:

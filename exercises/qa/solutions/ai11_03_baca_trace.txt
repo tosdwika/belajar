@@ -1,0 +1,5 @@
+langkah rusak: pencarian
+terlama: model
+perbaikan: Hapus dokumen lama dari data pencarian.
+bisa turun: ya
+istilah: drift

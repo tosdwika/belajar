@@ -1,0 +1,5 @@
+cetak 1: 100000
+cetak 2: teh
+cetak 3: user
+cetak 4: 3
+jenis: dictionary

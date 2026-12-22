@@ -1,0 +1,82 @@
+{
+  "isian": [
+    {
+      "kunci": "peran",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "toko sinau"
+        ]
+      ],
+      "saran": "Mulai dengan \"Kamu ...\" dan sebut Toko Sinau."
+    },
+    {
+      "kunci": "tugas",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "ongkir",
+          "ongkos kirim",
+          "biaya kirim"
+        ]
+      ],
+      "saran": "Sebut kegiatannya dan topiknya, yaitu ongkir."
+    },
+    {
+      "kunci": "konteks",
+      "mengandung": [
+        [
+          "200.000",
+          "200000",
+          "200 ribu",
+          "200rb"
+        ],
+        [
+          "15.000",
+          "15000",
+          "15 ribu",
+          "15rb"
+        ],
+        [
+          "gratis"
+        ]
+      ],
+      "saran": "Harus ada kata gratis, batas Rp200.000, dan biaya Rp15.000."
+    },
+    {
+      "kunci": "format",
+      "min_kata": 2,
+      "mengandung": [
+        [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ]
+      ],
+      "saran": "Tulis batas panjang dengan angka, misalnya jumlah kalimat."
+    },
+    {
+      "kunci": "batasan",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "tidak tahu",
+          "tidak bisa",
+          "belum tahu",
+          "hubungi",
+          "arahkan",
+          "di luar",
+          "maaf"
+        ]
+      ],
+      "saran": "Beri jalan keluar: mengaku tidak tahu, atau mengarahkan ke orang."
+    }
+  ]
+}

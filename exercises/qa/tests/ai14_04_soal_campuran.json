@@ -1,0 +1,88 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "Ini soal pengetahuan yang berubah."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "a"
+      ],
+      "saran": "Ingat kepala koki dan asistennya."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "c"
+      ],
+      "saran": "Mengulang tidak akan membuat kuncinya benar."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "a"
+      ],
+      "saran": "Recall rendah berarti banyak yang tidak terambil."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "Model bisa salah atau ditipu."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "Perintahnya ada di dalam isi yang dibaca model."
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "Ingat taksi dan kereta."
+    },
+    {
+      "kunci": "8",
+      "jawaban": [
+        "c"
+      ],
+      "saran": "Petanya sudah berganti."
+    },
+    {
+      "kunci": "9",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "150 dikali 2.000."
+    },
+    {
+      "kunci": "10",
+      "jawaban": [
+        "c"
+      ],
+      "saran": "Yang lain bisa saja memburuk."
+    },
+    {
+      "kunci": "11",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "Hitungan harus selalu pasti."
+    },
+    {
+      "kunci": "12",
+      "jawaban": [
+        "a"
+      ],
+      "saran": "Ada di modul 1."
+    }
+  ]
+}

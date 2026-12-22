@@ -1,0 +1,34 @@
+// # Lengkapi permintaannya
+//
+// Isi bagian yang kosong. Tulis tanpa tanda kutip.
+//
+// ```python
+// jawaban = requests.__A__(
+//     "http://localhost:11434/api/chat",
+//     json={
+//         "model": "nama-model",
+//         "__B__": [
+//             {"role": "__C__", "content": "Kamu asisten Toko Sinau."},
+//             {"role": "__D__", "content": "Apakah ada kopi?"},
+//         ],
+//         "stream": False,
+//     },
+//     __E__=60,
+// )
+// ```
+//
+// Isi `A`, `B`, `C`, `D`, dan `E`. Lalu jawab nomor 1 dan 2 dengan `aman` atau `bahaya`.
+//
+// 1. Kunci API ditulis langsung di kode halaman web.
+// 2. Kunci API disimpan di environment variable di server.
+//
+// - `bocor`: kunci API-mu tidak sengaja terunggah ke GitHub. Apa yang harus dilakukan pada kunci itu? Paling sedikit 3 kata.
+
+A:
+B:
+C:
+D:
+E:
+1:
+2:
+bocor:

@@ -1,0 +1,15 @@
+// # Kapan agent berhenti?
+//
+// Agent Toko Sinau harus `berhenti` kalau salah satu terjadi:
+//
+// - Tugasnya sudah selesai.
+// - Sudah menjalankan **10 langkah atau lebih**.
+// - Biayanya sudah **lebih dari Rp5.000**.
+//
+// Selain itu, `lanjut`.
+//
+// Kolom `langkah` dan `biaya` diisi angka tanpa titik. Kolom `selesai` diisi `ya` atau `tidak`.
+//
+// Ada 5 agent yang remnya salah. Tangkap semuanya dengan **paling banyak 6 test**.
+
+langkah | biaya | selesai | hasil

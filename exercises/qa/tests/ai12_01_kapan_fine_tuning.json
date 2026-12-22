@@ -1,0 +1,48 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "rag"
+      ],
+      "saran": "Ini soal pengetahuan yang sering berubah."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "prompt"
+      ],
+      "saran": "Coba yang paling mudah dulu."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "fine-tuning",
+        "fine tuning",
+        "finetuning"
+      ],
+      "saran": "Ini soal kebiasaan, dan contohnya sudah siap."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "rag"
+      ],
+      "saran": "Ini soal pengetahuan dari dokumen."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "distillation"
+      ],
+      "saran": "Lihat bagian terakhir pelajaran."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "lora"
+      ],
+      "saran": "Seperti menempelkan catatan di buku."
+    }
+  ]
+}

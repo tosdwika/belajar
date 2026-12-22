@@ -1,0 +1,45 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "tugas",
+        "pilihan": [
+          "mudah",
+          "rumit"
+        ]
+      },
+      {
+        "nama": "panjang",
+        "angka": true
+      }
+    ],
+    "hasil": [
+      "kecil",
+      "besar"
+    ],
+    "aturan": "CASE WHEN tugas = 'rumit' OR panjang > 8000 THEN 'besar' ELSE 'kecil' END",
+    "bug": [
+      {
+        "nama": "Semua dikirim ke model besar, jadi boros.",
+        "aturan": "'besar'",
+        "saran": "Coba tugas mudah yang pendek."
+      },
+      {
+        "nama": "Panjang tepat 8.000 sudah dikirim ke model besar.",
+        "aturan": "CASE WHEN tugas = 'rumit' OR panjang >= 8000 THEN 'besar' ELSE 'kecil' END",
+        "saran": "Coba tugas mudah tepat di batas panjang."
+      },
+      {
+        "nama": "Panjang dokumen tidak diperiksa.",
+        "aturan": "CASE WHEN tugas = 'rumit' THEN 'besar' ELSE 'kecil' END",
+        "saran": "Coba tugas mudah dengan dokumen yang sangat panjang."
+      },
+      {
+        "nama": "Model besar hanya dipakai kalau tugasnya rumit dan dokumennya panjang.",
+        "aturan": "CASE WHEN tugas = 'rumit' AND panjang > 8000 THEN 'besar' ELSE 'kecil' END",
+        "saran": "Coba tugas rumit yang pendek."
+      }
+    ],
+    "maks_baris": 5
+  }
+}

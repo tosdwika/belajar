@@ -1,0 +1,25 @@
+// # Susun soal evaluasi
+//
+// Isi nomor 1 sampai 4 dengan `baik` atau `buruk`.
+//
+// 1. Semua soal evaluasi dibuat mudah, supaya nilainya bagus.
+// 2. Pertanyaan nyata dari pelanggan dipakai setelah nama dan nomornya dibuang.
+// 3. Pertanyaan yang seharusnya ditolak ikut dimasukkan.
+// 4. Kesalahan baru yang ditemukan tidak perlu ditambahkan ke soal.
+//
+// Asisten menjawab benar 34 dari 40 soal.
+//
+// - `nilai`: berapa persen?
+//
+// Sekarang tulis satu soal untuk aturan "Retur paling lambat 7 hari setelah barang diterima".
+//
+// - `pertanyaan`: pertanyaan pelanggan, paling sedikit 4 kata.
+// - `jawaban wajib`: kata atau angka apa yang harus ada di jawaban yang benar?
+
+1:
+2:
+3:
+4:
+nilai:
+pertanyaan:
+jawaban wajib:

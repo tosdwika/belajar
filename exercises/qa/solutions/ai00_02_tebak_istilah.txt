@@ -1,0 +1,6 @@
+1: ai
+2: machine learning
+3: llm
+4: parameter
+5: training
+6: inference

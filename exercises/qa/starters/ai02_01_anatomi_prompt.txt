@@ -1,0 +1,19 @@
+// # Tulis prompt lengkap
+//
+// Tulis prompt untuk asisten Toko Sinau yang menjawab pertanyaan tentang **ongkir**.
+//
+// Aturan ongkirnya: gratis kalau belanja di atas Rp200.000. Selain itu Rp15.000.
+//
+// - `peran`: siapa modelnya? Sebut Toko Sinau.
+// - `tugas`: apa yang harus dilakukan? Paling sedikit 4 kata, dan sebut ongkir.
+// - `konteks`: tulis aturan ongkirnya, lengkap dengan kedua angkanya.
+// - `format`: berapa panjang jawabannya? Pakai angka.
+// - `batasan`: apa yang harus dikatakan kalau pertanyaannya di luar aturan ini?
+//
+// Sinau hanya memeriksa apakah bagian pentingnya ada. Bagus atau tidaknya prompt baru terlihat setelah dicoba ke model sungguhan.
+
+peran:
+tugas:
+konteks:
+format:
+batasan:

@@ -1,0 +1,7 @@
+1: simpan
+2: buang
+3: buang
+4: simpan
+5: bertentangan
+6: terlalu penuh
+7: awal

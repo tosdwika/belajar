@@ -1,0 +1,25 @@
+// # Pilih cara mencari
+//
+// Isi nomor 1 sampai 3 dengan `kata`, `makna`, atau `hybrid`.
+//
+// 1. Pelanggan mencari kode produk `KG-250`.
+// 2. Pelanggan menulis "minuman biar tidak ngantuk".
+// 3. Pelanggan kadang mencari kode, kadang bercerita bebas. Kamu ingin keduanya berhasil.
+//
+// Isi nomor 4 sampai 6 dengan `reranking`, `menulis ulang`, atau `menyaring`.
+//
+// 4. Mengubah "Kalau yang itu berapa?" menjadi pertanyaan lengkap.
+// 5. Mengambil 50 potongan, menilainya ulang dengan teliti, lalu memakai 5 terbaik.
+// 6. Membuang aturan yang sudah tidak berlaku berdasarkan tanggalnya.
+//
+// Jawab nomor 7 dengan `sebelum` atau `sesudah`.
+//
+// 7. Dokumen rahasia karyawan harus dibuang sebelum atau sesudah sampai ke model?
+
+1:
+2:
+3:
+4:
+5:
+6:
+7:

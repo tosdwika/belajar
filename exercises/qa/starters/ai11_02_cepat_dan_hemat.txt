@@ -1,0 +1,24 @@
+// # Cari yang lambat
+//
+// | Langkah | Waktu |
+// |---------|-------|
+// | Pencarian dokumen | 1 detik |
+// | Cek stok | 2 detik |
+// | Model menjawab | 6 detik |
+//
+// - `total`: kalau dikerjakan berurutan, berapa detik totalnya?
+// - `bersamaan`: pencarian dan cek stok dikerjakan bersamaan, lalu model menjawab. Berapa detik?
+// - `perbaiki dulu`: langkah mana yang paling layak diperbaiki lebih dulu? Tulis satu kata: `pencarian`, `stok`, atau `model`.
+//
+// Jawab nomor 1 sampai 3 dengan `ya` atau `tidak`.
+//
+// 1. Bolehkah jawaban "Pesananmu sampai besok" disimpan di cache untuk semua orang?
+// 2. p95 adalah 8 detik. Apakah 95% permintaan selesai dalam 8 detik atau kurang?
+// 3. Bisakah semantic cache salah menganggap dua pertanyaan berbeda sebagai sama?
+
+total:
+bersamaan:
+perbaiki dulu:
+1:
+2:
+3:

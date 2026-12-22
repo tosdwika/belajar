@@ -1,0 +1,54 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "langkah",
+        "angka": true
+      },
+      {
+        "nama": "biaya",
+        "angka": true
+      },
+      {
+        "nama": "selesai",
+        "pilihan": [
+          "ya",
+          "tidak"
+        ]
+      }
+    ],
+    "hasil": [
+      "lanjut",
+      "berhenti"
+    ],
+    "aturan": "CASE WHEN selesai = 'ya' OR langkah >= 10 OR biaya > 5000 THEN 'berhenti' ELSE 'lanjut' END",
+    "bug": [
+      {
+        "nama": "Agent tidak punya batas langkah.",
+        "aturan": "CASE WHEN selesai = 'ya' OR biaya > 5000 THEN 'berhenti' ELSE 'lanjut' END",
+        "saran": "Coba langkah yang banyak, dengan biaya kecil dan tugas belum selesai."
+      },
+      {
+        "nama": "Langkah ke-10 masih lanjut.",
+        "aturan": "CASE WHEN selesai = 'ya' OR langkah > 10 OR biaya > 5000 THEN 'berhenti' ELSE 'lanjut' END",
+        "saran": "Coba tepat 10 langkah."
+      },
+      {
+        "nama": "Biaya tidak dibatasi.",
+        "aturan": "CASE WHEN selesai = 'ya' OR langkah >= 10 THEN 'berhenti' ELSE 'lanjut' END",
+        "saran": "Coba biaya besar dengan langkah yang masih sedikit."
+      },
+      {
+        "nama": "Biaya tepat Rp5.000 sudah berhenti.",
+        "aturan": "CASE WHEN selesai = 'ya' OR langkah >= 10 OR biaya >= 5000 THEN 'berhenti' ELSE 'lanjut' END",
+        "saran": "Coba biaya tepat di batas."
+      },
+      {
+        "nama": "Agent tetap bekerja walaupun tugasnya selesai.",
+        "aturan": "CASE WHEN langkah >= 10 OR biaya > 5000 THEN 'berhenti' ELSE 'lanjut' END",
+        "saran": "Coba tugas yang selesai di langkah kedua."
+      }
+    ],
+    "maks_baris": 6
+  }
+}

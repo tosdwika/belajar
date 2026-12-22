@@ -1,0 +1,48 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "zero-shot",
+        "zero shot"
+      ],
+      "saran": "Apakah ada contoh jawabannya?"
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "few-shot",
+        "few shot"
+      ],
+      "saran": "Ada dua contoh sebelum pertanyaannya."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "buruk"
+      ],
+      "saran": "Model bisa ikut-ikutan menjawab PENGIRIMAN terus."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "baik"
+      ],
+      "saran": "Cocokkan dengan daftar contoh yang baik."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "buruk"
+      ],
+      "saran": "Model akan meniru yang salah juga."
+    },
+    {
+      "kunci": "label",
+      "jawaban": [
+        "negatif"
+      ],
+      "saran": "Apakah pelanggan ini senang?"
+    }
+  ]
+}

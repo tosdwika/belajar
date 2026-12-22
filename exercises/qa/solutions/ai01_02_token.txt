@@ -1,0 +1,5 @@
+kalimat 1: 4
+kalimat 2: 9
+satu obrolan: 200
+seribu obrolan: 200000
+sama: tidak

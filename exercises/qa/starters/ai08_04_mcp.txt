@@ -1,0 +1,25 @@
+// # Kenali bagian MCP
+//
+// Isi nomor 1 sampai 3 dengan `host`, `client`, atau `server`.
+//
+// 1. Aplikasi AI yang dipakai orang.
+// 2. Program yang menyediakan daftar produk dan alat membuat pesanan.
+// 3. Bagian di dalam aplikasi yang menyambung ke satu server.
+//
+// Isi nomor 4 sampai 6 dengan `tools`, `resources`, atau `prompts`.
+//
+// 4. Membuat pesanan baru.
+// 5. Isi daftar produk yang bisa dibaca.
+// 6. Contoh perintah siap pakai.
+//
+// Jawab nomor 7 dengan `ya` atau `tidak`.
+//
+// 7. Amankah memasang server MCP dari orang yang tidak dikenal tanpa memeriksanya?
+
+1:
+2:
+3:
+4:
+5:
+6:
+7:

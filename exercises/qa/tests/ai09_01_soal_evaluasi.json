@@ -1,0 +1,65 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "buruk"
+      ],
+      "saran": "Ujian yang terlalu mudah tidak memberi tahu apa-apa."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "baik"
+      ],
+      "saran": "Nyata, dan data pribadinya sudah dibuang."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "baik"
+      ],
+      "saran": "Asisten juga harus bisa menolak."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "buruk"
+      ],
+      "saran": "Bagaimana mencegah kesalahan yang sama terulang?"
+    },
+    {
+      "kunci": "nilai",
+      "jawaban": [
+        "85%",
+        "85",
+        "85 %",
+        "85 persen"
+      ],
+      "saran": "34 dibagi 40, dikali 100."
+    },
+    {
+      "kunci": "pertanyaan",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "retur",
+          "kembali",
+          "tukar",
+          "balik"
+        ]
+      ],
+      "saran": "Tulis seperti pelanggan yang ingin mengembalikan barang."
+    },
+    {
+      "kunci": "jawaban wajib",
+      "mengandung": [
+        [
+          "7",
+          "tujuh"
+        ]
+      ],
+      "saran": "Angka mana yang paling penting di aturan itu?"
+    }
+  ]
+}

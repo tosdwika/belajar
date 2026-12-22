@@ -1,0 +1,25 @@
+// # Dekat atau jauh?
+//
+// | Teks | Embedding |
+// |------|-----------|
+// | A: teh melati | [0.8, 0.1] |
+// | B: sandal gunung | [0.1, 0.9] |
+// | C: teh hijau | [0.7, 0.2] |
+//
+// - `paling mirip A`: teks mana yang embedding-nya paling dekat dengan A? Tulis hurufnya.
+// - `istilah`: apa nama lain untuk deretan angka seperti ini?
+//
+// Isi nomor 1 dan 2 dengan `kata` atau `makna`.
+//
+// 1. Mencari "alas kaki naik gunung" dan menemukan "sandal gunung".
+// 2. Mencari kode `TM-100` persis seperti tulisannya.
+//
+// Jawab nomor 3 dengan `ya` atau `tidak`.
+//
+// 3. Kamu mengganti model embedding. Bolehkah embedding lama tetap dipakai bersama yang baru?
+
+paling mirip A:
+istilah:
+1:
+2:
+3:

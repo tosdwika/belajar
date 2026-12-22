@@ -1,0 +1,5 @@
+langkah | biaya | selesai | hasil
+10 | 1000 | tidak | berhenti
+3 | 5001 | tidak | berhenti
+3 | 5000 | tidak | lanjut
+2 | 1000 | ya | berhenti

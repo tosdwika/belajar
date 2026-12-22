@@ -1,0 +1,23 @@
+// # Baca kode asisten
+//
+// Lihat lagi kode `asisten.py` di pelajaran.
+//
+// - `aturan`: variabel mana yang berisi aturan untuk asisten?
+// - `ingatan`: variabel mana yang membuat asisten ingat obrolan sebelumnya?
+// - `berhenti menunggu`: setelah berapa detik program menyerah menunggu jawaban?
+//
+// Jawab nomor 1 sampai 3 dengan `ya` atau `tidak`.
+//
+// 1. Apakah riwayat obrolan masih ada setelah programnya ditutup?
+// 2. Apakah token yang dikirim makin banyak kalau obrolannya makin panjang?
+// 3. Apakah kode ini butuh kunci API?
+//
+// - `cabang`: pelanggan bertanya "Ada cabang di Bali?" Apa yang seharusnya dijawab asisten, menurut aturannya? Dua kata.
+
+aturan:
+ingatan:
+berhenti menunggu:
+1:
+2:
+3:
+cabang:

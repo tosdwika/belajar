@@ -1,0 +1,13 @@
+// # Router model
+//
+// Aturan router asisten Toko Sinau:
+//
+// - Tugas `rumit` memakai model `besar`.
+// - Dokumen yang panjangnya **lebih dari 8.000 token** juga memakai model `besar`.
+// - Selain itu, model `kecil`.
+//
+// Kolom `tugas` diisi `mudah` atau `rumit`. Kolom `panjang` diisi angka tanpa titik.
+//
+// Ada 4 router yang salah dibuat. Tangkap semuanya dengan **paling banyak 5 test**.
+
+tugas | panjang | hasil

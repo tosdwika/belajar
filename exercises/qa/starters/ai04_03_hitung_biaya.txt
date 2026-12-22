@@ -1,0 +1,20 @@
+// # Hitung biaya asisten
+//
+// Harga contoh untuk latihan:
+//
+// - Token masuk: Rp50.000 per 1 juta token
+// - Token keluar: Rp250.000 per 1 juta token
+//
+// Satu obrolan memakai **2.000 token masuk** dan **400 token keluar**.
+//
+// - `biaya masuk`: berapa rupiah untuk token masuk?
+// - `biaya keluar`: berapa rupiah untuk token keluar?
+// - `per obrolan`: berapa rupiah totalnya?
+// - `per hari`: ada 3.000 obrolan sehari. Berapa rupiah?
+// - `setelah cache`: 40% obrolan dijawab dari cache, dan biayanya kita anggap nol. Berapa rupiah per hari sekarang?
+
+biaya masuk:
+biaya keluar:
+per obrolan:
+per hari:
+setelah cache:

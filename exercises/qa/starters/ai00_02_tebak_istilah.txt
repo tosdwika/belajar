@@ -1,0 +1,17 @@
+// # Tebak istilahnya
+//
+// Isi dengan `ai`, `machine learning`, `llm`, `parameter`, `training`, atau `inference`. Setiap istilah dipakai satu kali.
+//
+// 1. Payung paling besar.
+// 2. Komputer belajar pola dari contoh.
+// 3. Model besar yang belajar dari sangat banyak teks.
+// 4. Angka-angka di dalam model.
+// 5. Saat model sedang belajar.
+// 6. Saat model dipakai untuk menjawab.
+
+1:
+2:
+3:
+4:
+5:
+6:

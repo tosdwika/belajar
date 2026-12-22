@@ -1,0 +1,35 @@
+{
+  "isian": [
+    {
+      "kunci": "persen v2",
+      "jawaban": [
+        "84%",
+        "84",
+        "84 %",
+        "84 persen"
+      ],
+      "saran": "21 dibagi 25, dikali 100."
+    },
+    {
+      "kunci": "pilihan",
+      "jawaban": [
+        "v2"
+      ],
+      "saran": "Dua versi sama benarnya. Mana yang lebih hemat?"
+    },
+    {
+      "kunci": "sulit dipelajari",
+      "jawaban": [
+        "v4"
+      ],
+      "saran": "Cari yang mengubah banyak hal sekaligus."
+    },
+    {
+      "kunci": "adil",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Soal ujiannya harus sama."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+urutan: C, A, D, B
+kode: D
+1: ya
+2: tidak
+istilah: prompt chaining

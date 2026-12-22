@@ -1,0 +1,55 @@
+{
+  "isian": [
+    {
+      "kunci": "giliran 1",
+      "jawaban": [
+        "50",
+        "rp50",
+        "rp 50",
+        "50 token"
+      ],
+      "saran": "Belum ada riwayat."
+    },
+    {
+      "kunci": "giliran 2",
+      "jawaban": [
+        "250",
+        "rp250",
+        "rp 250",
+        "250 token"
+      ],
+      "saran": "Pesan pertama + jawaban pertama + pesan kedua."
+    },
+    {
+      "kunci": "giliran 3",
+      "jawaban": [
+        "450",
+        "rp450",
+        "rp 450",
+        "450 token"
+      ],
+      "saran": "Tambahkan satu jawaban dan satu pesan lagi."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Ember yang sama tetap butuh waktu yang sama untuk penuh."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Itulah yang diukur oleh TTFT."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "JSON yang baru setengah belum bisa dibaca."
+    }
+  ]
+}

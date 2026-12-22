@@ -1,0 +1,53 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "bersamaan",
+        "parallel",
+        "paralel"
+      ],
+      "saran": "Kata kuncinya: waktu yang sama."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "pemeriksa",
+        "penulis dan pemeriksa"
+      ],
+      "saran": "Ada yang mengkritik."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "berurutan"
+      ],
+      "saran": "Yang satu menunggu hasil yang lain."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "pengatur",
+        "pengatur dan pekerja"
+      ],
+      "saran": "Kata kuncinya: membagi tugas."
+    },
+    {
+      "kunci": "dua langkah",
+      "jawaban": [
+        "81%",
+        "81",
+        "81 %",
+        "81 persen"
+      ],
+      "saran": "0,9 dikali 0,9."
+    },
+    {
+      "kunci": "langsung banyak",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Mulai dari berapa agent?"
+    }
+  ]
+}

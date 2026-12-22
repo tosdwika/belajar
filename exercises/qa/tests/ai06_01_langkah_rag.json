@@ -1,0 +1,49 @@
+{
+  "isian": [
+    {
+      "kunci": "urutan",
+      "jawaban": [
+        "C, B, D, A",
+        "C,B,D,A",
+        "C B D A"
+      ],
+      "saran": "Mulai dari pelanggan, dan berakhir di jawaban."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "retrieval"
+      ],
+      "saran": "Artinya mengambil atau mencari."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "augmented",
+        "augmentation"
+      ],
+      "saran": "Artinya ditambah."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "generation"
+      ],
+      "saran": "Artinya membuat."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Apa yang cukup diganti?"
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Satu halaman bisa langsung dimasukkan ke prompt."
+    }
+  ]
+}

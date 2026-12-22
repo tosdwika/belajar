@@ -1,0 +1,6 @@
+json | rating | hasil
+valid | 1 | terima
+valid | 5 | terima
+valid | 0 | ulangi
+valid | 6 | ulangi
+rusak | 3 | ulangi

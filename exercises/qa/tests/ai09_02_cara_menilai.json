@@ -1,0 +1,61 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "kode"
+      ],
+      "saran": "Bisa atau tidak bisa, jawabannya pasti."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "juri ai",
+        "llm as a judge"
+      ],
+      "saran": "Jumlahnya banyak, dan harus paham makna."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "manusia"
+      ],
+      "saran": "Sedikit, tapi sulit."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "kode"
+      ],
+      "saran": "Cukup mencari tulisan tertentu."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Lihat daftar kebiasaan buruknya."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Jurinya juga perlu diuji."
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Apa bedanya nilai 6 dan 7?"
+    },
+    {
+      "kunci": "aturan nilai",
+      "jawaban": [
+        "rubric"
+      ],
+      "saran": "Lihat nomor 1 di bagian \"Membuat juri AI lebih adil\"."
+    }
+  ]
+}

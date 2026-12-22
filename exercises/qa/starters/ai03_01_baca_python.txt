@@ -1,0 +1,30 @@
+// # Baca kode Python
+//
+// ```python
+// produk = ["Kopi", "Teh", "Gula"]
+// pesan = {"role": "user", "content": "Halo"}
+//
+// def total(harga, jumlah):
+//     return harga * jumlah
+//
+// print(total(50000, 2))
+// print(produk[1])
+// print(pesan["role"])
+//
+// n = 0
+// for p in produk:
+//     n = n + 1
+// print(n)
+// ```
+//
+// - `cetak 1`: apa hasil `print` yang pertama?
+// - `cetak 2`: apa hasil `print` yang kedua?
+// - `cetak 3`: apa hasil `print` yang ketiga?
+// - `cetak 4`: apa hasil `print` yang terakhir?
+// - `jenis`: apa nama jenis data `pesan`? Pilih `list` atau `dictionary`.
+
+cetak 1:
+cetak 2:
+cetak 3:
+cetak 4:
+jenis:

@@ -1,0 +1,42 @@
+{
+  "isian": [
+    {
+      "kunci": "urutan",
+      "jawaban": [
+        "B, E, D, A, C",
+        "B,E,D,A,C",
+        "B E D A C"
+      ],
+      "saran": "Pesan diperiksa dulu. Dokumen harus ada sebelum model menjawab."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "gateway",
+        "model gateway"
+      ],
+      "saran": "Artinya gerbang."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "cache"
+      ],
+      "saran": "Dilihat sebelum memanggil model."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "llmops"
+      ],
+      "saran": "Singkatan dari LLM dan operations."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Tambahkan saat ada masalah nyata."
+    }
+  ]
+}

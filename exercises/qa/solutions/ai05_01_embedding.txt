@@ -1,0 +1,5 @@
+paling mirip A: c
+istilah: vector
+1: makna
+2: kata
+3: tidak

@@ -1,0 +1,24 @@
+// # Hitung memori
+//
+// Sebuah model punya **8 miliar parameter**. Tulis jawaban dalam GB, untuk modelnya saja.
+//
+// - `16-bit`: berapa GB?
+// - `8-bit`: berapa GB?
+// - `4-bit`: berapa GB?
+//
+// Laptopmu punya memori kosong 6 GB, dan saat dipakai model butuh tambahan sekitar 1 GB.
+//
+// - `pilihan`: ukuran mana yang muat? Pilih `16-bit`, `8-bit`, atau `4-bit`.
+//
+// - `istilah`: apa istilah untuk memakai angka yang lebih kasar supaya model lebih kecil?
+//
+// Jawab dengan `ya` atau `tidak`.
+//
+// - `ukur lagi`: setelah diperkecil, perlukah mutunya diuji lagi?
+
+16-bit:
+8-bit:
+4-bit:
+pilihan:
+istilah:
+ukur lagi:

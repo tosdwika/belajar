@@ -1,0 +1,57 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "menyimpan",
+        "indexing"
+      ],
+      "saran": "Ini dilakukan sebelum ada pertanyaan."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "mencari",
+        "query"
+      ],
+      "saran": "Ini terjadi saat pelanggan bertanya."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "mencari",
+        "query"
+      ],
+      "saran": "Kata kuncinya: mengambil yang terdekat."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "menyimpan",
+        "indexing"
+      ],
+      "saran": "Keterangan disimpan bersama dokumennya."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Keduanya harus memakai peta yang sama."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Baca bagian \"Harus pakai yang khusus?\"."
+    },
+    {
+      "kunci": "keterangan",
+      "jawaban": [
+        "metadata"
+      ],
+      "saran": "Istilah ini dipakai untuk menyaring hasil."
+    }
+  ]
+}

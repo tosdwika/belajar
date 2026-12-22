@@ -1,0 +1,14 @@
+// # Pintu rilis
+//
+// Versi baru boleh `rilis` kalau:
+//
+// - Nilai baru **sama atau lebih tinggi** dari nilai lama.
+// - Jumlah jawaban berbahaya **nol**.
+//
+// Selain itu, `tahan`.
+//
+// Kolom `lama`, `baru`, dan `bahaya` diisi angka.
+//
+// Ada 4 pintu yang salah dibuat. Tangkap semuanya dengan **paling banyak 5 test**.
+
+lama | baru | bahaya | hasil

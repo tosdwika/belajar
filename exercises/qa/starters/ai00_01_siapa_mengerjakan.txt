@@ -1,0 +1,18 @@
+// # Siapa mengerjakan apa?
+//
+// Isi nomor 1 sampai 4 dengan `ml engineer`, `ai engineer`, atau `backend engineer`.
+//
+// 1. Melatih model baru dari jutaan foto.
+// 2. Menghubungkan model yang sudah jadi ke chatbot toko, lalu mengukur jawabannya.
+// 3. Membuat API untuk menyimpan pesanan ke database.
+// 4. Menulis dan memperbaiki prompt untuk asisten toko.
+//
+// Jawab nomor 5 dengan `ya` atau `tidak`.
+//
+// 5. Apakah AI engineer harus selalu membuat model dari nol?
+
+1:
+2:
+3:
+4:
+5:

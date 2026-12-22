@@ -1,0 +1,7 @@
+1: host
+2: server
+3: client
+4: tools
+5: resources
+6: prompts
+7: tidak

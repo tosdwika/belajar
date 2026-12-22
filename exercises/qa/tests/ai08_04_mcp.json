@@ -1,0 +1,56 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "host"
+      ],
+      "saran": "Artinya tuan rumah."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "server"
+      ],
+      "saran": "Kata kuncinya: menyediakan."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "client"
+      ],
+      "saran": "Kata kuncinya: menyambung."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "tools",
+        "tool"
+      ],
+      "saran": "Ini sebuah tindakan."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "resources",
+        "resource"
+      ],
+      "saran": "Ini data untuk dibaca."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "prompts",
+        "prompt"
+      ],
+      "saran": "Ini kumpulan perintah."
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Memasangnya sama seperti memasang program."
+    }
+  ]
+}
