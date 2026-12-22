@@ -1,0 +1,53 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "smoke",
+        "smoke test"
+      ],
+      "saran": "Yang dicek hal paling dasar, seperti menyalakan mesin."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "retest",
+        "confirmation",
+        "confirmation test"
+      ],
+      "saran": "Kamu mengulang langkah yang dulu gagal."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "regression",
+        "regression test"
+      ],
+      "saran": "Kamu mengecek hal yang dulu sudah berhasil."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "sanity",
+        "sanity test"
+      ],
+      "saran": "Yang dicek hanya bagian kecil yang baru diubah."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "nonfungsional",
+        "non-fungsional",
+        "non fungsional"
+      ],
+      "saran": "Ini tentang seberapa baik, bukan tentang bisa atau tidak."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "fungsional"
+      ],
+      "saran": "Ini tentang apakah fiturnya bekerja."
+    }
+  ]
+}

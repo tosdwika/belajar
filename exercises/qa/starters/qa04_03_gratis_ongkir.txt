@@ -1,0 +1,14 @@
+// # Gratis ongkir
+//
+// Aturan Toko Sinau. Ongkir gratis kalau:
+//
+// - pelanggan adalah **member dan** total belanjanya **100000 atau lebih**, **atau**
+// - pelanggan punya **kupon** ongkir (tidak perlu member, berapa pun totalnya).
+//
+// Selain itu, ongkir bayar.
+//
+// Kolom `member` dan `kupon` diisi `ya` atau `tidak`. Kolom `total` diisi angka tanpa titik. Kolom `hasil` diisi `gratis` atau `bayar`.
+//
+// Tangkap 5 versi berbug dengan **paling banyak 6 test**.
+
+member | total | kupon | hasil

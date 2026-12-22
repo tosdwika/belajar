@@ -1,0 +1,14 @@
+// # Laporkan bug kupon
+//
+// Dari latihan sebelumnya, kamu menemukan ini di situs test versi 1.5, memakai Firefox:
+//
+// > Keranjang berisi barang seharga Rp200.000. Kamu memasukkan kupon HEMAT10 yang sudah **kedaluwarsa** kemarin, lalu mengklik Pakai Kupon. Totalnya turun menjadi Rp180.000. Seharusnya tetap Rp200.000, dan muncul pesan "Kupon sudah kedaluwarsa".
+//
+// Tulis laporan lengkapnya. Untuk `langkah`, minimal 3 baris. Untuk `severity`, isi `tinggi` atau `rendah`: ingat, toko kehilangan uang setiap kali ini terjadi.
+
+judul:
+lingkungan:
+langkah:
+expected:
+actual:
+severity:

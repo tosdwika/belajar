@@ -1,0 +1,36 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "pengguna"
+      }
+    ],
+    "hasil": [
+      "diterima",
+      "ditolak"
+    ],
+    "aturan": "CASE WHEN length(pengguna) BETWEEN 5 AND 12 AND instr(pengguna, ' ') = 0 THEN 'diterima' ELSE 'ditolak' END",
+    "bug": [
+      {
+        "nama": "Nama yang benar malah ditolak.",
+        "aturan": "'ditolak'",
+        "saran": "Semua test-mu berharap ditolak. Tambahkan nama yang benar."
+      },
+      {
+        "nama": "Nama yang mengandung spasi diterima.",
+        "aturan": "CASE WHEN length(pengguna) BETWEEN 5 AND 12 THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Coba nama dengan spasi di tengah, tapi panjangnya tetap 5 sampai 12 karakter."
+      },
+      {
+        "nama": "Nama kosong diterima.",
+        "aturan": "CASE WHEN pengguna = '' OR (length(pengguna) BETWEEN 5 AND 12 AND instr(pengguna, ' ') = 0) THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Bagaimana kalau kotaknya tidak diisi?"
+      },
+      {
+        "nama": "Nama yang terlalu panjang diterima.",
+        "aturan": "CASE WHEN length(pengguna) >= 5 AND instr(pengguna, ' ') = 0 THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Coba nama tanpa spasi yang lebih dari 12 karakter."
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+// # Tulis charter
+//
+// Toko Sinau baru saja membuat fitur **unggah foto profil**. Aturannya: hanya file JPG atau PNG, paling besar 2 MB.
+//
+// Kamu punya 45 menit untuk menjelajahinya. Tulis charter-nya.
+//
+// - `jelajahi`: fitur apa?
+// - `dengan`: sebutkan minimal satu jenis file yang mencurigakan, misalnya ukuran atau jenisnya.
+// - `untuk menemukan`: masalah apa yang kamu cari? Minimal 3 kata.
+// - `waktu`: berapa menit?
+
+jelajahi:
+dengan:
+untuk menemukan:
+waktu:

@@ -1,0 +1,15 @@
+// # Harga tiket menurut umur
+//
+// Aturan tiket kebun binatang:
+//
+// | Umur | Hasil |
+// |------|-------|
+// | 0 sampai 4 | `gratis` |
+// | 5 sampai 12 | `anak` |
+// | 13 sampai 59 | `dewasa` |
+// | 60 sampai 120 | `lansia` |
+// | kurang dari 0, atau lebih dari 120 | `ditolak` |
+//
+// Tulis **paling banyak 6 test** yang menangkap 5 versi berbug. Pilih satu wakil dari tiap kelompok.
+
+umur | hasil

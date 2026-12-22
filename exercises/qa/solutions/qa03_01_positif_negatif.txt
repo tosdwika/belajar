@@ -1,0 +1,6 @@
+1: positif
+2: negatif
+3: negatif
+4: pass
+5: fail
+6: blocked

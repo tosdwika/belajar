@@ -1,0 +1,6 @@
+1: putar layar
+2: pembaruan
+3: izin
+4: gangguan
+5: jaringan
+6: hp asli

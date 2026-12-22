@@ -1,0 +1,38 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "jumlah",
+        "angka": true
+      }
+    ],
+    "hasil": [
+      "diterima",
+      "ditolak"
+    ],
+    "aturan": "CASE WHEN jumlah BETWEEN 10000 AND 5000000 THEN 'diterima' ELSE 'ditolak' END",
+    "bug": [
+      {
+        "nama": "Transfer tepat di batas bawah ditolak.",
+        "aturan": "CASE WHEN jumlah > 10000 AND jumlah <= 5000000 THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Coba angka tepat di batas bawah."
+      },
+      {
+        "nama": "Transfer sedikit di bawah batas diterima.",
+        "aturan": "CASE WHEN jumlah >= 9999 AND jumlah <= 5000000 THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Coba angka yang kurang satu dari batas bawah."
+      },
+      {
+        "nama": "Transfer tepat di batas atas ditolak.",
+        "aturan": "CASE WHEN jumlah >= 10000 AND jumlah < 5000000 THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Coba angka tepat di batas atas."
+      },
+      {
+        "nama": "Transfer sedikit di atas batas diterima.",
+        "aturan": "CASE WHEN jumlah >= 10000 AND jumlah <= 5000001 THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Coba angka yang lebih satu dari batas atas."
+      }
+    ],
+    "maks_baris": 4
+  }
+}

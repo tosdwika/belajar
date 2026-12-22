@@ -1,0 +1,9 @@
+judul: Kupon kedaluwarsa masih memotong total belanja
+lingkungan: Firefox, situs test versi 1.5
+langkah: 
+1. Isi keranjang dengan barang seharga Rp200.000
+2. Masukkan kupon HEMAT10 yang kedaluwarsa kemarin
+3. Klik Pakai Kupon
+expected: Total tetap Rp200.000 dan muncul pesan "Kupon sudah kedaluwarsa"
+actual: Total turun menjadi Rp180.000
+severity: tinggi

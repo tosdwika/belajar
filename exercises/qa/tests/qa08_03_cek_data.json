@@ -1,0 +1,40 @@
+{
+  "isian": [
+    {
+      "kunci": "query A",
+      "jawaban": [
+        "masalah"
+      ],
+      "saran": "Bolehkah satu email dipakai beberapa akun?"
+    },
+    {
+      "kunci": "query B",
+      "jawaban": [
+        "aman"
+      ],
+      "saran": "Untuk pemeriksaan ini, 0 baris artinya apa?"
+    },
+    {
+      "kunci": "query C",
+      "jawaban": [
+        "masalah"
+      ],
+      "saran": "Ada pesanan yang pemiliknya tidak ada."
+    },
+    {
+      "kunci": "akun rina",
+      "jawaban": [
+        "3",
+        "tiga"
+      ],
+      "saran": "Lihat kolom jumlah."
+    },
+    {
+      "kunci": "perintah",
+      "jawaban": [
+        "select"
+      ],
+      "saran": "Perintah yang hanya membaca, tidak mengubah."
+    }
+  ]
+}

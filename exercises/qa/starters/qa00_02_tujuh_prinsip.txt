@@ -1,0 +1,15 @@
+// # Prinsip nomor berapa?
+//
+// Isi setiap nomor kejadian dengan **nomor prinsip** (1 sampai 7) dari tabel di pelajaran.
+//
+// 1. "Kita sudah mengetes 200 kasus dan tidak ada bug. Berarti aplikasinya pasti sempurna!" Prinsip mana yang dilanggar?
+// 2. Dari 20 bug bulan ini, 15 ada di fitur pembayaran.
+// 3. QA menemukan aturan yang bertabrakan di dokumen, sebelum kode ditulis.
+// 4. Tim memakai test case yang sama selama 2 tahun, dan sudah lama tidak menemukan bug baru.
+// 5. Aplikasinya rapi tanpa bug, tapi tidak ada yang mau memakainya.
+
+1:
+2:
+3:
+4:
+5:

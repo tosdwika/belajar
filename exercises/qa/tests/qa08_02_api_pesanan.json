@@ -1,0 +1,59 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "token",
+        "pilihan": [
+          "ada",
+          "tidak"
+        ]
+      },
+      {
+        "nama": "produk",
+        "pilihan": [
+          "ada",
+          "tidak ada"
+        ]
+      },
+      {
+        "nama": "jumlah",
+        "angka": true
+      }
+    ],
+    "hasil": [
+      "201",
+      "400",
+      "401",
+      "404",
+      "500"
+    ],
+    "aturan": "CASE WHEN token = 'tidak' THEN '401' WHEN jumlah < 1 THEN '400' WHEN produk = 'tidak ada' THEN '404' ELSE '201' END",
+    "bug": [
+      {
+        "nama": "Orang yang belum login bisa memesan.",
+        "aturan": "CASE WHEN jumlah < 1 THEN '400' WHEN produk = 'tidak ada' THEN '404' WHEN token = 'tidak' THEN '201' ELSE '201' END",
+        "saran": "Coba permintaan tanpa token, tapi isi lainnya benar."
+      },
+      {
+        "nama": "Jumlah nol diterima.",
+        "aturan": "CASE WHEN token = 'tidak' THEN '401' WHEN jumlah < 0 THEN '400' WHEN produk = 'tidak ada' THEN '404' ELSE '201' END",
+        "saran": "Coba nilai tepat di bawah batas terkecil yang boleh."
+      },
+      {
+        "nama": "Jumlah minus diterima.",
+        "aturan": "CASE WHEN token = 'tidak' THEN '401' WHEN jumlah = 0 THEN '400' WHEN produk = 'tidak ada' THEN '404' ELSE '201' END",
+        "saran": "Bagaimana kalau jumlahnya di bawah nol?"
+      },
+      {
+        "nama": "Server rusak (500) saat produknya tidak ada.",
+        "aturan": "CASE WHEN token = 'tidak' THEN '401' WHEN jumlah < 1 THEN '400' WHEN produk = 'tidak ada' THEN '500' ELSE '201' END",
+        "saran": "Coba memesan produk yang tidak ada."
+      },
+      {
+        "nama": "Orang yang belum login bisa menebak produk mana yang ada.",
+        "aturan": "CASE WHEN produk = 'tidak ada' THEN '404' WHEN token = 'tidak' THEN '401' WHEN jumlah < 1 THEN '400' ELSE '201' END",
+        "saran": "Coba dua kesalahan sekaligus: tanpa token, dan produknya tidak ada. Mana yang harus dijawab dulu?"
+      }
+    ]
+  }
+}

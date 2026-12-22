@@ -1,0 +1,53 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "200"
+      ],
+      "saran": "Berhasil, tanpa membuat data baru."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "201"
+      ],
+      "saran": "Berhasil, dan ada data baru yang dibuat."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "401"
+      ],
+      "saran": "Server belum tahu siapa yang meminta."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "403"
+      ],
+      "saran": "Server tahu siapa kamu, tapi kamu tidak punya hak."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "404"
+      ],
+      "saran": "Yang dicari tidak ada."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "400"
+      ],
+      "saran": "Yang salah adalah isi permintaannya."
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "5xx artinya server yang rusak. Padahal yang salah isiannya."
+    }
+  ]
+}

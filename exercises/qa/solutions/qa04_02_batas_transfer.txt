@@ -1,0 +1,5 @@
+jumlah | hasil
+9999 | ditolak
+10000 | diterima
+5000000 | diterima
+5000001 | ditolak

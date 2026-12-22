@@ -1,0 +1,56 @@
+{
+  "isian": [
+    {
+      "kunci": "judul",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "keranjang"
+        ]
+      ],
+      "saran": "Sebutkan apa yang dites, minimal 4 kata, dan sebut keranjang."
+    },
+    {
+      "kunci": "precondition",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "login",
+          "masuk"
+        ]
+      ],
+      "saran": "Pelanggannya harus dalam keadaan apa sebelum mulai? Baca lagi aturannya."
+    },
+    {
+      "kunci": "langkah",
+      "min_baris": 3,
+      "mengandung": [
+        [
+          "teh melati"
+        ],
+        [
+          "klik",
+          "tekan",
+          "ketuk",
+          "pilih"
+        ]
+      ],
+      "saran": "Tulis minimal 3 baris, sebut barangnya, dan sebut tombol yang diklik."
+    },
+    {
+      "kunci": "expected",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "15.000",
+          "15000"
+        ],
+        [
+          "1",
+          "satu"
+        ]
+      ],
+      "saran": "Sebutkan jumlah barang dan totalnya."
+    }
+  ]
+}

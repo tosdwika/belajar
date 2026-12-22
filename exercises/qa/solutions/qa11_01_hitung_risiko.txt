@@ -1,0 +1,7 @@
+foto: 4
+pembayaran: 15
+pencarian: 12
+syarat: 2
+pertama: pembayaran
+smoke test lulus sebelum mulai: entry
+tidak ada bug parah yang terbuka: exit

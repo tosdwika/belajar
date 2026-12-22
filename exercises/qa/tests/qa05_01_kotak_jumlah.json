@@ -1,0 +1,46 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "jumlah"
+      }
+    ],
+    "hasil": [
+      "diterima",
+      "ditolak"
+    ],
+    "aturan": "CASE WHEN (jumlah <> '' AND jumlah NOT GLOB '*[^0-9]*' AND CAST(jumlah AS INTEGER) BETWEEN 1 AND 99) THEN 'diterima' ELSE 'ditolak' END",
+    "bug": [
+      {
+        "nama": "Isian kosong diterima.",
+        "aturan": "CASE WHEN jumlah = '' OR (jumlah <> '' AND jumlah NOT GLOB '*[^0-9]*' AND CAST(jumlah AS INTEGER) BETWEEN 1 AND 99) THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Bagaimana kalau kotaknya tidak diisi?"
+      },
+      {
+        "nama": "Angka nol diterima.",
+        "aturan": "CASE WHEN jumlah = '0' OR (jumlah <> '' AND jumlah NOT GLOB '*[^0-9]*' AND CAST(jumlah AS INTEGER) BETWEEN 1 AND 99) THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Bisakah orang membeli barang sebanyak tidak ada?"
+      },
+      {
+        "nama": "Angka minus diterima.",
+        "aturan": "CASE WHEN jumlah GLOB '-[0-9]*' OR (jumlah <> '' AND jumlah NOT GLOB '*[^0-9]*' AND CAST(jumlah AS INTEGER) BETWEEN 1 AND 99) THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Bagaimana dengan angka di bawah nol?"
+      },
+      {
+        "nama": "Huruf diterima.",
+        "aturan": "CASE WHEN jumlah GLOB '*[a-zA-Z]*' OR (jumlah <> '' AND jumlah NOT GLOB '*[^0-9]*' AND CAST(jumlah AS INTEGER) BETWEEN 1 AND 99) THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Bagaimana kalau yang diketik kata, bukan angka?"
+      },
+      {
+        "nama": "Angka desimal diterima.",
+        "aturan": "CASE WHEN jumlah GLOB '[0-9]*[.,][0-9]*' OR (jumlah <> '' AND jumlah NOT GLOB '*[^0-9]*' AND CAST(jumlah AS INTEGER) BETWEEN 1 AND 99) THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Bisakah orang membeli satu setengah kopi?"
+      },
+      {
+        "nama": "Jumlah yang terlalu besar diterima.",
+        "aturan": "CASE WHEN jumlah <> '' AND jumlah NOT GLOB '*[^0-9]*' AND CAST(jumlah AS INTEGER) >= 1 THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Bagaimana kalau jumlahnya lebih dari batas?"
+      }
+    ]
+  }
+}

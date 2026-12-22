@@ -1,0 +1,22 @@
+// # Baca angka performa
+//
+// Ini waktu tunggu 10 pelanggan, dalam milidetik:
+//
+// `100, 100, 100, 100, 100, 100, 100, 100, 100, 4100`
+//
+// - `rata-rata`: jumlahkan semua, lalu bagi 10.
+// - `median`: nilai yang ada di tengah setelah diurutkan.
+//
+// Lalu isi nama test-nya: `load`, `stress`, `spike`, atau `soak`.
+//
+// 1. Pengguna melonjak dari 100 menjadi 5.000 dalam satu menit saat flash sale dibuka.
+// 2. Menjalankan beban biasa selama 12 jam untuk melihat apakah aplikasi makin lambat.
+// 3. Mencoba 500 pengguna, sesuai perkiraan hari biasa.
+// 4. Menambah pengguna terus sampai aplikasinya tidak kuat.
+
+rata-rata:
+median:
+1:
+2:
+3:
+4:

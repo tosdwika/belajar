@@ -1,0 +1,41 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "network"
+      ],
+      "saran": "Yang dilihat adalah permintaan ke server."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "console"
+      ],
+      "saran": "Tempat pesan error ditulis."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "application",
+        "storage"
+      ],
+      "saran": "Tempat melihat data yang disimpan browser."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "elements",
+        "inspector"
+      ],
+      "saran": "Tempat melihat susunan halaman."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Mode HP hanya meniru ukuran layarnya."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "goto",
+        "goto()"
+      ],
+      "saran": "Perintah untuk membuka alamat."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "fill",
+        "fill()"
+      ],
+      "saran": "Perintah untuk mengisi kotak."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "click",
+        "click()"
+      ],
+      "saran": "Perintah untuk mengklik."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "expect",
+        "expect()"
+      ],
+      "saran": "Kata yang dipakai untuk memeriksa hasil."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "Mana yang tetap jalan kalau susunan halaman berubah?"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+// # Kotak jumlah barang
+//
+// Di halaman produk ada kotak **jumlah barang**. Yang boleh diisi hanya **bilangan bulat 1 sampai 99**. Selain itu harus `ditolak`.
+//
+// Kolom `hasil` diisi `diterima` atau `ditolak`. Untuk isian kosong, tulis `(kosong)`.
+//
+// Kali ini bug-nya tidak diberi tahu. Pakai daftar curiga di pelajaran untuk menangkap 6 versi berbug.
+
+jumlah | hasil

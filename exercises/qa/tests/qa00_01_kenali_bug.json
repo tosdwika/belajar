@@ -1,0 +1,46 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "error"
+      ],
+      "saran": "Ini kesalahan orangnya, belum masuk ke kode."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "defect",
+        "bug"
+      ],
+      "saran": "Kesalahannya sudah ada di kode, tapi belum terlihat siapa pun."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "failure"
+      ],
+      "saran": "Masalahnya sudah terlihat saat aplikasi dipakai."
+    },
+    {
+      "kunci": "expected",
+      "jawaban": [
+        "45000",
+        "45.000",
+        "Rp45.000",
+        "Rp45000"
+      ],
+      "saran": "Hitung harga satu teh dikali jumlah yang dibeli."
+    },
+    {
+      "kunci": "actual",
+      "jawaban": [
+        "30000",
+        "30.000",
+        "Rp30.000",
+        "Rp30000"
+      ],
+      "saran": "Lihat angka yang muncul di layar Rina."
+    }
+  ]
+}

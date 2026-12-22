@@ -1,0 +1,22 @@
+// # Hitung cabang
+//
+// Baca kode sederhana ini:
+//
+// ```text
+// ongkir = 10000
+// jika total >= 100000:
+//     ongkir = 0
+// jika member:
+//     total = total - 5000
+// tampilkan total + ongkir
+// ```
+//
+// Jawab dengan angka:
+//
+// - `jumlah cabang`: ada berapa cabang seluruhnya?
+// - `test statement`: paling sedikit berapa test supaya **semua baris** pernah dijalankan?
+// - `test branch`: paling sedikit berapa test supaya **semua cabang** pernah dilewati?
+
+jumlah cabang:
+test statement:
+test branch:

@@ -1,0 +1,39 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "1"
+      ],
+      "saran": "Testing bisa membuktikan ada bug, tapi tidak bisa membuktikan bug sudah habis."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "4"
+      ],
+      "saran": "Ingat analogi semut di dapur."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "3"
+      ],
+      "saran": "Kapan masalahnya ditemukan? Sebelum ada kode."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "5"
+      ],
+      "saran": "Test yang diulang terus lama-lama tidak tajam lagi."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "7"
+      ],
+      "saran": "Tidak ada bug, tapi apakah berguna?"
+    }
+  ]
+}

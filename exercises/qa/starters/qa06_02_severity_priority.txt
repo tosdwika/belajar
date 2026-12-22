@@ -1,0 +1,13 @@
+// # Parah atau mendesak?
+//
+// Nilai setiap bug dengan format `severity priority`, masing-masing `tinggi` atau `rendah`. Contoh jawaban: `tinggi rendah`.
+//
+// 1. Semua pelanggan tidak bisa membayar, di hari promo besar.
+// 2. Nama perusahaan salah ketik di halaman depan, padahal besok ada peluncuran yang diliput media.
+// 3. Aplikasi mati total kalau dibuka di browser kuno yang hampir tidak dipakai siapa pun, dan tim belum berencana mendukungnya.
+// 4. Satu ikon di halaman Bantuan bergeser 2 piksel.
+
+1:
+2:
+3:
+4:

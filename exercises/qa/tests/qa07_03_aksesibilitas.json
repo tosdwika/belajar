@@ -1,0 +1,41 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "warna"
+      ],
+      "saran": "Orang buta warna tidak bisa membedakan garis merah itu."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "kontras"
+      ],
+      "saran": "Warna tulisan dan latarnya terlalu mirip."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "keyboard"
+      ],
+      "saran": "Bagaimana dengan orang yang tidak bisa memakai mouse?"
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "alt text",
+        "alt"
+      ],
+      "saran": "Gambarnya tidak punya keterangan."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "perbesar",
+        "zoom"
+      ],
+      "saran": "Masalahnya muncul saat tulisan dibesarkan."
+    }
+  ]
+}

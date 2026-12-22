@@ -8,6 +8,7 @@ use tokio::process::Command;
 use tokio::sync::Mutex;
 use tokio::time::timeout;
 
+use super::qa_runner::{self, QaCheck};
 use super::sql_runner::{self, SqlComparison};
 use crate::app::models::exercise::{EXERCISES_DIR, Exercise, Kind};
 use crate::app::support::markdown;
@@ -48,6 +49,8 @@ pub struct RunResult {
     pub failures: Vec<TestFailure>,
     /// Latihan SQL: tabel hasil kodemu dan tabel yang diharapkan.
     pub sql: Option<SqlComparison>,
+    /// Latihan QA: setiap hal yang diperiksa, benar atau belum.
+    pub qa: Vec<QaCheck>,
 }
 
 impl RunResult {
@@ -66,8 +69,10 @@ impl RunResult {
 /// Compile dan run dipisah: test dijalankan langsung (bukan lewat cargo) supaya saat waktu
 /// habis, proses test yang macet benar-benar dihentikan, termasuk di Windows.
 pub async fn run(exercise: &Exercise, code: &str) -> anyhow::Result<RunResult> {
-    if exercise.kind == Kind::Sql {
-        return sql_runner::run(exercise, code).await;
+    match exercise.kind {
+        Kind::Sql => return sql_runner::run(exercise, code).await,
+        Kind::Qa => return qa_runner::run(exercise, code).await,
+        Kind::Rust => {}
     }
     let _lock = RUN_LOCK.lock().await;
     exercise.save(code).await?;
@@ -116,8 +121,8 @@ pub async fn run(exercise: &Exercise, code: &str) -> anyhow::Result<RunResult> {
 
 /// Kembalikan kode awal. Ikut mengantre supaya tidak menghapus jawaban yang sedang di-compile.
 pub async fn reset(exercise: &Exercise) -> anyhow::Result<()> {
-    // Jawaban SQL dicek dari teks di memori, jadi tidak perlu menunggu compile Rust.
-    if exercise.kind == Kind::Sql {
+    // Jawaban SQL dan QA dicek dari teks di memori, jadi tidak perlu menunggu compile Rust.
+    if exercise.kind != Kind::Rust {
         return exercise.reset().await;
     }
     let _lock = RUN_LOCK.lock().await;
@@ -158,6 +163,7 @@ async fn finish(id: &str, outcome: Outcome, output: String) -> anyhow::Result<Ru
         hints,
         failures,
         sql: None,
+        qa: Vec::new(),
     })
 }
 

@@ -1,0 +1,20 @@
+// # Nama test yang tepat
+//
+// Untuk nomor 1 sampai 4, isi dengan salah satu: `smoke`, `sanity`, `retest`, atau `regression`.
+//
+// 1. Versi baru baru saja dipasang. Kamu mengecek cepat: apakah aplikasinya terbuka, bisa login, dan halaman utama muncul?
+// 2. Bug "kupon tidak memotong harga" katanya sudah diperbaiki. Kamu mengulang langkah yang dulu gagal.
+// 3. Setelah kupon diperbaiki, kamu mengecek lagi keranjang, ongkir, dan pembayaran yang dulu berjalan baik.
+// 4. Hanya teks dan warna di halaman kupon yang diubah. Kamu mengecek sebentar halaman kupon itu saja, apakah masuk akal.
+//
+// Untuk nomor 5 dan 6, isi dengan `fungsional` atau `nonfungsional`.
+//
+// 5. Halaman harus terbuka kurang dari 2 detik.
+// 6. Tombol Hapus menghilangkan barang dari keranjang.
+
+1:
+2:
+3:
+4:
+5:
+6:

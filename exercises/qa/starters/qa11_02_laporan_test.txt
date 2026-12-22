@@ -1,0 +1,23 @@
+// # Baca laporan test
+//
+// Hasil test Toko Sinau versi 1.6:
+//
+// - Rencana: 100 test
+// - Pass: 72
+// - Fail: 8
+// - Blocked: 20
+// - Satu dari yang Fail: **pelanggan ditagih dua kali**
+//
+// Yang dihitung "dijalankan" hanya Pass dan Fail.
+//
+// - `dijalankan`: berapa test?
+// - `kemajuan`: berapa persen dari rencana?
+// - `pass rate`: berapa persen Pass dari yang dijalankan?
+// - `saran`: isi `rilis` atau `tunda`.
+// - `alasan`: tulis alasannya, minimal 4 kata.
+
+dijalankan:
+kemajuan:
+pass rate:
+saran:
+alasan:

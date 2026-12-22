@@ -1,0 +1,53 @@
+{
+  "isian": [
+    {
+      "kunci": "rata-rata",
+      "jawaban": [
+        "500",
+        "500 ms"
+      ],
+      "saran": "900 ditambah 4100, lalu dibagi 10."
+    },
+    {
+      "kunci": "median",
+      "jawaban": [
+        "100",
+        "100 ms"
+      ],
+      "saran": "Urutkan, lalu lihat angka ke-5 dan ke-6."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "spike",
+        "spike test"
+      ],
+      "saran": "Kata kuncinya: melonjak tiba-tiba."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "soak",
+        "soak test",
+        "endurance"
+      ],
+      "saran": "Kata kuncinya: lama."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "load",
+        "load test"
+      ],
+      "saran": "Kata kuncinya: sesuai perkiraan."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "stress",
+        "stress test"
+      ],
+      "saran": "Kata kuncinya: sampai tidak kuat."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+kupon | total | hasil
+aktif | 99999 | tanpa potongan
+aktif | 100000 | potongan 10%
+aktif | 500000 | potongan 10%
+aktif | 500001 | potongan 50000
+kedaluwarsa | 200000 | tanpa potongan
+tidak ada | 200000 | tanpa potongan

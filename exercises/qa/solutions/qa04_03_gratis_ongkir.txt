@@ -1,0 +1,5 @@
+member | total | kupon | hasil
+ya | 100000 | tidak | gratis
+ya | 50000 | tidak | bayar
+tidak | 150000 | tidak | bayar
+tidak | 50000 | ya | gratis

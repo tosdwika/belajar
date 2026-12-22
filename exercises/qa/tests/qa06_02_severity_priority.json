@@ -1,0 +1,32 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "tinggi tinggi"
+      ],
+      "saran": "Uang tidak masuk sama sekali. Apakah bisa menunggu?"
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "rendah tinggi"
+      ],
+      "saran": "Fiturnya tetap berjalan, tapi besok dilihat banyak orang."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "tinggi rendah"
+      ],
+      "saran": "Kerusakannya berat, tapi siapa yang mengalaminya?"
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "rendah rendah"
+      ],
+      "saran": "Apakah ada yang terganggu? Apakah harus sekarang?"
+    }
+  ]
+}

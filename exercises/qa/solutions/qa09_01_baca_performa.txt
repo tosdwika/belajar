@@ -1,0 +1,6 @@
+rata-rata: 500
+median: 100
+1: spike
+2: soak
+3: load
+4: stress

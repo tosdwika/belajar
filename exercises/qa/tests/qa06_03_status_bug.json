@@ -1,0 +1,44 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "new",
+        "open",
+        "new / open"
+      ],
+      "saran": "Laporannya masih baru."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "fixed",
+        "ready to test",
+        "fixed / ready to test"
+      ],
+      "saran": "Sudah diperbaiki, tapi belum dicek."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "reopened",
+        "reopen"
+      ],
+      "saran": "Bug-nya harus dibuka lagi."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "closed"
+      ],
+      "saran": "Semuanya beres, jadi laporannya ditutup."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "duplicate"
+      ],
+      "saran": "Ada dua laporan untuk bug yang sama."
+    }
+  ]
+}

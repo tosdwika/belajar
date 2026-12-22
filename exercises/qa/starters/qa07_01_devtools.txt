@@ -1,0 +1,18 @@
+// # Buka tab yang mana?
+//
+// Isi dengan nama tab DevTools: `elements`, `console`, `network`, atau `application`.
+//
+// 1. Kamu mau tahu apakah server menjawab `200` atau `500` saat tombol Bayar diklik.
+// 2. Kamu mau melihat pesan error merah dari kode halaman.
+// 3. Kamu mau melihat cookie yang disimpan setelah login.
+// 4. Kamu mau melihat susunan sebuah tombol di halaman.
+//
+// Untuk nomor 5, jawab `ya` atau `tidak`.
+//
+// 5. Tampilan sudah rapi di mode HP milik DevTools. Apakah HP asli tidak perlu dicoba lagi?
+
+1:
+2:
+3:
+4:
+5:

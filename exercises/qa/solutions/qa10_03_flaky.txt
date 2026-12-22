@@ -1,0 +1,5 @@
+1: waktu tetap
+2: bergantung test lain
+3: tanggal
+4: data bersama
+5: b

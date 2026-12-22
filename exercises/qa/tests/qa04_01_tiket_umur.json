@@ -1,0 +1,46 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "umur",
+        "angka": true
+      }
+    ],
+    "hasil": [
+      "gratis",
+      "anak",
+      "dewasa",
+      "lansia",
+      "ditolak"
+    ],
+    "aturan": "CASE WHEN umur < 0 THEN 'ditolak' WHEN umur <= 4 THEN 'gratis' WHEN umur <= 12 THEN 'anak' WHEN umur <= 59 THEN 'dewasa' WHEN umur <= 120 THEN 'lansia' ELSE 'ditolak' END",
+    "bug": [
+      {
+        "nama": "Balita ikut membayar tiket anak.",
+        "aturan": "CASE WHEN umur < 0 THEN 'ditolak' WHEN umur <= 4 THEN 'anak' WHEN umur <= 12 THEN 'anak' WHEN umur <= 59 THEN 'dewasa' WHEN umur <= 120 THEN 'lansia' ELSE 'ditolak' END",
+        "saran": "Kelompok umur termuda belum punya wakil."
+      },
+      {
+        "nama": "Anak membayar harga dewasa.",
+        "aturan": "CASE WHEN umur < 0 THEN 'ditolak' WHEN umur <= 4 THEN 'gratis' WHEN umur <= 12 THEN 'dewasa' WHEN umur <= 59 THEN 'dewasa' WHEN umur <= 120 THEN 'lansia' ELSE 'ditolak' END",
+        "saran": "Kelompok anak belum punya wakil."
+      },
+      {
+        "nama": "Lansia membayar harga dewasa.",
+        "aturan": "CASE WHEN umur < 0 THEN 'ditolak' WHEN umur <= 4 THEN 'gratis' WHEN umur <= 12 THEN 'anak' WHEN umur <= 59 THEN 'dewasa' WHEN umur <= 120 THEN 'dewasa' ELSE 'ditolak' END",
+        "saran": "Kelompok lansia belum punya wakil."
+      },
+      {
+        "nama": "Umur minus dianggap gratis.",
+        "aturan": "CASE WHEN umur < 0 THEN 'gratis' WHEN umur <= 4 THEN 'gratis' WHEN umur <= 12 THEN 'anak' WHEN umur <= 59 THEN 'dewasa' WHEN umur <= 120 THEN 'lansia' ELSE 'ditolak' END",
+        "saran": "Bagaimana kalau orang salah ketik umur minus?"
+      },
+      {
+        "nama": "Umur yang tidak masuk akal diterima.",
+        "aturan": "CASE WHEN umur < 0 THEN 'ditolak' WHEN umur <= 4 THEN 'gratis' WHEN umur <= 12 THEN 'anak' WHEN umur <= 59 THEN 'dewasa' WHEN umur <= 120 THEN 'lansia' ELSE 'lansia' END",
+        "saran": "Bagaimana kalau orang mengetik umur 500?"
+      }
+    ],
+    "maks_baris": 6
+  }
+}

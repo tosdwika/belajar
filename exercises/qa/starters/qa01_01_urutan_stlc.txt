@@ -1,0 +1,19 @@
+// # Urutkan langkah testing
+//
+// Enam kegiatan ini masih acak:
+//
+// - a: Menjalankan test dan melaporkan bug
+// - b: Membaca kebutuhan dan bertanya yang belum jelas
+// - c: Membuat ringkasan akhir dan mencatat pelajaran
+// - d: Menulis test case
+// - e: Membuat rencana: siapa mengetes apa dan kapan
+// - f: Menyiapkan aplikasi versi test dan data contoh
+//
+// Isi `langkah 1` sampai `langkah 6` dengan hurufnya, sesuai urutan STLC di pelajaran.
+
+langkah 1:
+langkah 2:
+langkah 3:
+langkah 4:
+langkah 5:
+langkah 6:

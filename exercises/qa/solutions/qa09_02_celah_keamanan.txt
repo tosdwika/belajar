@@ -1,0 +1,6 @@
+1: idor
+2: sql injection
+3: xss
+4: autentikasi
+5: otorisasi
+6: tidak

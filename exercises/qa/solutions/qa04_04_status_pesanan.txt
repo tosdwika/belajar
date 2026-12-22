@@ -1,0 +1,10 @@
+status | aksi | hasil
+baru | bayar | dibayar
+baru | batalkan | batal
+dibayar | kirim | dikirim
+dibayar | batalkan | batal
+dikirim | terima | selesai
+dikirim | batalkan | ditolak
+baru | kirim | ditolak
+batal | bayar | ditolak
+dibayar | bayar | ditolak

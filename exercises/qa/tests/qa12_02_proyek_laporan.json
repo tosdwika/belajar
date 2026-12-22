@@ -1,0 +1,84 @@
+{
+  "isian": [
+    {
+      "kunci": "judul",
+      "min_kata": 5,
+      "mengandung": [
+        [
+          "kupon"
+        ],
+        [
+          "kedaluwarsa",
+          "kadaluarsa",
+          "kadaluwarsa",
+          "expired"
+        ]
+      ],
+      "saran": "Minimal 5 kata. Sebutkan kuponnya kenapa, dan apa akibatnya."
+    },
+    {
+      "kunci": "lingkungan",
+      "mengandung": [
+        [
+          "firefox"
+        ],
+        [
+          "1.5"
+        ]
+      ],
+      "saran": "Sebutkan browser dan versi aplikasinya."
+    },
+    {
+      "kunci": "langkah",
+      "min_baris": 3,
+      "mengandung": [
+        [
+          "hemat10"
+        ],
+        [
+          "klik",
+          "tekan"
+        ],
+        [
+          "200.000",
+          "200000"
+        ]
+      ],
+      "saran": "Minimal 3 baris. Sebutkan nilai belanjanya, kode kuponnya, dan tombol yang diklik."
+    },
+    {
+      "kunci": "expected",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "200.000",
+          "200000"
+        ],
+        [
+          "pesan",
+          "kedaluwarsa",
+          "kadaluarsa",
+          "kadaluwarsa"
+        ]
+      ],
+      "saran": "Berapa total yang seharusnya, dan pesan apa yang muncul?"
+    },
+    {
+      "kunci": "actual",
+      "mengandung": [
+        [
+          "180.000",
+          "180000"
+        ]
+      ],
+      "saran": "Berapa total yang benar-benar muncul?"
+    },
+    {
+      "kunci": "severity",
+      "jawaban": [
+        "tinggi"
+      ],
+      "saran": "Apakah uang bisa hilang?"
+    }
+  ]
+}

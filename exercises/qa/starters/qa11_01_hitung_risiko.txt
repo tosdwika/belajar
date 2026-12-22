@@ -1,0 +1,23 @@
+// # Mana yang dites dulu?
+//
+// Hitung risikonya: kemungkinan x dampak.
+//
+// | Fitur | Kemungkinan | Dampak |
+// |-------|-------------|--------|
+// | ganti foto profil | 4 | 1 |
+// | pembayaran | 3 | 5 |
+// | pencarian produk | 4 | 3 |
+// | syarat dan ketentuan | 1 | 2 |
+//
+// - Isi `foto`, `pembayaran`, `pencarian`, dan `syarat` dengan nilai risikonya.
+// - `pertama`: fitur mana yang dites paling dulu?
+// - `smoke test lulus sebelum mulai`: isi `entry` atau `exit`.
+// - `tidak ada bug parah yang terbuka`: isi `entry` atau `exit`.
+
+foto:
+pembayaran:
+pencarian:
+syarat:
+pertama:
+smoke test lulus sebelum mulai:
+tidak ada bug parah yang terbuka:

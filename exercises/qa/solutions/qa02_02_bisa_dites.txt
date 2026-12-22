@@ -1,0 +1,6 @@
+1: kabur
+2: jelas
+3: kabur
+4: jelas
+5: kabur
+pertanyaan: Berapa total belanja minimal supaya dapat gratis ongkir?

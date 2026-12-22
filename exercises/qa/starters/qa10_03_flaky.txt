@@ -1,0 +1,19 @@
+// # Kenapa test-nya plin-plan?
+//
+// Isi penyebab setiap test yang kadang gagal: `waktu tetap`, `bergantung test lain`, `data bersama`, atau `tanggal`.
+//
+// 1. Test menunggu 3 detik lalu mengklik. Kalau server sedang lambat, tombolnya belum muncul.
+// 2. Test "hapus pesanan" hanya lulus kalau test "buat pesanan" dijalankan lebih dulu.
+// 3. Test kupon selalu gagal setiap tanggal 1.
+// 4. Dua test memakai akun yang sama, dan saling mengubah isi keranjangnya.
+//
+// Nomor 5, isi `a` atau `b`. Test flaky sebaiknya diapakan?
+//
+// - a: diulang terus sampai hijau
+// - b: dicari penyebabnya lalu diperbaiki
+
+1:
+2:
+3:
+4:
+5:

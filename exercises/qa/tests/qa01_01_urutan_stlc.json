@@ -1,0 +1,46 @@
+{
+  "isian": [
+    {
+      "kunci": "langkah 1",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "Sebelum merencanakan, kamu harus paham dulu apa yang dibuat."
+    },
+    {
+      "kunci": "langkah 2",
+      "jawaban": [
+        "e"
+      ],
+      "saran": "Setelah paham kebutuhannya, buat rencana."
+    },
+    {
+      "kunci": "langkah 3",
+      "jawaban": [
+        "d"
+      ],
+      "saran": "Setelah ada rencana, tulis apa saja yang akan dicoba."
+    },
+    {
+      "kunci": "langkah 4",
+      "jawaban": [
+        "f"
+      ],
+      "saran": "Sebelum mencoba, tempat dan datanya harus siap."
+    },
+    {
+      "kunci": "langkah 5",
+      "jawaban": [
+        "a"
+      ],
+      "saran": "Semuanya siap, waktunya mencoba."
+    },
+    {
+      "kunci": "langkah 6",
+      "jawaban": [
+        "c"
+      ],
+      "saran": "Langkah terakhir adalah penutupan."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+// # Siapa yang kesulitan?
+//
+// Isi dengan nama cek yang bisa menemukan masalah ini: `keyboard`, `perbesar`, `warna`, `kontras`, atau `alt text`.
+//
+// 1. Isian yang salah hanya diberi garis merah, tanpa tulisan apa pun.
+// 2. Tulisan abu-abu muda di latar putih, susah dibaca di bawah matahari.
+// 3. Menu hanya terbuka kalau disentuh mouse.
+// 4. Foto produk dibaca "gambar" saja oleh pembaca layar.
+// 5. Tombol Bayar terpotong saat halaman diperbesar 200%.
+
+1:
+2:
+3:
+4:
+5:

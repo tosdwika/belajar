@@ -1,0 +1,9 @@
+// # Batas transfer
+//
+// Aturan transfer di aplikasi bank: jumlahnya **paling sedikit 10000** dan **paling banyak 5000000**. Kedua batas itu ikut diterima.
+//
+// Kolom `hasil` diisi `diterima` atau `ditolak`. Tulis angka tanpa titik.
+//
+// Tulis **paling banyak 4 test** yang menangkap 4 versi berbug. Bug-nya semua bersembunyi di pinggir.
+
+jumlah | hasil

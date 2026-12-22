@@ -1,7 +1,7 @@
-# Sinau: belajar Rust dan SQL sambil praktek
+# Sinau: belajar Rust, SQL, dan QA sambil praktek
 
-Sinau adalah aplikasi untuk belajar bahasa pemrograman **Rust** dan bahasa database **SQL** dari nol
-sampai siap kerja. Setiap pelajaran membahas satu hal kecil dengan bahasa sederhana, lalu kamu
+Sinau adalah aplikasi untuk belajar bahasa pemrograman **Rust**, bahasa database **SQL**, dan
+pekerjaan **QA** (memeriksa mutu aplikasi) dari nol sampai siap kerja. Setiap pelajaran membahas satu hal kecil dengan bahasa sederhana, lalu kamu
 langsung mencoba lewat latihan. Jawabanmu dicek otomatis, dan kalau salah, kamu dapat petunjuk
 dalam Bahasa Indonesia.
 
@@ -15,7 +15,7 @@ dipakai di dunia kerja, misalnya program command line, web API, dan aplikasi yan
 Bayangkan seperti kursus memasak. Setiap pelajaran adalah satu resep kecil. Setelah membaca
 resepnya, kamu langsung memasak sendiri (latihan), lalu ada juri yang mencicipi (test otomatis).
 
-Ada dua materi.
+Ada tiga materi.
 
 **Rust**: 16 modul, 43 pelajaran, dan 39 latihan.
 
@@ -60,6 +60,30 @@ Semua latihan memakai data contoh Toko Sinau (pelanggan, produk, pesanan, karyaw
 Latihan SQL memakai SQLite. Setiap kali dicek, Sinau membuat salinan baru data contoh di memori,
 menjalankan query-mu (paling lama 3 detik), lalu membandingkan hasilnya dengan hasil kunci jawaban.
 
+**QA (Quality Assurance)**: 13 modul, 37 pelajaran, dan 36 latihan, untuk orang awam yang belum pernah
+mengetes aplikasi. Urutannya mengacu pada bab-bab silabus ISTQB CTFL v4.0, ditambah keterampilan kerja
+seperti API, SQL, dan otomasi.
+
+| Modul | Materi |
+|---|---|
+| 0 | Kenalan: apa itu QA, bug, dan tujuh prinsip testing |
+| 1 | Proses kerja: SDLC, STLC, Scrum, level test, jenis test |
+| 2 | Membaca kebutuhan: user story, Given-When-Then, kalimat yang kabur |
+| 3 | Menulis test case dan memilih data test |
+| 4 | Teknik memilih test: partisi, nilai batas, tabel keputusan, transisi status, coverage |
+| 5 | Menebak kesalahan dan exploratory testing |
+| 6 | Laporan bug, severity dan priority, siklus hidup bug |
+| 7 | Mengetes web, aplikasi HP, dan aksesibilitas |
+| 8 | Mengetes API, Postman, dan SQL untuk QA |
+| 9 | Dasar performa dan keamanan |
+| 10 | Test otomatis: Playwright, CI, flaky test |
+| 11 | Risiko, rencana test, dan laporan hasil |
+| 12 | Praktik kerja: proyek kupon, laporan bug, portofolio |
+
+Latihan QA ada dua jenis. Jenis pertama berupa isian. Jenis kedua "berburu bug": kamu menulis daftar
+test, lalu Sinau menjalankannya ke beberapa versi aturan yang sengaja diberi bug. Kamu lulus kalau
+semua bug tertangkap.
+
 Kalau kamu pernah memakai Laravel, struktur folder aplikasi ini sengaja dibuat mirip Laravel
 (routes, controllers, models, views), jadi lebih mudah dipahami.
 
@@ -74,6 +98,7 @@ Kalau kamu pernah memakai Laravel, struktur folder aplikasi ini sengaja dibuat m
 | Isi pelajaran | File Markdown di `resources/lessons/<materi>` |
 | Latihan Rust | Crate Rust di folder `exercises`, dicek dengan `cargo test` |
 | Latihan SQL | File `.sql` di `exercises/sql`, dicek di database SQLite sementara |
+| Latihan QA | File `.txt` dan aturan `.json` di `exercises/qa` |
 | Server online | Docker (berisi compiler Rust) di belakang nginx, dengan halaman login, dikirim otomatis oleh GitHub Actions |
 
 Peta folder, dibandingkan dengan Laravel:
@@ -197,6 +222,11 @@ Menambah latihan SQL: buat `exercises/sql/starters/<id>.sql` (petunjuk di koment
 lalu kode awal) dan `exercises/sql/tests/<id>.sql` (kunci jawaban). Untuk latihan yang mengubah data,
 tulis baris `-- @cek` di kunci jawaban, lalu query yang hasilnya dibandingkan setelah jawaban dijalankan.
 Test `every_exercise_has_working_answer_and_unsolved_starter` memeriksa semua latihan SQL.
+
+Menambah latihan QA: buat `exercises/qa/starters/<id>.txt` (petunjuk di komentar `//` paling atas, lalu
+format jawaban), `exercises/qa/tests/<id>.json` (aturan pengecekan: `isian` atau `tabel`), dan
+`exercises/qa/solutions/<id>.txt` (kunci jawaban). Test dengan nama yang sama di
+`src/app/services/qa_runner.rs` memeriksa semua latihan QA.
 
 ## Versi online dan deploy otomatis
 

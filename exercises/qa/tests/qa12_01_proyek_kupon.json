@@ -1,0 +1,57 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "kupon",
+        "pilihan": [
+          "aktif",
+          "kedaluwarsa",
+          "tidak ada"
+        ]
+      },
+      {
+        "nama": "total",
+        "angka": true
+      }
+    ],
+    "hasil": [
+      "tanpa potongan",
+      "potongan 10%",
+      "potongan 50000"
+    ],
+    "aturan": "CASE WHEN kupon = 'aktif' AND total > 500000 THEN 'potongan 50000' WHEN kupon = 'aktif' AND total >= 100000 THEN 'potongan 10%' ELSE 'tanpa potongan' END",
+    "bug": [
+      {
+        "nama": "Belanja tepat 100000 tidak dapat potongan.",
+        "aturan": "CASE WHEN kupon = 'aktif' AND total > 500000 THEN 'potongan 50000' WHEN kupon = 'aktif' AND total > 100000 THEN 'potongan 10%' ELSE 'tanpa potongan' END",
+        "saran": "Periksa batas bawahnya."
+      },
+      {
+        "nama": "Belanja sedikit di bawah 100000 tetap dapat potongan.",
+        "aturan": "CASE WHEN kupon = 'aktif' AND total > 500000 THEN 'potongan 50000' WHEN kupon = 'aktif' AND total >= 99000 THEN 'potongan 10%' ELSE 'tanpa potongan' END",
+        "saran": "Periksa tetangga di luar batas bawah."
+      },
+      {
+        "nama": "Potongan tidak pernah dibatasi 50000.",
+        "aturan": "CASE WHEN kupon = 'aktif' AND total > 999999999999 THEN 'potongan 50000' WHEN kupon = 'aktif' AND total >= 100000 THEN 'potongan 10%' ELSE 'tanpa potongan' END",
+        "saran": "Bagaimana dengan belanja yang sangat besar?"
+      },
+      {
+        "nama": "Kupon kedaluwarsa masih berlaku.",
+        "aturan": "CASE WHEN kupon IN ('aktif', 'kedaluwarsa') AND total > 500000 THEN 'potongan 50000' WHEN kupon IN ('aktif', 'kedaluwarsa') AND total >= 100000 THEN 'potongan 10%' ELSE 'tanpa potongan' END",
+        "saran": "Setiap keadaan kupon perlu dicoba dengan total yang cukup besar."
+      },
+      {
+        "nama": "Semua orang dapat potongan walaupun tanpa kupon.",
+        "aturan": "CASE WHEN kupon IN ('aktif', 'tidak ada') AND total > 500000 THEN 'potongan 50000' WHEN kupon IN ('aktif', 'tidak ada') AND total >= 100000 THEN 'potongan 10%' ELSE 'tanpa potongan' END",
+        "saran": "Setiap keadaan kupon perlu dicoba dengan total yang cukup besar."
+      },
+      {
+        "nama": "Batas atas potongan salah satu angka.",
+        "aturan": "CASE WHEN kupon = 'aktif' AND total >= 500000 THEN 'potongan 50000' WHEN kupon = 'aktif' AND total >= 100000 THEN 'potongan 10%' ELSE 'tanpa potongan' END",
+        "saran": "Periksa batas atasnya, tepat di angkanya."
+      }
+    ],
+    "maks_baris": 7
+  }
+}

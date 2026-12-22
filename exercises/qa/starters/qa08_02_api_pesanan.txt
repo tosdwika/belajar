@@ -1,0 +1,16 @@
+// # Berburu bug di API pesanan
+//
+// API `POST /pesanan` memeriksa permintaan dengan **urutan** ini:
+//
+// 1. Tidak ada token (belum login): `401`
+// 2. Jumlah kurang dari 1: `400`
+// 3. Produk tidak ada: `404`
+// 4. Semua benar: `201`
+//
+// Yang ditemukan lebih dulu yang dijawab. Contohnya, tanpa token dan jumlah 0 dijawab `401`.
+//
+// Kolom `token` diisi `ada` atau `tidak`. Kolom `produk` diisi `ada` atau `tidak ada`. Kolom `jumlah` diisi angka. Kolom `hasil` diisi kode status yang **seharusnya**.
+//
+// Tangkap 5 versi berbug.
+
+token | produk | jumlah | hasil

@@ -1,0 +1,57 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "member",
+        "pilihan": [
+          "ya",
+          "tidak"
+        ]
+      },
+      {
+        "nama": "total",
+        "angka": true
+      },
+      {
+        "nama": "kupon",
+        "pilihan": [
+          "ya",
+          "tidak"
+        ]
+      }
+    ],
+    "hasil": [
+      "gratis",
+      "bayar"
+    ],
+    "aturan": "CASE WHEN (member = 'ya' AND total >= 100000) OR kupon = 'ya' THEN 'gratis' ELSE 'bayar' END",
+    "bug": [
+      {
+        "nama": "Semua member dapat gratis ongkir, berapa pun totalnya.",
+        "aturan": "CASE WHEN member = 'ya' OR kupon = 'ya' THEN 'gratis' ELSE 'bayar' END",
+        "saran": "Coba member yang belanjanya sedikit dan tidak punya kupon."
+      },
+      {
+        "nama": "Belanja besar dapat gratis ongkir walaupun bukan member.",
+        "aturan": "CASE WHEN total >= 100000 OR kupon = 'ya' THEN 'gratis' ELSE 'bayar' END",
+        "saran": "Coba bukan member yang belanjanya besar dan tidak punya kupon."
+      },
+      {
+        "nama": "Kupon hanya berlaku untuk member.",
+        "aturan": "CASE WHEN member = 'ya' AND (total >= 100000 OR kupon = 'ya') THEN 'gratis' ELSE 'bayar' END",
+        "saran": "Coba kupon dipakai oleh orang yang bukan member."
+      },
+      {
+        "nama": "Member tetap harus punya kupon.",
+        "aturan": "CASE WHEN kupon = 'ya' THEN 'gratis' ELSE 'bayar' END",
+        "saran": "Coba member yang belanjanya besar tanpa kupon."
+      },
+      {
+        "nama": "Total tepat 100000 tidak dihitung.",
+        "aturan": "CASE WHEN (member = 'ya' AND total > 100000) OR kupon = 'ya' THEN 'gratis' ELSE 'bayar' END",
+        "saran": "Ingat pelajaran nilai batas. Coba total tepat di batasnya."
+      }
+    ],
+    "maks_baris": 6
+  }
+}

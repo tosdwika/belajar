@@ -610,6 +610,35 @@ textarea[aria-invalid="true"] {
   background: var(--color-code-bg);
 }
 
+/* Hasil latihan QA: status tertulis di depan, penjelasan di sebelahnya. */
+.qa-checks {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0 0 var(--space-1);
+  padding: 0;
+  list-style: none;
+}
+
+.qa-checks li {
+  display: grid;
+  grid-template-columns: 4em minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-1);
+}
+
+.qa-checks .done,
+.qa-todo {
+  text-align: center;
+}
+
+.qa-todo {
+  padding: 0 6px;
+  border: 1px solid var(--color-control-line);
+  border-radius: var(--radius-fine);
+  font-size: 14px;
+  font-weight: 700;
+}
+
 /* NULL artinya kosong, bukan teks "NULL": dibedakan dengan huruf miring. */
 .sql-null {
   color: var(--color-muted);

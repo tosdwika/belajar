@@ -1,0 +1,19 @@
+// # Status pesanan
+//
+// Perubahan status yang **boleh**:
+//
+// | Status | Aksi | Hasil |
+// |--------|------|-------|
+// | baru | bayar | dibayar |
+// | baru | batalkan | batal |
+// | dibayar | kirim | dikirim |
+// | dibayar | batalkan | batal |
+// | dikirim | terima | selesai |
+//
+// Selain itu, hasilnya `ditolak`.
+//
+// Kolom `status` diisi `baru`, `dibayar`, `dikirim`, `selesai`, atau `batal`. Kolom `aksi` diisi `bayar`, `kirim`, `terima`, atau `batalkan`.
+//
+// Ada 5 versi berbug. Sebagian ada di jalur yang boleh, sebagian di jalur terlarang.
+
+status | aksi | hasil

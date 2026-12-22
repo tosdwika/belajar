@@ -1,0 +1,6 @@
+1: smoke
+2: retest
+3: regression
+4: sanity
+5: nonfungsional
+6: fungsional

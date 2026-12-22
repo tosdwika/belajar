@@ -1,0 +1,5 @@
+query A: masalah
+query B: aman
+query C: masalah
+akun rina: 3
+perintah: select

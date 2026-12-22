@@ -1,0 +1,40 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "waktu tetap"
+      ],
+      "saran": "Perhatikan angka 3 detik."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "bergantung test lain",
+        "test lain"
+      ],
+      "saran": "Apa yang terjadi kalau test itu dijalankan sendirian?"
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "tanggal"
+      ],
+      "saran": "Kapan test-nya gagal?"
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "data bersama"
+      ],
+      "saran": "Apa yang dipakai berdua?"
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "Mengulang hanya menyembunyikan masalah."
+    }
+  ]
+}

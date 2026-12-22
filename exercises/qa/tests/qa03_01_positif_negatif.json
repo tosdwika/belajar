@@ -1,0 +1,48 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "positif"
+      ],
+      "saran": "Semua datanya benar."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "negatif"
+      ],
+      "saran": "Datanya sengaja dibuat salah."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "negatif"
+      ],
+      "saran": "Aplikasi seharusnya menolak ini."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "pass",
+        "lulus"
+      ],
+      "saran": "Bandingkan yang seharusnya dengan yang terjadi. Apakah sama?"
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "fail",
+        "gagal"
+      ],
+      "saran": "Bandingkan yang seharusnya dengan yang terjadi. Apakah sama?"
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "blocked"
+      ],
+      "saran": "Test-nya bahkan belum bisa dijalankan."
+    }
+  ]
+}

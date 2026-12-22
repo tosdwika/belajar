@@ -1,0 +1,20 @@
+// # Positif, negatif, Pass, Fail
+//
+// Untuk nomor 1 sampai 3, isi `positif` atau `negatif`.
+//
+// 1. Mendaftar dengan email yang formatnya benar dan password 10 karakter.
+// 2. Mendaftar dengan email tanpa tanda @.
+// 3. Mendaftar dengan email yang sudah dipakai orang lain.
+//
+// Untuk nomor 4 sampai 6, isi status test-nya: `pass`, `fail`, atau `blocked`.
+//
+// 4. Kamu mendaftar dengan email tanpa @. Seharusnya ditolak, dan aplikasi memang menolak.
+// 5. Kamu mendaftar dengan password 3 karakter. Seharusnya ditolak, tapi akunnya malah jadi.
+// 6. Kamu mau mengetes halaman profil, tapi server test sedang mati.
+
+1:
+2:
+3:
+4:
+5:
+6:

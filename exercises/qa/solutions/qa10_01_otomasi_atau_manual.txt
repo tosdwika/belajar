@@ -1,0 +1,6 @@
+1: otomasi
+2: manual
+3: otomasi
+4: manual
+impas: 30
+paling banyak: unit test

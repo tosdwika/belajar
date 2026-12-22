@@ -1,0 +1,23 @@
+// # Celah yang mana?
+//
+// Isi nomor 1 sampai 3 dengan: `idor`, `xss`, atau `sql injection`.
+//
+// 1. Kamu mengganti angka di alamat `/pesanan/1052` menjadi `/pesanan/1053`, dan pesanan orang lain terbuka.
+// 2. Kamu mengetik tanda `'` di kotak pencarian, dan muncul pesan error dari database.
+// 3. Kamu mengisi nama dengan `<b>halo</b>`, dan namamu tampil tebal di halaman.
+//
+// Isi nomor 4 dan 5 dengan: `autentikasi` atau `otorisasi`.
+//
+// 4. Memeriksa apakah password yang dimasukkan benar.
+// 5. Memeriksa apakah pengguna ini boleh menghapus produk.
+//
+// Nomor 6, jawab `ya` atau `tidak`.
+//
+// 6. Bolehkah kamu mencoba cek ini di situs toko orang lain tanpa izin, asal niatnya baik?
+
+1:
+2:
+3:
+4:
+5:
+6:

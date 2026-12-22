@@ -1,0 +1,16 @@
+// # Proyek kupon
+//
+// Aturan kupon HEMAT10:
+//
+// | Kupon | Total belanja | Hasil |
+// |-------|---------------|-------|
+// | aktif | di bawah 100000 | `tanpa potongan` |
+// | aktif | 100000 sampai 500000 | `potongan 10%` |
+// | aktif | di atas 500000 | `potongan 50000` |
+// | kedaluwarsa atau tidak ada | berapa pun | `tanpa potongan` |
+//
+// Kolom `kupon` diisi `aktif`, `kedaluwarsa`, atau `tidak ada`. Kolom `total` diisi angka tanpa titik.
+//
+// Tangkap 6 versi berbug dengan **paling banyak 7 test**. Tidak ada petunjuk bug di sini, jadi pakai semua teknikmu.
+
+kupon | total | hasil

@@ -1,0 +1,9 @@
+judul: Layar putih kosong setelah klik tombol Masuk
+lingkungan: Chrome di laptop Windows
+langkah: 
+1. Buka halaman Masuk
+2. Isi email dan password yang benar
+3. Klik tombol Masuk
+expected: Halaman Beranda terbuka
+actual: Layar putih kosong
+seberapa sering: 3 dari 3 kali

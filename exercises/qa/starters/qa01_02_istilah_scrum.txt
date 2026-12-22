@@ -1,0 +1,15 @@
+// # Acara apa ini?
+//
+// Isi dengan salah satu istilah: `sprint planning`, `daily`, `sprint review`, `retrospective`, atau `backlog`.
+//
+// 1. Tim berkumpul 15 menit setiap pagi dan saling memberi tahu hambatan.
+// 2. Tim memilih pekerjaan mana yang dikerjakan dua minggu ke depan.
+// 3. Tim membahas kenapa bug sering terlambat ditemukan, dan cara kerja apa yang harus diubah.
+// 4. Tim menunjukkan fitur kupon yang sudah jadi ke pemilik toko.
+// 5. Daftar semua pekerjaan yang menunggu giliran.
+
+1:
+2:
+3:
+4:
+5:

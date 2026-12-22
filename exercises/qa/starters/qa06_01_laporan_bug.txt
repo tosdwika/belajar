@@ -1,0 +1,14 @@
+// # Tulis laporan bug
+//
+// Kamu mengetes Toko Sinau dan mengalami ini:
+//
+// > Kamu membuka halaman Masuk di Chrome, di laptop Windows. Kamu mengetik email yang benar dan password yang benar, lalu mengklik tombol Masuk. Seharusnya halaman Beranda terbuka. Yang terjadi, layar menjadi putih kosong. Kamu mengulang 3 kali, dan selalu begitu.
+//
+// Ubah menjadi laporan bug. Untuk `langkah`, tulis minimal 3 baris.
+
+judul:
+lingkungan:
+langkah:
+expected:
+actual:
+seberapa sering:

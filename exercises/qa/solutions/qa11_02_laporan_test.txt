@@ -1,0 +1,5 @@
+dijalankan: 80
+kemajuan: 80%
+pass rate: 90%
+saran: tunda
+alasan: Pelanggan bisa ditagih dua kali, dan 20 test belum bisa dijalankan

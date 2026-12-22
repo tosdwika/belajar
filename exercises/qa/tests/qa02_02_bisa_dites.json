@@ -1,0 +1,56 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "kabur"
+      ],
+      "saran": "\"Cepat\" itu berapa detik?"
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "jelas"
+      ],
+      "saran": "Ada angkanya, jadi kamu tahu mana yang harus ditolak."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "kabur"
+      ],
+      "saran": "\"Wajar\" menurut siapa?"
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "jelas"
+      ],
+      "saran": "Jumlah percobaan dan lama terkunci sudah disebut."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "kabur"
+      ],
+      "saran": "Bagaimana cara membuktikan \"mudah\"?"
+    },
+    {
+      "kunci": "pertanyaan",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "?"
+        ],
+        [
+          "berapa",
+          "minimal",
+          "minimum",
+          "batas",
+          "paling sedikit"
+        ]
+      ],
+      "saran": "Tanyakan batasnya: \"banyak\" itu berapa? Jangan lupa tanda tanya."
+    }
+  ]
+}

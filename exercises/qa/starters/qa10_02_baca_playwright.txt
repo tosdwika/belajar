@@ -1,0 +1,26 @@
+// # Lengkapi test Playwright
+//
+// Test ini mencari teh di Toko Sinau. Empat bagian dihapus dan diganti nomor:
+//
+// ```typescript
+// test('mencari teh menampilkan Teh Melati', async ({ page }) => {
+//   await page.__1__('https://toko.example.com');
+//   await page.getByLabel('Cari produk').__2__('teh');
+//   await page.getByRole('button', { name: 'Cari' }).__3__();
+//
+//   await __4__(page.getByText('Teh Melati')).toBeVisible();
+// });
+// ```
+//
+// Isi nomor 1 sampai 4 dengan kata yang hilang, tanpa tanda kurung.
+//
+// Nomor 5: mana cara memilih tombol yang lebih awet, `a` atau `b`?
+//
+// - a: `page.locator('div > div:nth-child(3) > button')`
+// - b: `page.getByRole('button', { name: 'Cari' })`
+
+1:
+2:
+3:
+4:
+5:

@@ -1,0 +1,20 @@
+// # Otomasi atau manual?
+//
+// Isi nomor 1 sampai 4 dengan `otomasi` atau `manual`.
+//
+// 1. Mengecek login, keranjang, dan pembayaran setiap kali ada versi baru, dua kali seminggu.
+// 2. Menilai apakah halaman depan yang baru terasa nyaman dilihat.
+// 3. Mengecek hitungan pajak untuk 300 kombinasi harga.
+// 4. Menjelajahi fitur yang tampilannya masih berubah setiap hari.
+//
+// Lalu hitung:
+//
+// - `impas`: test manual butuh 5 menit, membuat otomatisnya butuh 150 menit. Setelah berapa kali diulang baru impas?
+// - `paling banyak`: di piramida test, jenis apa yang jumlahnya paling banyak?
+
+1:
+2:
+3:
+4:
+impas:
+paling banyak:

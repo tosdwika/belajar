@@ -1,0 +1,22 @@
+// # Kode status yang tepat
+//
+// Tulis kode status yang **seharusnya** dijawab server. Pakai tabel di pelajaran.
+//
+// 1. `GET /produk` berhasil menampilkan daftar produk.
+// 2. `POST /pesanan` berhasil membuat pesanan baru.
+// 3. `GET /pesanan` dikirim tanpa login.
+// 4. Pelanggan biasa yang sudah login mencoba `DELETE /produk/7`, padahal hanya admin yang boleh.
+// 5. `GET /produk/99999`, padahal produknya tidak ada.
+// 6. `POST /pesanan` dengan jumlah berisi huruf.
+//
+// Nomor 7, jawab `ya` atau `tidak`.
+//
+// 7. Untuk nomor 6, server menjawab `500`. Apakah itu bug?
+
+1:
+2:
+3:
+4:
+5:
+6:
+7:

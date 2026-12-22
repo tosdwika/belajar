@@ -1,0 +1,13 @@
+// # Level test yang mana?
+//
+// Isi dengan salah satu: `unit`, `integration`, `system`, atau `acceptance`.
+//
+// 1. Programmer mengetes satu fungsi yang menghitung pajak.
+// 2. Pemilik toko mencoba aplikasi yang sudah jadi, lalu menyetujui untuk dirilis.
+// 3. QA mencoba alur lengkap: cari barang, masukkan keranjang, bayar, terima email.
+// 4. Tim memeriksa apakah halaman pembayaran bisa bicara dengan layanan bank.
+
+1:
+2:
+3:
+4:

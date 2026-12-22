@@ -1,0 +1,53 @@
+{
+  "isian": [
+    {
+      "kunci": "given",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "stok",
+          "persediaan"
+        ],
+        [
+          "0",
+          "nol",
+          "habis",
+          "kosong"
+        ]
+      ],
+      "saran": "Tulis keadaan awalnya: berapa stok kopi?"
+    },
+    {
+      "kunci": "when",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "buka",
+          "lihat",
+          "melihat",
+          "kunjungi",
+          "masuk"
+        ]
+      ],
+      "saran": "Tulis apa yang dilakukan pelanggan."
+    },
+    {
+      "kunci": "then",
+      "min_kata": 5,
+      "mengandung": [
+        [
+          "stok habis"
+        ],
+        [
+          "tombol"
+        ],
+        [
+          "tidak",
+          "nonaktif",
+          "mati"
+        ]
+      ],
+      "saran": "Tulis dua hasilnya: tulisan yang muncul, dan keadaan tombol Beli."
+    }
+  ]
+}

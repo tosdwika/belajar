@@ -1,0 +1,11 @@
+// # Tulis Given, When, Then
+//
+// User story: *Sebagai pelanggan, saya ingin tahu kalau stok habis, supaya tidak menunggu barang yang tidak ada.*
+//
+// Aturan dari pemilik toko: kalau stok kopi **0**, lalu pelanggan membuka halaman kopi, maka muncul tulisan **"Stok habis"** dan tombol Beli **tidak bisa diklik**.
+//
+// Tulis ulang aturan itu dengan pola Given, When, Then, memakai kalimatmu sendiri.
+
+given:
+when:
+then:

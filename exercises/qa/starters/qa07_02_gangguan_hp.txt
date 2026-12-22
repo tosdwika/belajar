@@ -1,0 +1,20 @@
+// # Gangguan di HP
+//
+// Cocokkan setiap bug dengan hal yang lupa dites. Isi dengan salah satu: `gangguan`, `jaringan`, `izin`, `putar layar`, atau `pembaruan`.
+//
+// 1. Alamat yang sudah diketik hilang saat HP dimiringkan.
+// 2. Setelah memasang versi baru, semua barang di keranjang lama hilang.
+// 3. Aplikasi tertutup sendiri kalau pengguna menolak akses kamera.
+// 4. Ada telepon masuk saat membayar. Setelah kembali, halaman pembayaran macet.
+// 5. Pesanan terkirim dua kali saat HP berpindah dari WiFi ke data seluler.
+//
+// Nomor 6, isi `emulator` atau `hp asli`.
+//
+// 6. Kamu mau tahu seberapa cepat baterai habis saat aplikasi dipakai 1 jam.
+
+1:
+2:
+3:
+4:
+5:
+6:

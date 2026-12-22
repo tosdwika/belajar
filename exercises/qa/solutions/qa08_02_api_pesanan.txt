@@ -1,0 +1,7 @@
+token | produk | jumlah | hasil
+ada | ada | 2 | 201
+tidak | ada | 2 | 401
+ada | ada | 0 | 400
+ada | ada | -1 | 400
+ada | tidak ada | 1 | 404
+tidak | tidak ada | 1 | 401

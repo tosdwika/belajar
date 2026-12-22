@@ -1,0 +1,8 @@
+jumlah | hasil
+5 | diterima
+(kosong) | ditolak
+0 | ditolak
+-1 | ditolak
+dua | ditolak
+1.5 | ditolak
+100 | ditolak

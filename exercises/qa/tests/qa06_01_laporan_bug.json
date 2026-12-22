@@ -1,0 +1,83 @@
+{
+  "isian": [
+    {
+      "kunci": "judul",
+      "min_kata": 5,
+      "mengandung": [
+        [
+          "putih",
+          "kosong",
+          "blank"
+        ],
+        [
+          "masuk",
+          "login"
+        ]
+      ],
+      "saran": "Judul minimal 5 kata. Sebutkan apa yang terjadi (layarnya jadi apa?) dan kapan terjadinya."
+    },
+    {
+      "kunci": "lingkungan",
+      "mengandung": [
+        [
+          "chrome"
+        ],
+        [
+          "windows"
+        ]
+      ],
+      "saran": "Sebutkan browser dan sistem laptopnya."
+    },
+    {
+      "kunci": "langkah",
+      "min_baris": 3,
+      "mengandung": [
+        [
+          "buka"
+        ],
+        [
+          "password",
+          "kata sandi"
+        ],
+        [
+          "klik",
+          "tekan"
+        ]
+      ],
+      "saran": "Minimal 3 baris: buka apa, isi apa, klik apa."
+    },
+    {
+      "kunci": "expected",
+      "min_kata": 2,
+      "mengandung": [
+        [
+          "beranda"
+        ]
+      ],
+      "saran": "Halaman apa yang seharusnya terbuka?"
+    },
+    {
+      "kunci": "actual",
+      "min_kata": 2,
+      "mengandung": [
+        [
+          "putih",
+          "kosong",
+          "blank"
+        ]
+      ],
+      "saran": "Apa yang benar-benar terlihat di layar?"
+    },
+    {
+      "kunci": "seberapa sering",
+      "mengandung": [
+        [
+          "3",
+          "tiga",
+          "selalu"
+        ]
+      ],
+      "saran": "Berapa kali kamu mencoba, dan berapa kali bug-nya muncul?"
+    }
+  ]
+}

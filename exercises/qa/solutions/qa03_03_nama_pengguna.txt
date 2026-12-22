@@ -1,0 +1,5 @@
+pengguna | hasil
+budisantoso | diterima
+budi santo | ditolak
+(kosong) | ditolak
+budisantosojaya | ditolak

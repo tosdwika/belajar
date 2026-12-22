@@ -1,0 +1,15 @@
+// # Status apa sekarang?
+//
+// Isi dengan salah satu status: `new`, `in progress`, `fixed`, `closed`, `reopened`, atau `duplicate`.
+//
+// 1. Kamu baru saja mengirim laporan bug, dan belum ada yang melihatnya.
+// 2. Programmer selesai memperbaiki, dan sekarang giliranmu mengecek.
+// 3. Kamu mengecek, dan bug-nya masih muncul.
+// 4. Kamu mengecek lagi setelah perbaikan kedua. Bug-nya hilang, dan fitur di sekitarnya aman.
+// 5. Ternyata bug yang kamu laporkan sudah dilaporkan Sari kemarin.
+
+1:
+2:
+3:
+4:
+5:

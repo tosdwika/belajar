@@ -1,0 +1,5 @@
+1: daily
+2: sprint planning
+3: retrospective
+4: sprint review
+5: backlog

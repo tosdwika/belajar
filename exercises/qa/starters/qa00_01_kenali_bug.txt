@@ -1,0 +1,18 @@
+// # Error, defect, atau failure?
+//
+// Isi setiap nomor dengan salah satu kata: `error`, `defect`, atau `failure`.
+//
+// 1. Programmer salah paham, mengira diskon member 5%, padahal 10%.
+// 2. Di dalam kode tertulis `diskon = 5`, tapi fitur itu belum pernah dijalankan.
+// 3. Pelanggan melihat total belanjanya salah di layar.
+//
+// Lalu baca kejadian ini: harga teh Rp15.000. Rina membeli 3, dan layar menampilkan total Rp30.000.
+//
+// - `expected`: berapa total yang seharusnya? Tulis angkanya saja, tanpa titik.
+// - `actual`: berapa total yang muncul? Tulis angkanya saja, tanpa titik.
+
+1:
+2:
+3:
+expected:
+actual:

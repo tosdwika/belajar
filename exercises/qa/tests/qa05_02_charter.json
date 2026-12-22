@@ -1,0 +1,51 @@
+{
+  "isian": [
+    {
+      "kunci": "jelajahi",
+      "mengandung": [
+        [
+          "foto",
+          "unggah",
+          "upload"
+        ]
+      ],
+      "saran": "Sebut nama fiturnya."
+    },
+    {
+      "kunci": "dengan",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "mb",
+          "besar",
+          "ukuran",
+          "pdf",
+          "gif",
+          "exe",
+          "txt",
+          "rusak",
+          "kosong",
+          "jenis",
+          "format",
+          "video",
+          "nama"
+        ]
+      ],
+      "saran": "File seperti apa yang mungkin membuat aplikasi bingung? Terlalu besar? Jenisnya salah?"
+    },
+    {
+      "kunci": "untuk menemukan",
+      "min_kata": 3,
+      "saran": "Tulis masalah yang kamu cari, minimal 3 kata."
+    },
+    {
+      "kunci": "waktu",
+      "jawaban": [
+        "45 menit",
+        "45",
+        "45 min"
+      ],
+      "saran": "Baca lagi petunjuknya: berapa menit yang kamu punya?"
+    }
+  ]
+}

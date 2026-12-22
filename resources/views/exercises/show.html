@@ -32,6 +32,8 @@
   <h2 id="result-title">Lulus</h2>
   {% if exercise.is_sql() %}
   <p>Hasil query-mu sama dengan yang diharapkan, dan latihan ini ditandai selesai di daftar pelajaran.</p>
+  {% else if exercise.is_qa() %}
+  <p>Semua yang diperiksa sudah benar, dan latihan ini ditandai selesai di daftar pelajaran.</p>
   {% else %}
   <p>Semua test berhasil. Kodemu sudah benar, dan latihan ini ditandai selesai di daftar pelajaran.</p>
   {% endif %}
@@ -45,6 +47,9 @@
   {% else %}
   <p>Query-mu belum bisa dijalankan. Baca pesannya di bawah, ubah kodenya, lalu cek lagi.</p>
   {% endif %}
+  {% else if exercise.is_qa() %}
+  <h2 id="result-title">Belum lulus</h2>
+  <p>Perbaiki yang bertanda "Belum", lalu cek lagi.</p>
   {% else if !result.failures.is_empty() %}
   <h2 id="result-title">Belum lulus</h2>
   <p>Kodemu sudah bisa jalan, tapi ada test yang belum lulus. Lihat penjelasan tiap test di bawah, ubah kodenya, lalu cek lagi.</p>
@@ -76,6 +81,17 @@
     {% let table = actual %}{% include "exercises/sql_table.html" %}
   </figure>
   {% endif %}
+  {% endif %}
+
+  {% if !result.qa.is_empty() %}
+  <ul class="qa-checks">
+    {% for check in result.qa %}
+    <li>
+      <span class="{% if check.ok %}done{% else %}qa-todo{% endif %}">{% if check.ok %}Benar{% else %}Belum{% endif %}</span>
+      <span><strong>{{ check.label }}</strong><br>{{ check.detail }}</span>
+    </li>
+    {% endfor %}
+  </ul>
   {% endif %}
 
   {% for failure in result.failures %}
@@ -136,23 +152,23 @@
 </section>
 {% else %}
 <form id="check-form" class="exercise-form" method="post" action="{{ exercise.url() }}/check">
-  <label for="code">Kode kamu</label>
+  <label for="code">{% if exercise.is_qa() %}Jawabanmu{% else %}Kode kamu{% endif %}</label>
   {% if let Some(error) = error %}
   <p class="field-error" id="code-error">{{ error }}</p>
   {% endif %}
   <textarea id="code" name="code" rows="16" spellcheck="false" autocapitalize="off" autocomplete="off"
     {% if error.is_some() %}aria-invalid="true" aria-describedby="code-error code-help"{% else %}aria-describedby="code-help"{% endif %}>{{ code }}</textarea>
-  <p class="muted field-help" id="code-help">Tombol Tab pindah ke tombol berikutnya. Untuk indentasi, pakai spasi.</p>
+  <p class="muted field-help" id="code-help">Tombol Tab pindah ke tombol berikutnya.{% if !exercise.is_qa() %} Untuk indentasi, pakai spasi.{% endif %}</p>
 
   <div class="form-actions">
     <button type="submit" class="button">Cek jawaban</button>
-    <button type="submit" class="button-secondary" form="reset-form">Kembalikan kode awal</button>
+    <button type="submit" class="button-secondary" form="reset-form">{% if exercise.is_qa() %}Ulangi dari awal{% else %}Kembalikan kode awal{% endif %}</button>
   </div>
   <p class="muted" id="check-status" role="status"></p>
 </form>
 
 <form id="reset-form" method="post" action="{{ exercise.url() }}/reset"
-  onsubmit="return confirm('Kode kamu akan diganti dengan kode awal. Lanjutkan?')"></form>
+  onsubmit="return confirm('{% if exercise.is_qa() %}Jawabanmu akan dihapus dan diganti dengan format awal.{% else %}Kode kamu akan diganti dengan kode awal.{% endif %} Lanjutkan?')"></form>
 
 <script>
   const checkButton = document.querySelector('#check-form .button');
@@ -160,7 +176,7 @@
   document.getElementById('check-form').addEventListener('submit', () => {
     checkButton.disabled = true;
     checkButton.textContent = 'Sedang dicek...';
-    checkStatus.textContent = {% if exercise.is_sql() %}'Query-mu sedang dijalankan di data contoh.'{% else %}
+    checkStatus.textContent = {% if exercise.is_sql() %}'Query-mu sedang dijalankan di data contoh.'{% else if exercise.is_qa() %}'Jawabanmu sedang diperiksa.'{% else %}
       'Kodemu sedang di-compile dan dites. Cek pertama bisa sampai sekitar 1 menit, cek berikutnya jauh lebih cepat.'{% endif %};
   });
   // Kembali lewat tombol Back bisa memulihkan halaman dari cache dalam keadaan "Sedang dicek...".

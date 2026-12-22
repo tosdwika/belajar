@@ -1,0 +1,47 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "daily",
+        "daily scrum",
+        "daily standup",
+        "daily stand-up"
+      ],
+      "saran": "Petunjuknya: setiap hari."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "sprint planning",
+        "planning"
+      ],
+      "saran": "Ini rapat memilih dan merencanakan pekerjaan."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "retrospective",
+        "sprint retrospective",
+        "retro"
+      ],
+      "saran": "Yang dibahas cara kerja tim, bukan fiturnya."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "sprint review",
+        "review"
+      ],
+      "saran": "Yang ditunjukkan hasil kerjanya."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "backlog",
+        "product backlog"
+      ],
+      "saran": "Ini nama daftar, bukan nama rapat."
+    }
+  ]
+}

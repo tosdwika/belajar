@@ -1,0 +1,38 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "unit",
+        "unit test",
+        "component"
+      ],
+      "saran": "Yang dites hanya satu potongan kecil."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "acceptance",
+        "acceptance test",
+        "uat"
+      ],
+      "saran": "Yang mencoba adalah pengguna atau klien, dan ia yang memutuskan menerima."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "system",
+        "system test"
+      ],
+      "saran": "Yang dites seluruh aplikasi dari awal sampai akhir."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "integration",
+        "integration test"
+      ],
+      "saran": "Yang dites hubungan antara dua bagian."
+    }
+  ]
+}

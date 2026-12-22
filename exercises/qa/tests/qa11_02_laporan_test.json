@@ -1,0 +1,51 @@
+{
+  "isian": [
+    {
+      "kunci": "dijalankan",
+      "jawaban": [
+        "80",
+        "80 test"
+      ],
+      "saran": "Jumlahkan Pass dan Fail."
+    },
+    {
+      "kunci": "kemajuan",
+      "jawaban": [
+        "80%",
+        "80",
+        "80 persen"
+      ],
+      "saran": "Dijalankan dibagi rencana, dikali 100."
+    },
+    {
+      "kunci": "pass rate",
+      "jawaban": [
+        "90%",
+        "90",
+        "90 persen"
+      ],
+      "saran": "72 dibagi 80, dikali 100."
+    },
+    {
+      "kunci": "saran",
+      "jawaban": [
+        "tunda"
+      ],
+      "saran": "Apakah kamu mau memakai toko yang bisa menagih dua kali?"
+    },
+    {
+      "kunci": "alasan",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "tagih",
+          "dua kali",
+          "blocked",
+          "belum dites",
+          "belum dijalankan"
+        ]
+      ],
+      "saran": "Sebutkan bug yang paling berbahaya, atau test yang belum bisa dijalankan."
+    }
+  ]
+}

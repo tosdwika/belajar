@@ -1,0 +1,7 @@
+judul: Menambahkan satu barang ke keranjang
+precondition: Pelanggan sudah login dan stok Teh Melati tersedia
+langkah: 
+1. Buka halaman produk Teh Melati
+2. Klik tombol Tambah ke Keranjang
+3. Buka halaman Keranjang
+expected: Keranjang menampilkan 1 barang Teh Melati dengan total Rp15.000

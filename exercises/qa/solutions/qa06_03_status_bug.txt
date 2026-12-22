@@ -1,0 +1,5 @@
+1: new
+2: fixed
+3: reopened
+4: closed
+5: duplicate

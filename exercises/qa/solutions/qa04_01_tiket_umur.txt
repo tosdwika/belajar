@@ -1,0 +1,7 @@
+umur | hasil
+2 | gratis
+8 | anak
+30 | dewasa
+70 | lansia
+-5 | ditolak
+500 | ditolak

@@ -15,13 +15,19 @@ use crate::app::support::markdown;
 /// exercises/sql/starters/<id>.sql  kode awal; komentar `--` di paling atas = judul + petunjuk
 /// exercises/sql/tests/<id>.sql     kunci jawaban; hasilnya dibandingkan dengan hasil kode siswa
 ///
-/// Kode pengguna disimpan di exercises/work/<id>.rs atau .sql (tidak masuk git).
+/// Latihan QA = tiga file:
+/// exercises/qa/starters/<id>.txt   format jawaban; komentar `//` di paling atas = judul + petunjuk
+/// exercises/qa/tests/<id>.json     aturan pengecekan, lihat services/qa_runner.rs
+/// exercises/qa/solutions/<id>.txt  kunci jawaban
+///
+/// Jawaban pengguna disimpan di exercises/work/<id>.rs, .sql, atau .txt (tidak masuk git).
 pub const EXERCISES_DIR: &str = "exercises";
 
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub enum Kind {
     Rust,
     Sql,
+    Qa,
 }
 
 impl Kind {
@@ -29,6 +35,7 @@ impl Kind {
         match self {
             Kind::Rust => Path::new(EXERCISES_DIR).join("starters"),
             Kind::Sql => Path::new(EXERCISES_DIR).join("sql").join("starters"),
+            Kind::Qa => Path::new(EXERCISES_DIR).join("qa").join("starters"),
         }
     }
 
@@ -36,12 +43,13 @@ impl Kind {
         match self {
             Kind::Rust => "rs",
             Kind::Sql => "sql",
+            Kind::Qa => "txt",
         }
     }
 
     fn comment(self) -> &'static str {
         match self {
-            Kind::Rust => "//",
+            Kind::Rust | Kind::Qa => "//",
             Kind::Sql => "--",
         }
     }
@@ -59,7 +67,7 @@ impl Exercise {
     pub async fn all() -> anyhow::Result<Vec<Exercise>> {
         let mut exercises = Vec::new();
 
-        for kind in [Kind::Rust, Kind::Sql] {
+        for kind in [Kind::Rust, Kind::Sql, Kind::Qa] {
             for file in sorted_entries(&kind.starters_dir()).await? {
                 if !has_extension(&file, kind.extension()) {
                     continue;
@@ -102,6 +110,10 @@ impl Exercise {
 
     pub fn is_sql(&self) -> bool {
         self.kind == Kind::Sql
+    }
+
+    pub fn is_qa(&self) -> bool {
+        self.kind == Kind::Qa
     }
 
     /// Kode terakhir yang disimpan pengguna, atau kode awal kalau belum pernah dicek.

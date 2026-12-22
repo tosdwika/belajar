@@ -1,0 +1,46 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "idor"
+      ],
+      "saran": "Server lupa memeriksa siapa pemilik datanya."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "sql injection"
+      ],
+      "saran": "Isianmu ikut terbaca oleh database."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "xss"
+      ],
+      "saran": "Isianmu ikut terbaca sebagai kode halaman."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "autentikasi"
+      ],
+      "saran": "Pertanyaannya: siapa kamu?"
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "otorisasi"
+      ],
+      "saran": "Pertanyaannya: apa yang boleh kamu lakukan?"
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Baca lagi aturan yang tidak boleh dilanggar."
+    }
+  ]
+}

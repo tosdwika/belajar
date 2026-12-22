@@ -1,0 +1,4 @@
+1: tinggi tinggi
+2: rendah tinggi
+3: tinggi rendah
+4: rendah rendah

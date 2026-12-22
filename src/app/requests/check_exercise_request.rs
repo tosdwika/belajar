@@ -11,10 +11,10 @@ impl CheckExerciseRequest {
     /// Pesan error untuk ditampilkan di bawah kotak kode, mirip `$errors` di Laravel.
     pub fn validate(&self) -> Result<(), String> {
         if self.code.trim().is_empty() {
-            return Err("Kodenya masih kosong. Tulis kodenya dulu, lalu cek lagi.".into());
+            return Err("Jawabannya masih kosong. Tulis dulu, lalu cek lagi.".into());
         }
         if self.code.len() > MAX_CODE_BYTES {
-            return Err("Kodenya terlalu panjang. Maksimal 64 KB.".into());
+            return Err("Jawabannya terlalu panjang. Maksimal 64 KB.".into());
         }
         Ok(())
     }

@@ -106,6 +106,7 @@ pub async fn run(exercise: &Exercise, code: &str) -> anyhow::Result<RunResult> {
         output,
         failures: Vec::new(),
         sql: Some(comparison),
+        qa: Vec::new(),
     })
 }
 

@@ -1,0 +1,18 @@
+// # Bisa dites atau tidak?
+//
+// Isi `jelas` kalau kalimatnya sudah bisa dites, atau `kabur` kalau masih harus ditanyakan.
+//
+// 1. Halaman produk harus terbuka dengan cepat.
+// 2. Password minimal 8 karakter dan mengandung minimal satu angka.
+// 3. Pengguna bisa mengunggah foto dengan ukuran yang wajar.
+// 4. Setelah 5 kali salah password, akun dikunci selama 15 menit.
+// 5. Tampilan harus mudah dipakai semua orang.
+//
+// Terakhir, baca kalimat ini: *"Belanja banyak dapat gratis ongkir."* Di bagian `pertanyaan`, tulis satu pertanyaan ke pemilik toko supaya kalimat itu bisa dites. Akhiri dengan tanda tanya.
+
+1:
+2:
+3:
+4:
+5:
+pertanyaan:

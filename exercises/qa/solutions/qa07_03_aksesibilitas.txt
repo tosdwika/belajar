@@ -1,0 +1,5 @@
+1: warna
+2: kontras
+3: keyboard
+4: alt text
+5: perbesar

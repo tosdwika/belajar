@@ -1,0 +1,50 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "otomasi",
+        "otomatis"
+      ],
+      "saran": "Diulang terus dengan langkah yang sama."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "manual"
+      ],
+      "saran": "\"Nyaman\" butuh penilaian manusia."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "otomasi",
+        "otomatis"
+      ],
+      "saran": "Banyak hitungan yang pasti jawabannya."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "manual"
+      ],
+      "saran": "Kalau diotomasi sekarang, besok sudah rusak."
+    },
+    {
+      "kunci": "impas",
+      "jawaban": [
+        "30",
+        "30 kali"
+      ],
+      "saran": "150 dibagi 5."
+    },
+    {
+      "kunci": "paling banyak",
+      "jawaban": [
+        "unit test",
+        "unit"
+      ],
+      "saran": "Lihat lapisan paling bawah."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "isian": [
+    {
+      "kunci": "jumlah cabang",
+      "jawaban": [
+        "4",
+        "empat"
+      ],
+      "saran": "Setiap \"jika\" punya dua cabang: ya dan tidak."
+    },
+    {
+      "kunci": "test statement",
+      "jawaban": [
+        "1",
+        "satu"
+      ],
+      "saran": "Bisakah satu pelanggan memenuhi kedua syarat sekaligus?"
+    },
+    {
+      "kunci": "test branch",
+      "jawaban": [
+        "2",
+        "dua"
+      ],
+      "saran": "Satu test untuk \"ya, ya\". Lalu apa yang kurang?"
+    }
+  ]
+}

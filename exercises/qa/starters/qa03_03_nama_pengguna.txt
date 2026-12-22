@@ -1,0 +1,13 @@
+// # Berburu bug di nama pengguna
+//
+// Aturan nama pengguna:
+//
+// - Panjangnya **5 sampai 12** karakter.
+// - Tidak boleh ada **spasi**.
+//
+// Kolom `hasil` diisi `diterima` atau `ditolak`. Ada 4 versi aplikasi yang punya bug. Tulis daftar test yang menangkap semuanya.
+//
+// Ingat: setiap data cukup punya satu kesalahan. Isian kosong ditulis `(kosong)`.
+
+pengguna | hasil
+budisantoso | diterima

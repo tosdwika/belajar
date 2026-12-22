@@ -1,0 +1,30 @@
+// # Baca hasil pemeriksaan data
+//
+// Kamu menjalankan tiga query pemeriksaan di database test.
+//
+// Query A, mencari email ganda, menghasilkan:
+//
+// | email | jumlah |
+// |-------|--------|
+// | rina@example.com | 3 |
+//
+// Query B, mencari stok minus, menghasilkan **0 baris**.
+//
+// Query C, mencari pesanan tanpa pelanggan, menghasilkan:
+//
+// | id |
+// |----|
+// | 88 |
+// | 91 |
+//
+// Jawab:
+//
+// - `query A`, `query B`, `query C`: isi `aman` atau `masalah`.
+// - `akun rina`: berapa kali email Rina terdaftar? Tulis angkanya.
+// - `perintah`: untuk memeriksa data, perintah SQL apa yang cukup dipakai? Satu kata.
+
+query A:
+query B:
+query C:
+akun rina:
+perintah:

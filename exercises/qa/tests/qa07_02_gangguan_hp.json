@@ -1,0 +1,47 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "putar layar"
+      ],
+      "saran": "Apa yang terjadi pada layar saat HP dimiringkan?"
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "pembaruan",
+        "update"
+      ],
+      "saran": "Masalahnya muncul setelah memasang versi baru."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "izin"
+      ],
+      "saran": "Pengguna menolak memberi akses."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "gangguan"
+      ],
+      "saran": "Ada kejadian lain yang menyela."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "jaringan"
+      ],
+      "saran": "Yang berubah adalah koneksi internetnya."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "hp asli"
+      ],
+      "saran": "Apakah HP tiruan di komputer punya baterai sungguhan?"
+    }
+  ]
+}

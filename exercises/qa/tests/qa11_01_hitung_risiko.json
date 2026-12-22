@@ -1,0 +1,55 @@
+{
+  "isian": [
+    {
+      "kunci": "foto",
+      "jawaban": [
+        "4"
+      ],
+      "saran": "4 x 1"
+    },
+    {
+      "kunci": "pembayaran",
+      "jawaban": [
+        "15"
+      ],
+      "saran": "3 x 5"
+    },
+    {
+      "kunci": "pencarian",
+      "jawaban": [
+        "12"
+      ],
+      "saran": "4 x 3"
+    },
+    {
+      "kunci": "syarat",
+      "jawaban": [
+        "2"
+      ],
+      "saran": "1 x 2"
+    },
+    {
+      "kunci": "pertama",
+      "jawaban": [
+        "pembayaran"
+      ],
+      "saran": "Pilih yang nilai risikonya paling besar."
+    },
+    {
+      "kunci": "smoke test lulus sebelum mulai",
+      "jawaban": [
+        "entry",
+        "entry criteria"
+      ],
+      "saran": "Ini syarat untuk mulai atau untuk selesai?"
+    },
+    {
+      "kunci": "tidak ada bug parah yang terbuka",
+      "jawaban": [
+        "exit",
+        "exit criteria"
+      ],
+      "saran": "Ini syarat untuk mulai atau untuk selesai?"
+    }
+  ]
+}

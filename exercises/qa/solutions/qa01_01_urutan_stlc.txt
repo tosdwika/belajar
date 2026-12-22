@@ -1,0 +1,6 @@
+langkah 1: b
+langkah 2: e
+langkah 3: d
+langkah 4: f
+langkah 5: a
+langkah 6: c

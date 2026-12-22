@@ -1,0 +1,3 @@
+given: stok kopi adalah 0
+when: pelanggan membuka halaman kopi
+then: muncul tulisan "Stok habis" dan tombol Beli tidak bisa diklik

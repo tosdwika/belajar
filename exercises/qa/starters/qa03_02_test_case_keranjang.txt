@@ -1,0 +1,17 @@
+// # Tulis test case keranjang
+//
+// Tulis satu test case untuk aturan ini:
+//
+// > Pelanggan yang sudah login bisa menambahkan Teh Melati (Rp15.000) ke keranjang. Setelah itu keranjang menampilkan 1 barang dengan total Rp15.000.
+//
+// - `judul`: apa yang dites, minimal 4 kata.
+// - `precondition`: keadaan yang harus siap sebelum mulai.
+// - `langkah`: minimal 3 langkah. Tulis di baris baru, satu langkah satu baris.
+// - `expected`: hasil yang bisa dilihat, termasuk totalnya.
+//
+// Isian yang panjang boleh dilanjutkan di baris bawahnya. Sinau memeriksa kelengkapannya, bukan gaya bahasanya.
+
+judul:
+precondition:
+langkah:
+expected:

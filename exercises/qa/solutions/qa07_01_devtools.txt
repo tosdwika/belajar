@@ -1,0 +1,5 @@
+1: network
+2: console
+3: application
+4: elements
+5: tidak

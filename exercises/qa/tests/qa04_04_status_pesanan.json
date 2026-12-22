@@ -1,0 +1,60 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "status",
+        "pilihan": [
+          "baru",
+          "dibayar",
+          "dikirim",
+          "selesai",
+          "batal"
+        ]
+      },
+      {
+        "nama": "aksi",
+        "pilihan": [
+          "bayar",
+          "kirim",
+          "terima",
+          "batalkan"
+        ]
+      }
+    ],
+    "hasil": [
+      "dibayar",
+      "dikirim",
+      "selesai",
+      "batal",
+      "ditolak"
+    ],
+    "aturan": "CASE  WHEN status = 'baru' AND aksi = 'bayar' THEN 'dibayar' WHEN status = 'dibayar' AND aksi = 'kirim' THEN 'dikirim' WHEN status = 'dikirim' AND aksi = 'terima' THEN 'selesai' WHEN status IN ('baru', 'dibayar') AND aksi = 'batalkan' THEN 'batal' ELSE 'ditolak' END",
+    "bug": [
+      {
+        "nama": "Pesanan yang sudah dikirim masih bisa dibatalkan.",
+        "aturan": "CASE WHEN status = 'dikirim' AND aksi = 'batalkan' THEN 'batal' WHEN status = 'baru' AND aksi = 'bayar' THEN 'dibayar' WHEN status = 'dibayar' AND aksi = 'kirim' THEN 'dikirim' WHEN status = 'dikirim' AND aksi = 'terima' THEN 'selesai' WHEN status IN ('baru', 'dibayar') AND aksi = 'batalkan' THEN 'batal' ELSE 'ditolak' END",
+        "saran": "Bagaimana kalau pelanggan membatalkan saat paket sudah di jalan?"
+      },
+      {
+        "nama": "Pesanan bisa dikirim sebelum dibayar.",
+        "aturan": "CASE WHEN status = 'baru' AND aksi = 'kirim' THEN 'dikirim' WHEN status = 'baru' AND aksi = 'bayar' THEN 'dibayar' WHEN status = 'dibayar' AND aksi = 'kirim' THEN 'dikirim' WHEN status = 'dikirim' AND aksi = 'terima' THEN 'selesai' WHEN status IN ('baru', 'dibayar') AND aksi = 'batalkan' THEN 'batal' ELSE 'ditolak' END",
+        "saran": "Bisakah barang dikirim padahal belum ada uangnya?"
+      },
+      {
+        "nama": "Pesanan yang sudah dibayar tidak bisa dibatalkan.",
+        "aturan": "CASE WHEN status = 'dibayar' AND aksi = 'batalkan' THEN 'ditolak' WHEN status = 'baru' AND aksi = 'bayar' THEN 'dibayar' WHEN status = 'dibayar' AND aksi = 'kirim' THEN 'dikirim' WHEN status = 'dikirim' AND aksi = 'terima' THEN 'selesai' WHEN status IN ('baru', 'dibayar') AND aksi = 'batalkan' THEN 'batal' ELSE 'ditolak' END",
+        "saran": "Ada jalur yang boleh yang belum kamu coba. Cocokkan lagi dengan tabel."
+      },
+      {
+        "nama": "Pesanan yang batal masih bisa dibayar.",
+        "aturan": "CASE WHEN status = 'batal' AND aksi = 'bayar' THEN 'dibayar' WHEN status = 'baru' AND aksi = 'bayar' THEN 'dibayar' WHEN status = 'dibayar' AND aksi = 'kirim' THEN 'dikirim' WHEN status = 'dikirim' AND aksi = 'terima' THEN 'selesai' WHEN status IN ('baru', 'dibayar') AND aksi = 'batalkan' THEN 'batal' ELSE 'ditolak' END",
+        "saran": "Pesanan yang sudah batal seharusnya tidak bisa diapa-apakan lagi."
+      },
+      {
+        "nama": "Pesanan bisa dibayar dua kali.",
+        "aturan": "CASE WHEN status = 'dibayar' AND aksi = 'bayar' THEN 'dibayar' WHEN status = 'baru' AND aksi = 'bayar' THEN 'dibayar' WHEN status = 'dibayar' AND aksi = 'kirim' THEN 'dikirim' WHEN status = 'dikirim' AND aksi = 'terima' THEN 'selesai' WHEN status IN ('baru', 'dibayar') AND aksi = 'batalkan' THEN 'batal' ELSE 'ditolak' END",
+        "saran": "Bagaimana kalau tombol Bayar ditekan lagi?"
+      }
+    ]
+  }
+}
