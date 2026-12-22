@@ -1,0 +1,46 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "baik"
+      ],
+      "saran": "Jelas, satu hal, dan bisa dijawab langsung."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "buruk"
+      ],
+      "saran": "Apa arti \"bagus\"? Terlalu umum."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "baik"
+      ],
+      "saran": "Jelas, satu hal, dan bisa dijawab langsung."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "buruk"
+      ],
+      "saran": "Ini syarat mulai, jadi tempatnya di rencana test."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "buruk"
+      ],
+      "saran": "Kalau sudah dicek alat, manusia tidak perlu mengulang."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Apa yang terjadi kalau daftarnya terlalu panjang?"
+    }
+  ]
+}

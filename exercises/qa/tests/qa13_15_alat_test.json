@@ -1,0 +1,61 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "static testing"
+      ],
+      "saran": "Kata kuncinya: tanpa menjalankan."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "nonfungsional",
+        "non-fungsional"
+      ],
+      "saran": "Yang dites adalah kecepatan dan daya tahan."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "test management"
+      ],
+      "saran": "Kata kuncinya: mencatat dan mengatur."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "test execution"
+      ],
+      "saran": "Kata kuncinya: menjalankan."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "untung"
+      ],
+      "saran": "Mesin tidak pernah lelah atau lupa."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "risiko"
+      ],
+      "saran": "Apa akibatnya untuk jadwal?"
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "risiko"
+      ],
+      "saran": "Siapa yang memperbaiki alatnya nanti?"
+    },
+    {
+      "kunci": "8",
+      "jawaban": [
+        "untung"
+      ],
+      "saran": "Apakah ini membantu?"
+    }
+  ]
+}

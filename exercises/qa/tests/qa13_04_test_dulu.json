@@ -1,0 +1,46 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "tdd"
+      ],
+      "saran": "Yang dites potongan kode kecil."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "bdd"
+      ],
+      "saran": "Kata kuncinya: perilaku, dan kalimat biasa."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "atdd"
+      ],
+      "saran": "Kata kuncinya: acceptance criteria."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Kapan test-nya ditulis?"
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Siapa yang menilai dari sudut pandang pengguna?"
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Apa yang bisa diperiksa selain kode?"
+    }
+  ]
+}

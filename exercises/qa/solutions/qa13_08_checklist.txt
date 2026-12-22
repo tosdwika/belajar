@@ -1,0 +1,6 @@
+1: baik
+2: buruk
+3: baik
+4: buruk
+5: buruk
+6: tidak

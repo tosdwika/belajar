@@ -1,0 +1,9 @@
+1: inspection
+2: walkthrough
+3: informal
+4: technical review
+5: scribe
+6: moderator
+7: author
+8: review leader
+9: tidak

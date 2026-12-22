@@ -1,0 +1,18 @@
+// # Apa pemicunya?
+//
+// Isi nomor 1 sampai 4 dengan `modifikasi`, `migrasi`, atau `pensiun`.
+//
+// 1. Toko pindah dari server lama ke server baru.
+// 2. Aplikasi kasir lama dimatikan, tapi datanya harus disimpan 10 tahun.
+// 3. Bug pembayaran diperbaiki mendadak malam ini.
+// 4. Fitur kupon baru ditambahkan bulan depan sesuai jadwal.
+//
+// - `mendadak`: apa istilah untuk perbaikan mendadak seperti nomor 3?
+// - `ikut kena`: apa nama kegiatan mencari bagian mana saja yang ikut terdampak perubahan? Dua kata, bahasa Inggris.
+
+1:
+2:
+3:
+4:
+mendadak:
+ikut kena:

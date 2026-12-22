@@ -1,0 +1,29 @@
+// # Baca tabel traceability
+//
+// | Kebutuhan | Test case | Hasil |
+// |-----------|-----------|-------|
+// | K1 daftar akun | T1, T2 | Pass, Pass |
+// | K2 pencarian | T3 | Pass |
+// | K3 pembayaran | T4, T5 | Pass, Fail |
+// | K4 retur | | |
+//
+// - `belum dites`: kebutuhan mana yang belum punya test? Tulis kodenya.
+// - `cakupan`: berapa persen kebutuhan yang sudah punya test?
+// - `kena dampak`: aturan pencarian berubah. Test mana yang harus diperiksa lagi?
+// - `bermasalah`: kebutuhan mana yang punya test gagal?
+//
+// Lalu isi nama aktivitasnya: `planning`, `analysis`, `design`, `implementation`, `execution`, atau `completion`.
+//
+// 1. Menentukan **apa** yang perlu dites dari dokumen kebutuhan.
+// 2. Menulis test case, yaitu **bagaimana** mengetesnya.
+// 3. Menyiapkan data test dan menyusun jadwal menjalankannya.
+// 4. Membuat laporan akhir dan mencatat pelajaran.
+
+belum dites:
+cakupan:
+kena dampak:
+bermasalah:
+1:
+2:
+3:
+4:

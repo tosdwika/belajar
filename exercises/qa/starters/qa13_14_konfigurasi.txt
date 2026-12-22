@@ -1,0 +1,25 @@
+// # Versi dan laporan
+//
+// Isi nomor 1 dan 2 dengan `baseline` atau `configuration item`.
+//
+// 1. Versi yang sudah disetujui, dan hanya boleh diubah lewat proses resmi.
+// 2. Benda apa pun yang diberi nama unik dan nomor versi, misalnya data test.
+//
+// Isi nomor 3 sampai 5 dengan `progress` atau `completion`.
+//
+// 3. Laporan yang dikirim setiap sore selama testing.
+// 4. Laporan yang dibuat sekali, setelah proyek selesai.
+// 5. Laporan yang berisi rencana test untuk minggu depan.
+//
+// Isi nomor 6 dan 7 dengan `monitoring` atau `control`.
+//
+// 6. Mencatat bahwa baru 40% test yang selesai.
+// 7. Memutuskan mendahulukan test pembayaran karena waktunya mepet.
+
+1:
+2:
+3:
+4:
+5:
+6:
+7:

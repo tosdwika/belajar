@@ -1,0 +1,28 @@
+// # Susun urutan test
+//
+// Tulis urutan dengan koma. Contoh: `A, B, C, D`.
+//
+// **Soal 1.** Angka 1 berarti paling penting.
+//
+// | Test | Prioritas | Harus setelah |
+// |------|-----------|---------------|
+// | A bayar pesanan | 1 | C |
+// | B masuk akun | 2 | |
+// | C buat pesanan | 3 | |
+// | D ubah foto | 4 | |
+//
+// - `urutan 1`: dahulukan prioritas tertinggi, tapi hormati ketergantungannya.
+//
+// **Soal 2.** Pakai cakupan tambahan (*additional coverage*).
+//
+// | Test | Kebutuhan yang dicakup |
+// |------|------------------------|
+// | A | K1, K2, K3, K7 |
+// | B | K1, K2, K3 |
+// | C | K3, K4, K5 |
+// | D | K6 |
+//
+// - `urutan 2`: mulai dari yang mencakup paling banyak, lalu yang paling banyak menambah hal baru.
+
+urutan 1:
+urutan 2:

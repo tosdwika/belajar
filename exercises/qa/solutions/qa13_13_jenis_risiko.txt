@@ -1,0 +1,8 @@
+1: proyek
+2: produk
+3: proyek
+4: produk
+5: mitigasi
+6: menerima
+7: cadangan
+8: memindahkan

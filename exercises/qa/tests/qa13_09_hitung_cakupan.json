@@ -1,0 +1,66 @@
+{
+  "isian": [
+    {
+      "kunci": "partisi",
+      "jawaban": [
+        "75%",
+        "75",
+        "75 persen"
+      ],
+      "saran": "6 dibagi 8, dikali 100."
+    },
+    {
+      "kunci": "2-value",
+      "jawaban": [
+        "4",
+        "empat"
+      ],
+      "saran": "Ada dua batas. Setiap batas ditambah satu tetangga di seberangnya."
+    },
+    {
+      "kunci": "3-value",
+      "jawaban": [
+        "6",
+        "enam"
+      ],
+      "saran": "Ada dua batas. Setiap batas ditambah dua tetangga."
+    },
+    {
+      "kunci": "kotak",
+      "jawaban": [
+        "20"
+      ],
+      "saran": "Jumlah status dikali jumlah aksi."
+    },
+    {
+      "kunci": "invalid",
+      "jawaban": [
+        "15"
+      ],
+      "saran": "Semua kotak dikurangi yang boleh."
+    },
+    {
+      "kunci": "valid",
+      "jawaban": [
+        "80%",
+        "80",
+        "80 persen"
+      ],
+      "saran": "4 dibagi 5, dikali 100."
+    },
+    {
+      "kunci": "branch ke statement",
+      "jawaban": [
+        "ya"
+      ],
+      "saran": "Mana yang lebih kuat?"
+    },
+    {
+      "kunci": "statement ke branch",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Ingat \"jika\" yang tidak punya pasangan \"kalau tidak\"."
+    }
+  ]
+}

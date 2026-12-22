@@ -1,0 +1,84 @@
+// # Sepuluh soal campuran
+//
+// Isi setiap nomor dengan `a`, `b`, `c`, atau `d`.
+//
+// **1.** Sebuah bug sudah diperbaiki. Test apa yang memastikan fitur lain tidak ikut rusak?
+//
+// - a: confirmation testing
+// - b: regression testing
+// - c: usability testing
+// - d: static testing
+//
+// **2.** Mana yang hanya bisa ditemukan oleh static testing?
+//
+// - a: halaman lambat saat ramai
+// - b: tombol tidak merespons
+// - c: kode yang tidak akan pernah dijalankan
+// - d: aplikasi mati saat memori habis
+//
+// **3.** Diskon berlaku untuk pembelian 5 sampai 20 barang. Dengan 2-value boundary value analysis, nilai mana yang dites?
+//
+// - a: 5, 20
+// - b: 4, 5, 20, 21
+// - c: 4, 5, 6, 19, 20, 21
+// - d: 1, 10, 30
+//
+// **4.** a = 3, m = 6, b = 15. Berapa estimasi tiga titiknya?
+//
+// - a: 6
+// - b: 7
+// - c: 8
+// - d: 24
+//
+// **5.** Siapa yang memimpin walkthrough?
+//
+// - a: manager
+// - b: scribe
+// - c: author
+// - d: tester
+//
+// **6.** "Semua test prioritas tinggi sudah dijalankan" adalah contoh apa?
+//
+// - a: entry criteria
+// - b: exit criteria
+// - c: root cause
+// - d: baseline
+//
+// **7.** Mana yang termasuk risiko proyek?
+//
+// - a: hitungan pajak salah
+// - b: tampilan membingungkan
+// - c: jadwal pengiriman dari pemasok terlambat
+// - d: aplikasi lambat
+//
+// **8.** Test beban masuk ke kuadran mana?
+//
+// - a: Q1
+// - b: Q2
+// - c: Q3
+// - d: Q4
+//
+// **9.** Tim menguji ribuan kasus dan tidak menemukan bug. Kesimpulan mana yang benar?
+//
+// - a: aplikasinya pasti bebas bug
+// - b: kemungkinan masih ada bug berkurang, tapi tidak hilang
+// - c: testing-nya sia-sia
+// - d: aplikasinya pasti disukai pengguna
+//
+// **10.** Dua syarat ya/tidak dipakai di tabel keputusan, dan semua kombinasinya mungkin terjadi. Berapa test untuk cakupan 100%?
+//
+// - a: 2
+// - b: 3
+// - c: 4
+// - d: 8
+
+1:
+2:
+3:
+4:
+5:
+6:
+7:
+8:
+9:
+10:

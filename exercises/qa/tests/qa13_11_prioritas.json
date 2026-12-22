@@ -1,0 +1,22 @@
+{
+  "isian": [
+    {
+      "kunci": "urutan 1",
+      "jawaban": [
+        "C, A, B, D",
+        "C,A,B,D",
+        "C A B D"
+      ],
+      "saran": "A paling penting, tapi apa yang harus selesai sebelum A?"
+    },
+    {
+      "kunci": "urutan 2",
+      "jawaban": [
+        "A, C, D, B",
+        "A,C,D,B",
+        "A C D B"
+      ],
+      "saran": "Setelah A, coret K1, K2, K3, dan K7. Sekarang siapa yang masih punya kebutuhan baru?"
+    }
+  ]
+}

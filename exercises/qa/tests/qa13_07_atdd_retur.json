@@ -1,0 +1,57 @@
+{
+  "tabel": {
+    "kolom": [
+      {
+        "nama": "hari",
+        "angka": true
+      },
+      {
+        "nama": "dipakai",
+        "pilihan": [
+          "ya",
+          "tidak"
+        ]
+      },
+      {
+        "nama": "rusak",
+        "pilihan": [
+          "ya",
+          "tidak"
+        ]
+      }
+    ],
+    "hasil": [
+      "diterima",
+      "ditolak"
+    ],
+    "aturan": "CASE WHEN hari BETWEEN 0 AND 7 AND (dipakai = 'tidak' OR rusak = 'ya') THEN 'diterima' ELSE 'ditolak' END",
+    "bug": [
+      {
+        "nama": "Hari ke-7 sudah ditolak.",
+        "aturan": "CASE WHEN hari BETWEEN 0 AND 6 AND (dipakai = 'tidak' OR rusak = 'ya') THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Coba tepat di hari terakhir."
+      },
+      {
+        "nama": "Hari ke-8 masih diterima.",
+        "aturan": "CASE WHEN hari BETWEEN 0 AND 8 AND (dipakai = 'tidak' OR rusak = 'ya') THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Coba satu hari setelah batas, dengan barang yang belum dipakai."
+      },
+      {
+        "nama": "Barang yang sudah dipakai diterima walaupun tidak rusak.",
+        "aturan": "CASE WHEN hari BETWEEN 0 AND 7 THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Coba barang yang sudah dipakai dan tidak rusak."
+      },
+      {
+        "nama": "Barang rusak dari toko ditolak karena sudah dipakai.",
+        "aturan": "CASE WHEN hari BETWEEN 0 AND 7 AND dipakai = 'tidak' THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Coba barang rusak yang sudah dipakai."
+      },
+      {
+        "nama": "Barang rusak diterima kapan saja.",
+        "aturan": "CASE WHEN (hari BETWEEN 0 AND 7 AND dipakai = 'tidak') OR rusak = 'ya' THEN 'diterima' ELSE 'ditolak' END",
+        "saran": "Coba barang rusak yang dikembalikan jauh setelah batas."
+      }
+    ],
+    "maks_baris": 7
+  }
+}

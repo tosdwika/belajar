@@ -1,0 +1,6 @@
+rasio: 50
+ekstrapolasi: 22
+tiga titik: 8
+simpangan: 2
+1: wideband delphi
+2: wideband delphi

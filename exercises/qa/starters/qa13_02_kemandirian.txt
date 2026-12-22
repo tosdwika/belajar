@@ -1,0 +1,25 @@
+// # Seberapa mandiri?
+//
+// Isi nomor 1 sampai 4 dengan tingkat kemandirian: `tidak ada`, `sedikit`, `tinggi`, atau `sangat tinggi`.
+//
+// 1. Perusahaan lain disewa untuk mengetes aplikasimu.
+// 2. Programmer mengetes kodenya sendiri.
+// 3. Tim QA pusat di perusahaan yang sama mengetes hasil tim lain.
+// 4. Programmer lain di tim yang sama mengetes kode temannya.
+//
+// Isi nomor 5 dan 6 dengan peran: `test management` atau `testing`.
+//
+// 5. Menyusun rencana test dan memantau kemajuannya.
+// 6. Merancang dan menjalankan test case.
+//
+// Isi nomor 7 dengan `untung` atau `rugi`.
+//
+// 7. Tester yang sangat terpisah sulit berkomunikasi dengan programmer.
+
+1:
+2:
+3:
+4:
+5:
+6:
+7:

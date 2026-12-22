@@ -1,0 +1,6 @@
+1: tdd
+2: bdd
+3: atdd
+4: ya
+5: tidak
+6: ya

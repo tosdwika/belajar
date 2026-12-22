@@ -1,0 +1,74 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "Kata kuncinya: fitur lain."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "c"
+      ],
+      "saran": "Kalau tidak pernah dijalankan, bagaimana dynamic testing bisa memunculkannya?"
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "Dua batas, masing-masing dengan satu tetangga di luar."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "(3 + 4 x 6 + 15) dibagi 6."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "c"
+      ],
+      "saran": "Lihat ciri khas walkthrough di pelajaran review."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "Ini syarat untuk mulai atau untuk selesai?"
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "c"
+      ],
+      "saran": "Cari yang mengganggu pekerjaannya, bukan penggunanya."
+    },
+    {
+      "kunci": "8",
+      "jawaban": [
+        "d"
+      ],
+      "saran": "Teknologi, dan menilai hasil jadi."
+    },
+    {
+      "kunci": "9",
+      "jawaban": [
+        "b"
+      ],
+      "saran": "Ingat prinsip testing nomor 1."
+    },
+    {
+      "kunci": "10",
+      "jawaban": [
+        "c"
+      ],
+      "saran": "2 dikali 2."
+    }
+  ]
+}

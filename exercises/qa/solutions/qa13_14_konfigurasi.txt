@@ -1,0 +1,7 @@
+1: baseline
+2: configuration item
+3: progress
+4: completion
+5: progress
+6: monitoring
+7: control

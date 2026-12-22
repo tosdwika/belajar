@@ -1,0 +1,8 @@
+1: static testing
+2: nonfungsional
+3: test management
+4: test execution
+5: untung
+6: risiko
+7: risiko
+8: untung

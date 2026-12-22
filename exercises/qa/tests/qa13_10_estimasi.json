@@ -1,0 +1,52 @@
+{
+  "isian": [
+    {
+      "kunci": "rasio",
+      "jawaban": [
+        "50",
+        "50 hari"
+      ],
+      "saran": "200 dikali 1, dibagi 4."
+    },
+    {
+      "kunci": "ekstrapolasi",
+      "jawaban": [
+        "22",
+        "22 jam"
+      ],
+      "saran": "Jumlahkan ketiganya, lalu bagi 3."
+    },
+    {
+      "kunci": "tiga titik",
+      "jawaban": [
+        "8",
+        "8 jam"
+      ],
+      "saran": "(4 + 4 x 7 + 16) dibagi 6."
+    },
+    {
+      "kunci": "simpangan",
+      "jawaban": [
+        "2",
+        "2 jam"
+      ],
+      "saran": "(16 - 4) dibagi 6."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "wideband delphi",
+        "delphi"
+      ],
+      "saran": "Kata kuncinya: beberapa putaran sampai sepakat."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "wideband delphi",
+        "delphi"
+      ],
+      "saran": "Lihat teknik nomor 3 di pelajaran."
+    }
+  ]
+}

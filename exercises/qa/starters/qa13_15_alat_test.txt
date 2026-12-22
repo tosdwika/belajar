@@ -1,0 +1,24 @@
+// # Alat, untung, atau risiko?
+//
+// Isi nomor 1 sampai 4 dengan jenis alatnya: `test management`, `static testing`, `test execution`, atau `nonfungsional`.
+//
+// 1. Alat yang memeriksa kode tanpa menjalankannya.
+// 2. Alat yang mensimulasikan 1.000 pengguna sekaligus.
+// 3. Alat untuk mencatat kebutuhan, test case, dan bug.
+// 4. Playwright, yang menjalankan test di browser.
+//
+// Isi nomor 5 sampai 8 dengan `untung` atau `risiko`.
+//
+// 5. Test yang sama dijalankan dengan cara yang selalu sama.
+// 6. Tim lupa menghitung waktu untuk merawat script.
+// 7. Pembuat alatnya berhenti memberi dukungan.
+// 8. Tester punya lebih banyak waktu untuk merancang test yang dalam.
+
+1:
+2:
+3:
+4:
+5:
+6:
+7:
+8:

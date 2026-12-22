@@ -1,0 +1,53 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "sangat tinggi"
+      ],
+      "saran": "Testernya dari luar perusahaan."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "tidak ada"
+      ],
+      "saran": "Pembuat dan pengetesnya orang yang sama."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "tinggi"
+      ],
+      "saran": "Di luar tim, tapi masih satu perusahaan."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "sedikit"
+      ],
+      "saran": "Orangnya berbeda, tapi masih satu tim."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "test management"
+      ],
+      "saran": "Kata kuncinya: rencana dan memantau."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "testing"
+      ],
+      "saran": "Kata kuncinya: merancang dan menjalankan."
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "rugi"
+      ],
+      "saran": "Apakah ini membantu tim?"
+    }
+  ]
+}

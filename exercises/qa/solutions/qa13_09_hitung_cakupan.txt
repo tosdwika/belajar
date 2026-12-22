@@ -1,0 +1,8 @@
+partisi: 75%
+2-value: 4
+3-value: 6
+kotak: 20
+invalid: 15
+valid: 80%
+branch ke statement: ya
+statement ke branch: tidak

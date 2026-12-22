@@ -26,7 +26,7 @@ Rahasiakan data pribadi, dan jangan mengetes keamanan atau beban di situs orang 
 
 ## Tentang sertifikat
 
-Yang paling dikenal adalah **ISTQB Certified Tester Foundation Level (CTFL)**. Susunan materi ini mengacu pada bab-babnya, tapi tidak menggantikan silabus resmi. Kalau mau ikut ujian, baca silabus dan contoh soal gratis di istqb.org.
+Yang paling dikenal adalah **ISTQB Certified Tester Foundation Level (CTFL)**. Kalau mau ikut ujian, lanjutkan ke modul 13, lalu baca silabus dan contoh soal gratis di istqb.org. Kalau tidak, kamu boleh berhenti di sini.
 
 ## Tentang AI
 

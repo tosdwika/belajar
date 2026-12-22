@@ -1,0 +1,66 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "proyek"
+      ],
+      "saran": "Yang terganggu pekerjaannya."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "produk"
+      ],
+      "saran": "Yang terkena dampaknya pengguna."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "proyek"
+      ],
+      "saran": "Ini masalah pemasok."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "produk"
+      ],
+      "saran": "Yang terkena dampaknya pengguna."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "mitigasi",
+        "mitigation"
+      ],
+      "saran": "Tindakan ini mengurangi risikonya."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "menerima",
+        "accept",
+        "acceptance"
+      ],
+      "saran": "Risikonya dibiarkan dengan sadar."
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "cadangan",
+        "rencana cadangan",
+        "contingency"
+      ],
+      "saran": "Ini rencana kalau masalahnya benar-benar terjadi."
+    },
+    {
+      "kunci": "8",
+      "jawaban": [
+        "memindahkan",
+        "transfer"
+      ],
+      "saran": "Kerugiannya ditanggung pihak lain."
+    }
+  ]
+}

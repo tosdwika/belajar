@@ -1,0 +1,20 @@
+// # Butir checklist yang baik
+//
+// Isi `baik` kalau cocok menjadi butir checklist, atau `buruk` kalau tidak.
+//
+// 1. Apakah pesan error memberi tahu cara memperbaikinya?
+// 2. Apakah aplikasinya bagus?
+// 3. Apakah tombol Simpan tetap terlihat di layar HP?
+// 4. Apakah server test sudah terpasang sebelum testing dimulai?
+// 5. Apakah setiap baris kode paling panjang 100 karakter? (sudah diperiksa otomatis oleh alat)
+//
+// Jawab nomor 6 dengan `ya` atau `tidak`.
+//
+// 6. Checklist sebaiknya terus ditambah dan tidak pernah dikurangi?
+
+1:
+2:
+3:
+4:
+5:
+6:

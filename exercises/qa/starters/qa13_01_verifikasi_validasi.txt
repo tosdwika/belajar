@@ -1,0 +1,23 @@
+// # Verifikasi atau validasi?
+//
+// Isi nomor 1 sampai 3 dengan `verifikasi` atau `validasi`.
+//
+// 1. Dokumen meminta tombol berwarna hijau. Kamu mengecek apakah tombolnya hijau.
+// 2. Kamu meminta kasir sungguhan memakai aplikasi, untuk melihat apakah pekerjaannya jadi lebih mudah.
+// 3. Dokumen meminta password minimal 8 karakter. Kamu mencoba 7 karakter.
+//
+// Isi nomor 4 dan 5 dengan `testing` atau `debugging`.
+//
+// 4. Mencari baris kode yang membuat total salah, lalu memperbaikinya.
+// 5. Mencoba checkout dan menemukan bahwa totalnya salah.
+//
+// Isi nomor 6 dengan `root cause`, `error`, `defect`, atau `failure`.
+//
+// 6. Tim tidak pernah punya daftar aturan diskon yang tertulis, jadi salah paham terus berulang.
+
+1:
+2:
+3:
+4:
+5:
+6:

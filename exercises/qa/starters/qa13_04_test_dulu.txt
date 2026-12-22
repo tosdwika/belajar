@@ -1,0 +1,20 @@
+// # TDD, ATDD, atau BDD?
+//
+// Isi nomor 1 sampai 3 dengan `tdd`, `atdd`, atau `bdd`.
+//
+// 1. Programmer menulis unit test untuk satu fungsi, menulis kodenya sampai lulus, lalu merapikan.
+// 2. Perilaku aplikasi ditulis dengan kalimat Given-When-Then yang dibaca semua orang, lalu dijadikan test otomatis.
+// 3. Orang bisnis, programmer, dan tester menyepakati test dari acceptance criteria sebelum fitur dibuat.
+//
+// Jawab nomor 4 sampai 6 dengan `ya` atau `tidak`.
+//
+// 4. Apakah ketiganya termasuk shift left?
+// 5. Dengan DevOps, apakah test manual tidak dibutuhkan lagi?
+// 6. Di model waterfall, apakah tester sudah bisa bekerja sebelum kodenya jadi?
+
+1:
+2:
+3:
+4:
+5:
+6:

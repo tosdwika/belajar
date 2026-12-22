@@ -1,0 +1,15 @@
+// # ATDD pengembalian barang
+//
+// User story: *Sebagai pelanggan, saya ingin mengembalikan barang, supaya tidak rugi kalau salah beli.*
+//
+// Hasil kesepakatan tim, dalam bentuk aturan:
+//
+// - Barang bisa dikembalikan pada hari **0 sampai 7** setelah diterima. Hari ke-7 masih boleh.
+// - Barang **belum dipakai**.
+// - Kalau barangnya **rusak dari toko**, boleh dikembalikan walaupun sudah dipakai, tapi tetap paling lambat hari ke-7.
+//
+// Kolom `hari` diisi angka. Kolom `dipakai` dan `rusak` diisi `ya` atau `tidak`. Kolom `hasil` diisi `diterima` atau `ditolak`.
+//
+// Tulis test-nya sebelum kodenya dibuat: yang positif dulu, lalu yang negatif. Nanti ada 5 versi kode yang salah, dan **paling banyak 7 test**-mu harus menangkap semuanya.
+
+hari | dipakai | rusak | hasil

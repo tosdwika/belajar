@@ -1,0 +1,49 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "migrasi",
+        "upgrade"
+      ],
+      "saran": "Yang berubah adalah tempat aplikasinya berjalan."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "pensiun",
+        "retirement"
+      ],
+      "saran": "Aplikasinya tidak dipakai lagi."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "modifikasi"
+      ],
+      "saran": "Perbaikan bug mengubah aplikasinya."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "modifikasi"
+      ],
+      "saran": "Menambah fitur juga mengubah aplikasinya."
+    },
+    {
+      "kunci": "mendadak",
+      "jawaban": [
+        "hotfix",
+        "hot fix"
+      ],
+      "saran": "Lihat kalimat di bawah tabel pemicu."
+    },
+    {
+      "kunci": "ikut kena",
+      "jawaban": [
+        "impact analysis"
+      ],
+      "saran": "Artinya analisis dampak."
+    }
+  ]
+}

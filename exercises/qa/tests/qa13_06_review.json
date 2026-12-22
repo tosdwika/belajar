@@ -1,0 +1,72 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "inspection",
+        "inspeksi"
+      ],
+      "saran": "Kata kuncinya: paling resmi."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "walkthrough"
+      ],
+      "saran": "Kata kuncinya: dipimpin penulisnya."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "informal",
+        "informal review"
+      ],
+      "saran": "Tidak ada proses bakunya."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "technical review",
+        "technical"
+      ],
+      "saran": "Kata kuncinya: ahli dan keputusan teknis."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "scribe",
+        "recorder"
+      ],
+      "saran": "Peran ini seperti notulen."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "moderator",
+        "facilitator"
+      ],
+      "saran": "Peran ini memandu rapat."
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "author"
+      ],
+      "saran": "Siapa yang membuat dokumennya?"
+    },
+    {
+      "kunci": "8",
+      "jawaban": [
+        "review leader"
+      ],
+      "saran": "Peran ini mengatur seluruh review, tidak hanya rapatnya."
+    },
+    {
+      "kunci": "9",
+      "jawaban": [
+        "tidak"
+      ],
+      "saran": "Lihat kalimat di bawah tabel jenis review."
+    }
+  ]
+}

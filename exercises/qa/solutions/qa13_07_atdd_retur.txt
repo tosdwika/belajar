@@ -1,0 +1,6 @@
+hari | dipakai | rusak | hasil
+7 | tidak | tidak | diterima
+3 | ya | ya | diterima
+8 | tidak | tidak | ditolak
+3 | ya | tidak | ditolak
+30 | tidak | ya | ditolak

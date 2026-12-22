@@ -1,0 +1,29 @@
+// # Jenis dan peran review
+//
+// Isi nomor 1 sampai 4 dengan jenis review: `informal`, `walkthrough`, `technical review`, atau `inspection`.
+//
+// 1. Paling resmi, prosesnya lengkap, dan hasilnya diukur dengan angka.
+// 2. Penulis dokumen memimpin sendiri dan menjelaskan isinya ke peserta.
+// 3. Kamu meminta teman di sebelah melihat sebentar tulisanmu.
+// 4. Para ahli dipimpin moderator untuk memutuskan database mana yang dipakai.
+//
+// Isi nomor 5 sampai 8 dengan peran: `manager`, `author`, `moderator`, `scribe`, `reviewer`, atau `review leader`.
+//
+// 5. Mencatat semua temuan dan keputusan.
+// 6. Menjaga rapat tetap lancar, dan semua orang bebas bicara.
+// 7. Memperbaiki dokumen setelah review.
+// 8. Bertanggung jawab atas seluruh review, termasuk siapa yang ikut dan kapan.
+//
+// Jawab nomor 9 dengan `ya` atau `tidak`.
+//
+// 9. Di inspection, bolehkah author menjadi scribe?
+
+1:
+2:
+3:
+4:
+5:
+6:
+7:
+8:
+9:

@@ -1,0 +1,6 @@
+1: migrasi
+2: pensiun
+3: modifikasi
+4: modifikasi
+mendadak: hotfix
+ikut kena: impact analysis

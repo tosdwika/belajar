@@ -60,7 +60,7 @@ Semua latihan memakai data contoh Toko Sinau (pelanggan, produk, pesanan, karyaw
 Latihan SQL memakai SQLite. Setiap kali dicek, Sinau membuat salinan baru data contoh di memori,
 menjalankan query-mu (paling lama 3 detik), lalu membandingkan hasilnya dengan hasil kunci jawaban.
 
-**QA (Quality Assurance)**: 13 modul, 37 pelajaran, dan 36 latihan, untuk orang awam yang belum pernah
+**QA (Quality Assurance)**: 14 modul, 53 pelajaran, dan 52 latihan, untuk orang awam yang belum pernah
 mengetes aplikasi. Urutannya mengacu pada bab-bab silabus ISTQB CTFL v4.0, ditambah keterampilan kerja
 seperti API, SQL, dan otomasi.
 
@@ -79,6 +79,7 @@ seperti API, SQL, dan otomasi.
 | 10 | Test otomatis: Playwright, CI, flaky test |
 | 11 | Risiko, rencana test, dan laporan hasil |
 | 12 | Praktik kerja: proyek kupon, laporan bug, portofolio |
+| 13 | Persiapan ujian ISTQB CTFL: review, ATDD, estimasi, quadrants, dan latihan soal |
 
 Latihan QA ada dua jenis. Jenis pertama berupa isian. Jenis kedua "berburu bug": kamu menulis daftar
 test, lalu Sinau menjalankannya ke beberapa versi aturan yang sengaja diberi bug. Kamu lulus kalau

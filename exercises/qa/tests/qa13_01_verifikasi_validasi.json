@@ -1,0 +1,47 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "verifikasi"
+      ],
+      "saran": "Yang dibandingkan adalah aplikasi dengan dokumen."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "validasi"
+      ],
+      "saran": "Yang dicek apakah pengguna benar-benar terbantu."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "verifikasi"
+      ],
+      "saran": "Ada aturan tertulis yang dicocokkan."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "debugging"
+      ],
+      "saran": "Kegiatan ini mencari penyebab di kode dan memperbaikinya."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "testing"
+      ],
+      "saran": "Kegiatan ini menemukan masalahnya, belum memperbaiki."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "root cause",
+        "akar masalah"
+      ],
+      "saran": "Ini alasan paling dasar yang membuat masalah terus datang."
+    }
+  ]
+}

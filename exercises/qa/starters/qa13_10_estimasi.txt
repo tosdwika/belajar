@@ -1,0 +1,20 @@
+// # Hitung estimasi
+//
+// Tulis angkanya saja.
+//
+// - `rasio`: di proyek lama, membuat kode dan testing berbanding 4 : 1. Proyek baru butuh 200 hari membuat kode. Berapa hari testing-nya?
+// - `ekstrapolasi`: tiga sprint terakhir butuh 20, 24, dan 22 jam. Berapa perkiraan sprint berikutnya kalau memakai rata-rata?
+// - `tiga titik`: a = 4, m = 7, b = 16 jam. Berapa perkiraannya (E)?
+// - `simpangan`: dari angka yang sama, berapa SD-nya?
+//
+// Lalu isi nama tekniknya: `rasio`, `ekstrapolasi`, `wideband delphi`, atau `tiga titik`.
+//
+// 1. Para ahli menebak sendiri-sendiri, membahas perbedaannya, lalu menebak lagi sampai sepakat.
+// 2. Planning Poker adalah salah satu bentuknya.
+
+rasio:
+ekstrapolasi:
+tiga titik:
+simpangan:
+1:
+2:

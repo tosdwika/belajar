@@ -1,0 +1,6 @@
+1: verifikasi
+2: validasi
+3: verifikasi
+4: debugging
+5: testing
+6: root cause

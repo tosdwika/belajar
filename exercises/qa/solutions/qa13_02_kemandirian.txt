@@ -1,0 +1,7 @@
+1: sangat tinggi
+2: tidak ada
+3: tinggi
+4: sedikit
+5: test management
+6: testing
+7: rugi

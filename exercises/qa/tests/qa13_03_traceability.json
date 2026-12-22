@@ -1,0 +1,71 @@
+{
+  "isian": [
+    {
+      "kunci": "belum dites",
+      "jawaban": [
+        "K4",
+        "K4 retur",
+        "retur"
+      ],
+      "saran": "Cari baris yang kolom test-nya kosong."
+    },
+    {
+      "kunci": "cakupan",
+      "jawaban": [
+        "75%",
+        "75",
+        "75 persen"
+      ],
+      "saran": "Kebutuhan yang punya test dibagi 4, dikali 100."
+    },
+    {
+      "kunci": "kena dampak",
+      "jawaban": [
+        "T3"
+      ],
+      "saran": "Lihat baris pencarian."
+    },
+    {
+      "kunci": "bermasalah",
+      "jawaban": [
+        "K3",
+        "K3 pembayaran",
+        "pembayaran"
+      ],
+      "saran": "Cari kata Fail."
+    },
+    {
+      "kunci": "1",
+      "jawaban": [
+        "analysis",
+        "analisis",
+        "test analysis"
+      ],
+      "saran": "Kata kuncinya: apa."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "design",
+        "test design"
+      ],
+      "saran": "Kata kuncinya: bagaimana."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "implementation",
+        "test implementation"
+      ],
+      "saran": "Kata kuncinya: menyiapkan."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "completion",
+        "test completion"
+      ],
+      "saran": "Ini aktivitas penutup."
+    }
+  ]
+}

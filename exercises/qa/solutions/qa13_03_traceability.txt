@@ -1,0 +1,8 @@
+belum dites: K4
+cakupan: 75%
+kena dampak: T3
+bermasalah: K3
+1: analysis
+2: design
+3: implementation
+4: completion

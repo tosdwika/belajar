@@ -1,0 +1,2 @@
+urutan 1: C, A, B, D
+urutan 2: A, C, D, B

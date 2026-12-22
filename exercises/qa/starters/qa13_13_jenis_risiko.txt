@@ -1,0 +1,24 @@
+// # Risiko yang mana?
+//
+// Isi nomor 1 sampai 4 dengan `proyek` atau `produk`.
+//
+// 1. Dua tester keluar bulan ini.
+// 2. Total belanja bisa salah hitung.
+// 3. Perusahaan penyedia server test bangkrut.
+// 4. Data pelanggan bisa bocor.
+//
+// Isi nomor 5 sampai 8 dengan tindakannya: `mitigasi`, `menerima`, `memindahkan`, atau `cadangan`.
+//
+// 5. Tim menambah test untuk fitur pembayaran.
+// 6. Tim sepakat membiarkan ikon yang sedikit miring.
+// 7. Tim menyiapkan cara kembali ke versi lama kalau rilis gagal.
+// 8. Tim membeli asuransi untuk kerugian akibat gangguan.
+
+1:
+2:
+3:
+4:
+5:
+6:
+7:
+8:

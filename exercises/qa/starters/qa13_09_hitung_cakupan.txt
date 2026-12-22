@@ -1,0 +1,30 @@
+// # Hitung cakupan
+//
+// **Partisi.** Ada 8 kelompok data. Test-mu mencakup 6.
+//
+// - `partisi`: berapa persen cakupannya?
+//
+// **Nilai batas.** Aturannya "umur 18 sampai 60".
+//
+// - `2-value`: berapa nilai yang harus dites?
+// - `3-value`: berapa nilai yang harus dites?
+//
+// **Transisi status.** Pesanan Toko Sinau punya 5 status dan 4 aksi. Perpindahan yang boleh ada 5.
+//
+// - `kotak`: berapa kotak di tabel statusnya?
+// - `invalid`: berapa perpindahan yang tidak boleh?
+// - `valid`: kamu sudah mencoba 4 dari 5 perpindahan yang boleh. Berapa persen valid transitions coverage-nya?
+//
+// **Kode.** Jawab dengan `ya` atau `tidak`.
+//
+// - `branch ke statement`: branch coverage 100%. Apakah statement coverage pasti 100%?
+// - `statement ke branch`: statement coverage 100%. Apakah branch coverage pasti 100%?
+
+partisi:
+2-value:
+3-value:
+kotak:
+invalid:
+valid:
+branch ke statement:
+statement ke branch:

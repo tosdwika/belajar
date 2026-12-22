@@ -1,0 +1,56 @@
+{
+  "isian": [
+    {
+      "kunci": "1",
+      "jawaban": [
+        "baseline"
+      ],
+      "saran": "Kata kuncinya: sudah disetujui."
+    },
+    {
+      "kunci": "2",
+      "jawaban": [
+        "configuration item"
+      ],
+      "saran": "Kata kuncinya: benda yang dilacak."
+    },
+    {
+      "kunci": "3",
+      "jawaban": [
+        "progress",
+        "progress report"
+      ],
+      "saran": "Kata kuncinya: setiap sore."
+    },
+    {
+      "kunci": "4",
+      "jawaban": [
+        "completion",
+        "completion report"
+      ],
+      "saran": "Kata kuncinya: sekali, setelah selesai."
+    },
+    {
+      "kunci": "5",
+      "jawaban": [
+        "progress",
+        "progress report"
+      ],
+      "saran": "Kalau masih ada minggu depan, berarti belum selesai."
+    },
+    {
+      "kunci": "6",
+      "jawaban": [
+        "monitoring"
+      ],
+      "saran": "Ini mengumpulkan informasi."
+    },
+    {
+      "kunci": "7",
+      "jawaban": [
+        "control"
+      ],
+      "saran": "Ini mengambil tindakan."
+    }
+  ]
+}
