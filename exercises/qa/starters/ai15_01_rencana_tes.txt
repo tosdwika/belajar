@@ -1,0 +1,19 @@
+// # Susun rencana tes
+//
+// Kamu akan menghadapi tes AI engineer tiga lapis dengan total waktu 165 menit.
+//
+// - `waktu`: bagi waktu itu ke tiga lapis, tulis menitnya.
+// - `layar`: apa yang harus ada di layar supaya peserta tidak kehilangan waktu?
+// - `timer`: di mana waktu dihitung, dan kenapa bukan di browser?
+// - `pindah lapis`: kapan peserta boleh berhenti?
+// - `jeda aman`: apa yang terjadi kalau koneksinya putus di tengah lapis?
+// - `kunci`: kapan kunci jawaban boleh dikirim ke layar?
+//
+// Sinau hanya memeriksa apakah bagian pentingnya ada. Minta teman membacanya untuk menilai isinya.
+
+waktu:
+layar:
+timer:
+pindah lapis:
+jeda aman:
+kunci:

@@ -1,0 +1,6 @@
+kolom jebakan: lama_selesai_jam tidak dipakai karena nilainya belum ada saat tiket dibuat, jadi bocor.
+validasi: Dibagi memakai periode terbaru, bukan acak, karena data tiket berurutan waktu.
+baseline: Aturan sederhana dari kata kunci dan jumlah kontak, sebagai pembanding model.
+metrik: Recall pada 20% teratas, karena kapasitas tinjauan tim itu batas nyatanya, bukan akurasi.
+kualitas data: Buang baris duplikat, samakan huruf besar kecil di kanal, dan tangani nilai kosong kontak_7hari.
+produksi: Kalau layanan skor mati, tiket masuk antrean manual sebagai jalan cadangan.

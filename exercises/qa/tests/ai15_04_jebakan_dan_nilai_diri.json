@@ -1,0 +1,104 @@
+{
+  "isian": [
+    {
+      "kunci": "pola",
+      "min_kata": 5,
+      "mengandung": [
+        [
+          "pilih"
+        ],
+        [
+          "korban"
+        ],
+        [
+          "pindah",
+          "syarat",
+          "angka"
+        ]
+      ],
+      "saran": "Polanya: saya pilih X karena Y, yang saya korbankan Z, saya pindah ke W kalau angka N tercapai."
+    },
+    {
+      "kunci": "minggu 3",
+      "min_kata": 6,
+      "mengandung": [
+        [
+          "whatsapp",
+          "kanal"
+        ],
+        [
+          "geser",
+          "pergeseran",
+          "naik",
+          "41",
+          "porsi"
+        ],
+        [
+          "recall",
+          "turun",
+          "jatuh"
+        ]
+      ],
+      "saran": "Di minggu 3 porsi WhatsApp naik dan recall kanal itu jatuh, sementara kanal lain stabil."
+    },
+    {
+      "kunci": "minggu 4",
+      "min_kata": 5,
+      "mengandung": [
+        [
+          "kosong",
+          "31",
+          "hilang"
+        ],
+        [
+          "pipeline",
+          "rusak",
+          "kontak_7hari",
+          "kontak"
+        ]
+      ],
+      "saran": "Di minggu 4 dugaan pipeline rusak: kontak_7hari kosong melonjak dan kanal lain ikut turun."
+    },
+    {
+      "kunci": "alarm",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "kosong",
+          "porsi",
+          "kanal"
+        ]
+      ],
+      "saran": "Alarm nilai kosong dan porsi per kanal, karena keduanya terlihat tanpa menunggu label."
+    },
+    {
+      "kunci": "dinilai separuh",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "korban",
+          "angka",
+          "belum",
+          "tidak"
+        ]
+      ],
+      "saran": "Jawaban tanpa korban dan tanpa angka syarat pindah belum dianggap menjawab."
+    },
+    {
+      "kunci": "nilai diri",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "poin kunci"
+        ],
+        [
+          "0",
+          "nol",
+          "separuh",
+          "penuh"
+        ]
+      ],
+      "saran": "Bandingkan dengan poin kunci, lalu beri 0, separuh, atau penuh."
+    }
+  ]
+}

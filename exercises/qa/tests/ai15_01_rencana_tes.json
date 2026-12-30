@@ -1,0 +1,85 @@
+{
+  "isian": [
+    {
+      "kunci": "waktu",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "45",
+          "90",
+          "30"
+        ]
+      ],
+      "saran": "Tulis menit tiap lapis: 45, 90, dan 30."
+    },
+    {
+      "kunci": "layar",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "soal",
+          "pertanyaan",
+          "instruksi",
+          "editor",
+          "kode",
+          "timer",
+          "waktu",
+          "jawaban"
+        ]
+      ],
+      "saran": "Sebut isi layarnya: soal, editor kode, timer, dan kotak jawaban."
+    },
+    {
+      "kunci": "timer",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "server",
+          "batas_pada",
+          "batas pada"
+        ]
+      ],
+      "saran": "Waktu dihitung di server, bukan di browser, supaya refresh tidak mengulang waktu."
+    },
+    {
+      "kunci": "pindah lapis",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "antar",
+          "antara",
+          "selesai",
+          "tidak",
+          "bukan"
+        ]
+      ],
+      "saran": "Boleh jeda di antara lapis, tetapi tidak di tengah lapis."
+    },
+    {
+      "kunci": "jeda aman",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "simpan",
+          "otomatis",
+          "tersimpan",
+          "berkala"
+        ]
+      ],
+      "saran": "Jawaban disimpan otomatis tiap beberapa detik, sekali lagi saat waktu habis."
+    },
+    {
+      "kunci": "kunci",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "selesai",
+          "akhir",
+          "habis",
+          "tuntas"
+        ]
+      ],
+      "saran": "Kunci baru dikirim setelah sesi berstatus selesai."
+    }
+  ]
+}

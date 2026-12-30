@@ -1,0 +1,5 @@
+normal: Dua potongan, yaitu a b c d dan d e f g.
+overlap sama: Langkah majunya nol, jadi potongan berulang tanpa berujung dan harus ditolak dengan ValueError.
+overlap besar: Jumlah potongan naik, biaya embedding naik, dan hasil pencarian jadi mirip-mirip.
+kata kosong: Harus memunculkan ValueError karena ukuran nol tidak masuk akal.
+terakhir: Kata sisa di akhir kurang dari ukuran, jadi potongan terakhir boleh lebih pendek.

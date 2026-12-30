@@ -1,0 +1,76 @@
+{
+  "isian": [
+    {
+      "kunci": "normal",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "dua",
+          "2"
+        ]
+      ],
+      "saran": "a b c d lalu d e f g, jadi dua potongan."
+    },
+    {
+      "kunci": "overlap sama",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "nol",
+          "0",
+          "tidak maju",
+          "berhenti",
+          "tak berujung",
+          "berulang",
+          "ditolak",
+          "error",
+          "valueerror"
+        ]
+      ],
+      "saran": "Langkah majunya jadi nol, jadi harus ditolak atau berhenti."
+    },
+    {
+      "kunci": "overlap besar",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "indeks",
+          "embedding",
+          "biaya",
+          "mirip",
+          "duplikat",
+          "ganda",
+          "boros"
+        ]
+      ],
+      "saran": "Overlap besar menambah jumlah potongan, biaya embedding, dan hasil yang mirip-mirip."
+    },
+    {
+      "kunci": "kata kosong",
+      "min_kata": 2,
+      "mengandung": [
+        [
+          "valueerror",
+          "error",
+          "tolak",
+          "ditolak",
+          "salah"
+        ]
+      ],
+      "saran": "Masukan yang tidak masuk akal harus memunculkan ValueError."
+    },
+    {
+      "kunci": "terakhir",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "habis",
+          "sisa",
+          "kurang",
+          "akhir"
+        ]
+      ],
+      "saran": "Kata tinggalannya kurang dari ukuran, jadi potongan terakhir lebih pendek."
+    }
+  ]
+}

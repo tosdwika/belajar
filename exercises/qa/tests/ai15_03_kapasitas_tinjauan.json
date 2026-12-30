@@ -1,0 +1,105 @@
+{
+  "isian": [
+    {
+      "kunci": "kolom jebakan",
+      "min_kata": 5,
+      "mengandung": [
+        [
+          "lama_selesai_jam",
+          "lama selesai"
+        ],
+        [
+          "bocor",
+          "belum ada",
+          "tidak ada",
+          "setelah",
+          "kebocoran",
+          "target"
+        ]
+      ],
+      "saran": "lama_selesai_jam membocorkan target karena nilainya belum ada saat tiket dibuat."
+    },
+    {
+      "kunci": "validasi",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "waktu",
+          "periode",
+          "kronologis",
+          "urut",
+          "terbaru",
+          "bulan"
+        ]
+      ],
+      "saran": "Validasi memakai periode terbaru, bukan pembagian acak."
+    },
+    {
+      "kunci": "baseline",
+      "min_kata": 3,
+      "mengandung": [
+        [
+          "aturan",
+          "kata kunci",
+          "keyword",
+          "sederhana",
+          "kontak"
+        ]
+      ],
+      "saran": "Mulai dari aturan sederhana sebagai pembanding model."
+    },
+    {
+      "kunci": "metrik",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "recall"
+        ],
+        [
+          "20",
+          "kapasitas",
+          "teratas",
+          "tinjau",
+          "akurasi"
+        ]
+      ],
+      "saran": "Metrik utamanya recall pada 20% teratas, karena kapasitas tim itu batas nyatanya."
+    },
+    {
+      "kunci": "kualitas data",
+      "min_kata": 6,
+      "mengandung": [
+        [
+          "duplikat",
+          "ganda",
+          "dobel"
+        ],
+        [
+          "huruf",
+          "kanal",
+          "kecil",
+          "besar"
+        ],
+        [
+          "kosong",
+          "hilang",
+          "nan"
+        ]
+      ],
+      "saran": "Buang duplikat, samakan huruf besar kecil di kanal, dan tangani nilai kosong di kontak_7hari."
+    },
+    {
+      "kunci": "produksi",
+      "min_kata": 4,
+      "mengandung": [
+        [
+          "cadangan",
+          "fallback",
+          "manual",
+          "antrean"
+        ]
+      ],
+      "saran": "Sebut jalan cadangan saat layanan skor mati, misalnya antrean manual."
+    }
+  ]
+}

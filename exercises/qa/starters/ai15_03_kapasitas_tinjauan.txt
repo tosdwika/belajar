@@ -1,0 +1,19 @@
+// # Kapasitas tinjauan
+//
+// Tim support hanya sanggup meninjau 20% tiket. Tulis jawaban singkat untuk tiap kunci.
+//
+// - `kolom jebakan`: kolom mana yang tidak boleh dipakai, dan kenapa?
+// - `validasi`: bagaimana data dibagi untuk mengukur hasilnya?
+// - `baseline`: apa yang dibandingkan sebelum memakai model?
+// - `metrik`: metrik utama apa, dan kenapa bukan akurasi?
+// - `kualitas data`: apa yang dibereskan dulu di datanya?
+// - `produksi`: apa jalan cadangannya kalau layanan skor mati?
+//
+// Sinau hanya memeriksa apakah bagian pentingnya ada. Minta teman membacanya untuk menilai isinya.
+
+kolom jebakan:
+validasi:
+baseline:
+metrik:
+kualitas data:
+produksi:

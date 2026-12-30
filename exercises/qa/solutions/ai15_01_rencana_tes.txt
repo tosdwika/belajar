@@ -1,0 +1,6 @@
+waktu: Lapis 1 45 menit, lapis 2 90 menit, dan lapis 3 30 menit.
+layar: Soal, editor kode, tombol jalankan, timer, dan kotak jawaban lanjutan.
+timer: Dihitung di server dari batas_pada, jadi menutup tab tidak mengulang waktunya.
+pindah lapis: Boleh jeda di antara lapis, tetapi tidak di tengah lapis.
+jeda aman: Jawaban disimpan otomatis tiap beberapa detik dan sekali lagi saat waktu habis.
+kunci: Kunci jawaban baru dikirim setelah sesi selesai.

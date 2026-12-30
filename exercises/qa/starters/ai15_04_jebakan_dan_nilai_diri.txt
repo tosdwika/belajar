@@ -1,0 +1,17 @@
+// # Jebakan data dan nilai diri
+//
+// Dua hal di lapis terakhir: membaca tabel pemantauan yang menipu, dan menilai jawaban sendiri.
+//
+// - `pola`: tulis pola jawaban trade off yang diminta.
+// - `minggu 3`: apa yang sebenarnya terjadi di minggu 3?
+// - `minggu 4`: apa bedanya dengan minggu 4?
+// - `alarm`: alarm apa yang seharusnya berbunyi lebih dulu?
+// - `dinilai separuh`: jawaban trade off seperti apa yang belum dianggap menjawab?
+// - `nilai diri`: bagaimana kamu menilai jawabanmu sendiri di akhir sesi?
+
+pola:
+minggu 3:
+minggu 4:
+alarm:
+dinilai separuh:
+nilai diri:

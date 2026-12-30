@@ -85,7 +85,7 @@ Latihan QA ada dua jenis. Jenis pertama berupa isian. Jenis kedua "berburu bug":
 test, lalu Sinau menjalankannya ke beberapa versi aturan yang sengaja diberi bug. Kamu lulus kalau
 semua bug tertangkap.
 
-**AI Engineer**: 15 modul, 55 pelajaran, dan 55 latihan, untuk orang awam yang ingin membuat aplikasi
+**AI Engineer**: 16 modul, 59 pelajaran, dan 59 latihan, untuk orang awam yang ingin membuat aplikasi
 memakai model AI. Susunannya mengacu pada AI Engineer Roadmap (roadmap.sh), Generative AI for Beginners
 (Microsoft), buku AI Engineering (Chip Huyen), dan OWASP Top 10 untuk aplikasi LLM edisi 2026.
 
@@ -106,6 +106,7 @@ memakai model AI. Susunannya mengacu pada AI Engineer Roadmap (roadmap.sh), Gene
 | 12 | Fine-tuning, data, dan menjalankan model sendiri |
 | 13 | Gambar dan suara |
 | 14 | Praktik kerja: rancangan asisten, uji aturan, AI di laptop, portofolio |
+| 15 | Simulasi tes AI engineer: tiga lapis soal dengan timer, studi kasus tiket, diskusi sistem |
 
 Latihan AI memakai dua jenis latihan yang sama dengan QA. Latihannya tidak memanggil AI sungguhan,
 jadi tidak butuh kunci API dan tidak ada biaya. Modul 14 menjelaskan cara menjalankan model di laptop.

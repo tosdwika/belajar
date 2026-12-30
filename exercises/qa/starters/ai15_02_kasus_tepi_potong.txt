@@ -1,0 +1,18 @@
+// # Kasus tepi potong teks
+//
+// Fungsi `potong(teks, ukuran, overlap)` memecah teks per kata, tiap potongan berisi maksimal
+// `ukuran` kata, dan potongan berurutan berbagi `overlap` kata.
+//
+// Tulis jawaban singkat untuk tiap kunci.
+//
+// - `normal`: berapa potongan untuk 7 kata dengan ukuran 4 dan overlap 1?
+// - `overlap sama`: apa yang terjadi kalau overlap sama dengan ukuran?
+// - `overlap besar`: apa ruginya overlap yang terlalu besar?
+// - `kata kosong`: apa yang harus muncul kalau ukuran nol?
+// - `terakhir`: kenapa potongan terakhir boleh lebih pendek?
+
+normal:
+overlap sama:
+overlap besar:
+kata kosong:
+terakhir:

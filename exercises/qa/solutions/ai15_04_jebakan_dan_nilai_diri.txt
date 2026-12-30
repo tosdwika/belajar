@@ -1,0 +1,6 @@
+pola: Saya pilih X karena kendala Y. Yang saya korbankan Z. Saya pindah ke W kalau angka N tercapai.
+minggu 3: Porsi tiket WhatsApp naik ke 41% dan recall kanal itu jatuh, sementara kanal lain stabil.
+minggu 4: Dugaan pipeline rusak, karena kontak_7hari kosong melonjak ke 31% dan kanal lain ikut turun.
+alarm: Alarm nilai kosong dan porsi per kanal, karena keduanya terlihat tanpa menunggu label.
+dinilai separuh: Jawaban tanpa korban dan tanpa angka syarat pindah belum dianggap menjawab.
+nilai diri: Bandingkan dengan poin kunci, lalu beri nilai 0, separuh, atau penuh.
